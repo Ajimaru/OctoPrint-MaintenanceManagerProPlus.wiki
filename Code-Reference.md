@@ -1,0 +1,2333 @@
+# Code Reference
+
+> [!NOTE]
+> Generated from the Python docstrings and JSDoc comments at commit [`ab506b7`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/ab506b775799654083953c13ccaa2f56c634ebc7)
+> on every wiki sync. Edit the source code, not this page.
+
+**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
+
+**JavaScript:** [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-APIClient.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-apiclientjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-format.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-formatjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-mqtt.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-mqttjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-setup.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-setupjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplusjs)
+
+## Python
+
+### `octoprint_MaintenanceManagerProPlus.DatabaseManager`
+
+SQLite storage of the counters and maintenance tasks, kept apart per OctoPrint instance.
+
+#### class `DatabaseManager`
+
+<details>
+<summary>Methods (16)</summary>
+
+**`initialize()`**
+
+Opens the database and creates the schema; an unreadable file is kept aside.
+
+**`close()`**
+
+_No docstring._
+
+**`loadCounters()`**
+
+Returns the counters stored for this instance, or None if there are none yet.
+
+**`saveCounters(values)`**
+
+Stores the counters of this instance in one transaction.
+
+**`loadCountersUpdated()`**
+
+When the counters of this instance were last saved, or None.
+
+**`loadUsageBaseline(windowStart)`**
+
+The stored counters as they were at windowStart (a datetime).
+
+That is the newest day row saved before it; without one, the oldest row.
+Counters are only saved when they change, so no row in between means no
+use. Returns {"updated": datetime, "counters": dict} or None.
+
+**`loadTrips()`**
+
+The stored job and trips of this instance, by key (utils/trips.py KEYS).
+
+**`saveTrip(key, entry)`**
+
+Stores the job or a trip: startedAt, endedAt, baseline and final counters.
+
+**`loadPrinterSetup()`**
+
+The facts last detected for this instance and when, or None.
+
+**`savePrinterSetup(facts, detectedAt)`**
+
+_No docstring._
+
+**`loadTasks()`**
+
+All tasks of this instance, oldest first.
+
+**`createTask(fields)`**
+
+Stores a new task and returns it with its id.
+
+**`updateTask(taskId, fields)`**
+
+Changes a task; returns it, or None if this instance has no such task.
+
+**`deleteTask(taskId)`**
+
+Deletes a task, its log entries stay; returns False if there was none.
+
+**`markTaskDone(taskId, fields, entry, counters)`**
+
+Changes the task (new reference, or completed) and logs it in one transaction.
+
+entry holds the LOG_FIELDS; counters are all counters at that moment.
+Returns the changed task, or None if this instance has no such task.
+
+**`loadLog(limit=100, start=None, end=None)`**
+
+The latest log entries of this instance, newest first.
+
+start and end (datetimes) limit them to entries done in [start, end).
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus`
+
+#### class `MaintenanceManagerProPlusPlugin`
+
+Bases: `MaintenanceManagerProPlusAPI`, `octoprint.plugin.StartupPlugin`, `octoprint.plugin.ShutdownPlugin`, `octoprint.plugin.SettingsPlugin`, `octoprint.plugin.AssetPlugin`, `octoprint.plugin.TemplatePlugin`, `octoprint.plugin.EventHandlerPlugin`
+
+<details>
+<summary>Methods (26)</summary>
+
+**`is_template_autoescaped()`**
+
+_No docstring._
+
+**`initialize()`**
+
+_No docstring._
+
+**`activeCounters()`**
+
+The counted keys of the printer setup; None counts and shows everything.
+
+**`fanInfo()`**
+
+Every fan of the printer setup (id, role, tool, assumed), for the labels.
+
+**`on_counters_changed(active)`**
+
+The printer setup counts other counters now.
+
+**`instanceName()`**
+
+The name of this OctoPrint instance, as kept in the database.
+
+**`on_after_startup()`**
+
+_No docstring._
+
+**`on_shutdown()`**
+
+_No docstring._
+
+**`get_sorting_key(context=None)`**
+
+_No docstring._
+
+**`mqtt_tick()`**
+
+Runs on the counter timer; True when the counters must be republished.
+
+**`update_maintenance_stats(values, trips=None)`**
+
+Publishes the counters; False when the broker should get them later.
+
+**`push_counters(values, trips=None)`**
+
+Sends the counters, the job and the trips to the browser clients.
+
+**`push_tasks(states, immediate=False)`**
+
+Sends the task states to the browser clients and, via MQTT, on.
+
+immediate marks a change by the user, published without waiting.
+
+**`push_changed_tasks(values)`**
+
+Sends new alerts and pushes the task states if they changed.
+
+Runs on every timer tick: the day intervals move on with the time, not
+only with the counters. Alerts come first, so the push has their time.
+
+**`send_alerts(alerts)`**
+
+Tells the browsers and MQTT that tasks became due soon or due.
+
+**`warn_at_print_start()`**
+
+Tells the browsers that a print started while tasks are due.
+
+Covers starts from the printer's display, another UI or the API; a start
+from OctoPrint's UI has asked already (onBeforePrintStart).
+
+**`on_event(event, payload)`**
+
+_No docstring._
+
+**`capabilityReportHook(comm_instance, capabilities, *args, **kwargs)`**
+
+_No docstring._
+
+**`sentGCodeHook(comm_instance, phase, cmd, cmd_type, gcode, *args, **kwargs)`**
+
+_No docstring._
+
+**`get_additional_permissions(*args, **kwargs)`**
+
+_No docstring._
+
+**`get_settings_defaults()`**
+
+_No docstring._
+
+**`on_settings_save(data)`**
+
+_No docstring._
+
+**`get_template_configs()`**
+
+_No docstring._
+
+**`get_template_vars()`**
+
+_No docstring._
+
+**`get_assets()`**
+
+_No docstring._
+
+**`get_update_information()`**
+
+_No docstring._
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`
+
+#### class `MaintenanceManagerProPlusAPI`
+
+Bases: `octoprint.plugin.BlueprintPlugin`
+
+<details>
+<summary>Methods (21)</summary>
+
+_staticmethod_ **`countersPayload(values)`**
+
+Raw counters for the UI: seconds, millimetres and a Unix timestamp.
+
+The browser formats them, so units and date follow the viewer's settings.
+
+_staticmethod_ **`counterFields(values)`**
+
+The raw counters of a snapshot, a job or a trip.
+
+_classmethod_ **`tripsPayload(trips)`**
+
+The job (None before the first print) and the trips, by key.
+
+_staticmethod_ **`taskPayload(task)`**
+
+A task for the UI, with its due state when it has one; dates as Unix timestamps.
+
+_staticmethod_ **`alertPayload(alert)`**
+
+A task that became due soon or due, for the browsers.
+
+_staticmethod_ **`logPayload(entry)`**
+
+_No docstring._
+
+**`tasksPayload(states)`**
+
+_No docstring._
+
+_classmethod_ **`scheduleTaskPayload(task)`**
+
+An open task with when it falls due and the average use of its counter.
+
+**`getMqttStatus()`**
+
+Route: `GET /mqtt/status`
+
+_No docstring._
+
+**`getCounters()`**
+
+Route: `GET /counters`
+
+_No docstring._
+
+**`getPrinterSetup()`**
+
+Route: `GET /printersetup`
+
+_No docstring._
+
+**`detectPrinterSetup()`**
+
+Route: `POST /printersetup/detect`
+
+_No docstring._
+
+**`resetTrip(key)`**
+
+Route: `POST /trips/<key>/reset`
+
+_No docstring._
+
+**`getTasks()`**
+
+Route: `GET /tasks`
+
+_No docstring._
+
+**`createTask()`**
+
+Route: `POST /tasks`
+
+_No docstring._
+
+**`updateTask(taskId)`**
+
+Route: `PUT /tasks/<int:taskId>`
+
+_No docstring._
+
+**`deleteTask(taskId)`**
+
+Route: `DELETE /tasks/<int:taskId>`
+
+_No docstring._
+
+**`markTaskDone(taskId)`**
+
+Route: `POST /tasks/<int:taskId>/done`
+
+_No docstring._
+
+**`repeatTask(taskId)`**
+
+Route: `POST /tasks/<int:taskId>/repeat`
+
+_No docstring._
+
+**`getSchedule()`**
+
+Route: `GET /schedule`
+
+_No docstring._
+
+**`getLog()`**
+
+Route: `GET /log`
+
+_No docstring._
+
+</details>
+
+#### Functions
+
+<details>
+<summary>Functions (1)</summary>
+
+**`timestamp(value)`**
+
+_No docstring._
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.models.BaseModel`
+
+#### class `BaseModel`
+
+Bases: `Model`
+
+#### Functions
+
+<details>
+<summary>Functions (1)</summary>
+
+**`make_table_name(model_class)`**
+
+_No docstring._
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.models.CountersModel`
+
+#### class `CountersModel`
+
+Bases: `BaseModel`
+
+One row per OctoPrint instance; a new counter is a new column (scheme upgrade).
+
+### `octoprint_MaintenanceManagerProPlus.models.FanTimeModel`
+
+#### class `FanTimeModel`
+
+Bases: `BaseModel`
+
+Run time of one fan of one instance; a new fan is a new row, not a column.
+
+### `octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`
+
+#### class `HeaterTimeModel`
+
+Bases: `BaseModel`
+
+On-time of one heater of one instance; a new heater is a new row, not a column.
+
+### `octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`
+
+#### class `MaintenanceLogModel`
+
+Bases: `BaseModel`
+
+One done maintenance task; kept when the task is deleted.
+
+### `octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`
+
+#### class `MaintenanceTaskModel`
+
+Bases: `BaseModel`
+
+A maintenance task of one instance, due on a counter interval, a day interval or both.
+
+### `octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`
+
+#### class `PluginMetaDataModel`
+
+Bases: `BaseModel`
+
+### `octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`
+
+#### class `PrinterSetupModel`
+
+Bases: `BaseModel`
+
+What the last connection told about the printer of one instance.
+
+### `octoprint_MaintenanceManagerProPlus.models.TripModel`
+
+#### class `TripModel`
+
+Bases: `BaseModel`
+
+The job and the trip counters of one instance: the counters they start from.
+
+### `octoprint_MaintenanceManagerProPlus.models.UsageDayModel`
+
+#### class `UsageDayModel`
+
+Bases: `BaseModel`
+
+The trigger counters at the last save of a day; the schedule projects from them.
+
+### `octoprint_MaintenanceManagerProPlus.services.FanService`
+
+Reads the speeds of the counted fans and hands them to the tracking service.
+
+#### class `FanService`
+
+<details>
+<summary>Methods (8)</summary>
+
+**`start()`**
+
+_No docstring._
+
+**`shutdown()`**
+
+_No docstring._
+
+**`connected()`**
+
+A new connection: fans start stopped, Klipper names are read again.
+
+**`disconnected()`**
+
+_No docstring._
+
+**`noteGCode(line)`**
+
+Takes a G-code line sent to a serial printer; M106/M107 change a fan at once.
+
+**`noteTemperatures(data)`**
+
+Takes a temperature update; a serial hotend fan follows its hotend.
+
+**`poll()`**
+
+Reads every counted fan once; runs on the timer.
+
+**`readSpeeds()`**
+
+The speeds of the counted fans of a Bambu or Moonraker printer.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.services.MqttService`
+
+MQTT for MaintenanceManagerProPlus: counters, task states, alerts, discovery.
+
+#### class `MqttService`
+
+<details>
+<summary>Methods (9)</summary>
+
+**`identity()`**
+
+_No docstring._
+
+**`start(pluginManager, legacyTopics=())`**
+
+_No docstring._
+
+**`reconfigure()`**
+
+_No docstring._
+
+**`statusInfo()`**
+
+_No docstring._
+
+**`shutdown()`**
+
+_No docstring._
+
+**`publishCounters(values, trips=None)`**
+
+True when sent or nothing is to be sent; False to try again later.
+
+**`noteTasks(states, immediate=False)`**
+
+Takes the latest task states; the next tick publishes them.
+
+**`publishAlert(alert)`**
+
+Sends an alert; one the broker can't take now waits for the next tick.
+
+**`tick()`**
+
+Runs on the counter timer; True when the counters must be republished.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`
+
+Printer setup: detects the parts of the connected printer and which counters count.
+
+#### class `PrinterSetupService`
+
+<details>
+<summary>Methods (16)</summary>
+
+**`initialize()`**
+
+_No docstring._
+
+**`profile()`**
+
+_No docstring._
+
+**`disabled()`**
+
+_No docstring._
+
+**`enabled()`**
+
+_No docstring._
+
+**`overrides()`**
+
+_No docstring._
+
+**`facts()`**
+
+_No docstring._
+
+**`activeCounters()`**
+
+The counted keys in display order; None before the first apply.
+
+**`countedHeaters()`**
+
+The OctoPrint heater names whose on-time is counted.
+
+**`fans()`**
+
+Every fan of the printer, in display order.
+
+**`countedFans()`**
+
+The fans whose run time is counted.
+
+**`apply()`**
+
+Works the counted counters out anew; hands them on when they changed.
+
+**`noteCapabilities(capabilities)`**
+
+Takes the serial firmware's capability report and reads the setup again.
+
+**`noteSerialFan(index)`**
+
+A serial printer used a further M106 fan; it is listed from now on.
+
+**`detectSoon()`**
+
+Reads the connector's data a few times after a connect, until complete.
+
+**`detect()`**
+
+Reads what the connected printer tells; None while none is connected.
+
+**`payload(taskUsage=None)`**
+
+What the settings tab shows: connection, profile, properties and parts.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.services.TaskService`
+
+Maintenance tasks: storage, references and due state.
+
+#### class `TaskNotFound`
+
+Bases: `KeyError`
+
+This instance has no task with that id.
+
+#### class `TaskCompleted`
+
+Bases: `ValueError`
+
+The one-time task is already completed.
+
+#### class `TaskService`
+
+<details>
+<summary>Methods (16)</summary>
+
+**`initialize()`**
+
+_No docstring._
+
+**`availableCounters(counters=None)`**
+
+_No docstring._
+
+**`counterUsage()`**
+
+How many open tasks each counter triggers, by counter key.
+
+**`states(counters=None)`**
+
+Every task with its due state, oldest first; completed tasks have none.
+
+**`changedStates(counters=None, force=False)`**
+
+The states if they differ from the last call (or force is set), else None.
+
+**`dueTasks(counters=None)`**
+
+Open tasks with alerts on that are due now, for the print start warning.
+
+**`checkAlerts(counters=None)`**
+
+Stores every task that climbed to soon or due and returns the alerts.
+
+Runs on every timer tick. The states are worked out under the lock, so a
+task done at the same moment is never alerted with its old state. Tasks
+with alerts off are stored as well, but not returned.
+
+**`log(limit=100)`**
+
+_No docstring._
+
+**`schedule(start, end)`**
+
+What the schedule shows between start and end (Unix timestamps).
+
+done: the log entries of that span; tasks: every open task with its due
+state, when it falls due (forecast) and the average use of its counter (rate).
+
+**`forecasts(states, counters=None, rates=None, now=None)`**
+
+When each open task of states falls due, by task id.
+
+**`usageRates(counters, now)`**
+
+_No docstring._
+
+**`create(data)`**
+
+Adds a task; it counts from now, a given lastDone moves the day interval back.
+
+**`update(taskId, data)`**
+
+Changes a task; a new counter starts counting from now, the rest keeps its reference.
+
+**`delete(taskId)`**
+
+_No docstring._
+
+**`markDone(taskId, data, countersPayload)`**
+
+Logs the task as done with what it used since it was last done.
+
+A recurring task starts again: its counter from the current value, its
+days from the done date. A one-time task is completed instead.
+countersPayload is the JSON form of the counters kept in the log entry.
+
+**`repeat(taskId)`**
+
+Brings a completed one-time task back; it counts from now.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.services.TemperatureListener`
+
+Hands OctoPrint's temperature updates to the tracking service.
+
+#### class `TemperatureListener`
+
+Bases: `PrinterCallback`
+
+<details>
+<summary>Methods (2)</summary>
+
+**`__init__(trackingService, heaters=lambda: None, fans=None)`**
+
+heaters returns the names to count, or None for every reported heater;
+fans, if given, gets every update (hotend fans follow the temperature).
+
+**`on_printer_add_temperature(data)`**
+
+_No docstring._
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.services.TrackingService`
+
+#### class `CountersReadOnly`
+
+Bases: `RuntimeError`
+
+The stored counters could not be read, so nothing is written until the next start.
+
+#### class `TrackingService`
+
+<details>
+<summary>Methods (22)</summary>
+
+**`initialize(database, logger=None)`**
+
+_No docstring._
+
+**`shutdown()`**
+
+_No docstring._
+
+**`startTracking()`**
+
+_No docstring._
+
+**`pauseTracking()`**
+
+_No docstring._
+
+**`resumeTracking()`**
+
+_No docstring._
+
+**`stopTracking()`**
+
+_No docstring._
+
+**`counts(key)`**
+
+_No docstring._
+
+**`setActiveCounters(keys)`**
+
+Counts only these keys from now on; None counts everything.
+
+A switched off counter keeps its value and goes on from it when it is
+switched on again.
+
+**`processGCodeLine(gcodeLine: str)`**
+
+_No docstring._
+
+**`processTemperatures(data)`**
+
+Takes one temperature update from OctoPrint; heaters count printing or not.
+
+**`processFanSpeeds(speeds)`**
+
+Takes the speeds of the counted fans (id -&gt; 0..1); fans count printing or not.
+
+**`getTrackingSince()`**
+
+_No docstring._
+
+**`getTotalDuration()`**
+
+_No docstring._
+
+**`getCurrentTotalDuration()`**
+
+_No docstring._
+
+**`getCounters()`**
+
+The current counters, as stored, published and shown.
+
+**`getTrips()`**
+
+The job and the trips: when each started and what it counted since.
+
+**`getCountersAndTrips()`**
+
+The counters and the job and trips worked out from the same snapshot.
+
+**`resetTrip(key)`**
+
+Starts a trip again from the current counters; returns the new trip states.
+
+Raises KeyError for an unknown trip, CountersReadOnly while the stored counters
+are unreadable, and whatever the database raises when the write fails.
+
+**`getAxisTraveling()`**
+
+_No docstring._
+
+**`getExtrusionTraveling()`**
+
+_No docstring._
+
+_property_ **`readOnly()`**
+
+True while the stored counters could not be read.
+
+**`republish()`**
+
+Sends the counters again with the next publish, changed or not.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.utils.fantime`
+
+Fan run time: the fans a printer has and the seconds each one ran.
+
+Each fan has an id that stays the same for the printer: the Klipper name, a fixed
+name on Bambu printers, and "fan&lt;P&gt;" for M106/M107 on serial printers.
+
+#### class `FanTime`
+
+Seconds each fan ran, by fan id.
+
+The time between two updates counts for every fan that ran at the earlier one.
+An update without fans, as sent when the printer is gone, closes all intervals.
+
+<details>
+<summary>Methods (2)</summary>
+
+**`update(speeds, timestamp)`**
+
+Adds the time since the last update; timestamp must come from a monotonic clock.
+
+speeds maps fan ids to their speed (0 to 1); a fan left out counts as stopped.
+
+**`totals()`**
+
+Seconds per fan, including fans that were reported but never ran.
+
+</details>
+
+#### Functions
+
+<details>
+<summary>Functions (13)</summary>
+
+**`fanEntry(fanId, role, tool=None, source=None, assumed=False)`**
+
+One fan of the printer setup; source is what the connection reads it from.
+
+**`fanLabel(fan, toolCount=1)`**
+
+Fan names as in the Maintenance tab; tool fans numbered when there are several.
+
+**`fanToolCount(fans)`**
+
+The number of tools the fans belong to.
+
+**`isFanList(value)`**
+
+_No docstring._
+
+**`isOn(speed)`**
+
+_No docstring._
+
+**`parseFanCommand(line)`**
+
+(fan id, speed 0..1) of an M106/M107 line, else None.
+
+M106 without S runs the fan at full speed; S is 0 to 255 as in Marlin.
+
+**`serialFanIndex(fanId)`**
+
+_No docstring._
+
+**`serialFans(tools, seen=())`**
+
+The fans of a serial printer.
+
+The part cooling fan (M106 P0) and, per hotend, a fan the firmware runs by itself
+from the hotend temperature (assumed); further M106 fans once they were seen.
+
+**`hotendFanSpeeds(temperatures, fans)`**
+
+Speeds of the assumed hotend fans from one temperature update (1 or 0).
+
+**`bambuFans(modelKey)`**
+
+The fans of a Bambu model (bpm PrinterModel value); none for an unknown model.
+
+**`bambuFanSpeeds(climate, fans)`**
+
+Speeds of the Bambu fans from the connector's bpm climate state.
+
+**`klipperFans(settings)`**
+
+The fans in Klipper's configuration (configfile.settings).
+
+[fan] is the part cooling fan of the first tool. A [heater_fan] for exactly one
+extruder is that tool's hotend fan (heater_fan defaults to "extruder"). A
+[fan_generic] on the same tool board as exactly one hotend fan is that tool's
+part cooling fan, as on multi-tool printers. Every other fan is "other".
+
+**`klipperFanSpeeds(status, fans, objectNames=None)`**
+
+Speeds of the Klipper fans from a printer.objects.query status.
+
+objectNames maps the lower-case section names of the configuration to the
+object names Klipper reports, which keep the case of the config file.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.utils.forecast`
+
+When maintenance tasks fall due: average use per day and the projected dates.
+
+#### Functions
+
+<details>
+<summary>Functions (3)</summary>
+
+**`windowStart(now)`**
+
+Start of the averaging window: local midnight WINDOW_DAYS days before today.
+
+Starting at midnight keeps every save of that day after the start.
+
+**`usageRates(current, baseline, trackingStarted, now, start)`**
+
+Average use per day of each trigger counter.
+
+current maps trigger keys to their values now. baseline is the stored state
+at the window start ({"updated": Unix timestamp, "counters": {...}}) or None;
+start is the window start, trackingStarted a Unix timestamp or None.
+Returns key -&gt; {"perDay", "days", "basis"}; a counter without enough data is left out.
+
+**`taskForecast(task, state, rates, now)`**
+
+When an open task falls due.
+
+task holds counter, interval, intervalDays and since (Unix timestamp); state is
+its due state (utils/tasks.py taskState), rates come from usageRates. The day
+interval gives an exact date, the counter interval one projected from its
+average use; the earlier one counts. dueSince is the day date of a task that
+is due on its days.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.utils.hadiscovery`
+
+Home Assistant discovery configs of MaintenanceManagerProPlus.
+
+#### Functions
+
+<details>
+<summary>Functions (8)</summary>
+
+**`stateTopics(identity)`**
+
+The retained topics besides the status topic; cleared when they move.
+
+**`tasksTopic(identity)`**
+
+_No docstring._
+
+**`alertTopic(identity)`**
+
+_No docstring._
+
+**`toolIndex(name)`**
+
+0 for tool0 and so on; None for the bed, the chamber and other names.
+
+**`heaterLabel(name, toolCount)`**
+
+Heater names as in the Maintenance tab.
+
+**`objectIdPart(value)`**
+
+A fan id as part of an object id: lower case letters, digits and underscores.
+
+**`entities(heaters, tasks, alerts, active=None, fans=None)`**
+
+(component, objectId, topic kind, config) of every entity.
+
+heaters are OctoPrint heater names, fans (id, name) pairs and tasks (id, name)
+pairs; the alert event
+exists only while alerts are on. active holds the counted keys of the
+printer setup; None has every counter. Topic kind state, tasks or alert
+names the topic the entity reads.
+
+**`buildConfigs(identity, heaters, tasks, alerts, version, active=None, fans=None)`**
+
+Config topic to JSON payload for every entity; empty while discovery is off.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.utils.heatertime`
+
+On-time of the heaters, added up from OctoPrint's temperature updates.
+
+#### class `HeaterTime`
+
+Seconds each heater had a target above zero, by OctoPrint heater name.
+
+The time between two updates counts for every heater that was on at the
+earlier one. An update without heaters, as OctoPrint sends on disconnect,
+closes all intervals.
+
+<details>
+<summary>Methods (2)</summary>
+
+**`update(data, timestamp)`**
+
+Adds the time since the last update; timestamp must come from a monotonic clock.
+
+**`totals()`**
+
+Seconds per heater, including heaters that were reported but never on.
+
+</details>
+
+#### Functions
+
+<details>
+<summary>Functions (2)</summary>
+
+**`profileHeaters(profile)`**
+
+The heaters a printer profile declares, as OctoPrint's temperature tab shows them.
+
+Connectors also report heaters a printer lacks, so only these are counted.
+Returns None without a profile, which counts every reported heater.
+
+**`isHeaterOn(values)`**
+
+A heater is on while its target temperature is above zero.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.utils.moonraker`
+
+Reads Klipper printer objects through Moonraker, for the Moonraker connector.
+
+Only queries: a subscription on the connector's connection would replace the
+connector's own.
+
+#### Functions
+
+<details>
+<summary>Functions (3)</summary>
+
+**`queryObjects(connection, objects, timeout=TIMEOUT, logger=None)`**
+
+The status of the printer objects ({name: fields or None}), or None.
+
+Asks through the connector's websocket when it has one, else over HTTP with
+the connection's host, port and API key.
+
+**`listObjects(connection, timeout=TIMEOUT, logger=None)`**
+
+The names of all printer objects, or None.
+
+**`queryObjectsHttp(connection, objects, timeout=TIMEOUT, logger=None)`**
+
+_No docstring._
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.utils.mqttcore`
+
+Shared MQTT plumbing on top of the OctoPrint-MQTT plugin.
+
+Per-instance topics, a retained online/offline status topic, Home Assistant
+discovery configs kept in step with the broker, and a full republish after Home
+Assistant or the broker restarts. Keep this file identical in
+SpoolManagerExtended, TempETA and MaintenanceManagerProPlus.
+
+#### class `Identity`
+
+Where an instance publishes; equal identities use the same topics.
+
+<details>
+<summary>Methods (8)</summary>
+
+_property_ **`topic()`**
+
+The state topic; the other topics of the instance sit below it.
+
+_property_ **`statusTopic()`**
+
+_No docstring._
+
+_property_ **`deviceId()`**
+
+_No docstring._
+
+_property_ **`birthTopic()`**
+
+_No docstring._
+
+_property_ **`configWildcard()`**
+
+_No docstring._
+
+**`configTopic(component, objectId)`**
+
+_No docstring._
+
+**`isConfigTopic(topic)`**
+
+_No docstring._
+
+**`device(product, model, version)`**
+
+The Home Assistant device block of this instance.
+
+</details>
+
+#### class `MqttCore`
+
+Publishing, status and discovery for one plugin instance.
+
+The OctoPrint-MQTT callbacks only queue what arrived; tick() does the work on
+the caller's timer thread. Every publish goes out without OctoPrint-MQTT's
+queue, whose flush ignores the retained flag of each message.
+
+<details>
+<summary>Methods (9)</summary>
+
+**`start(pluginManager, identity, enabled, qos=0, retain=True, lwt=None, legacyTopics=())`**
+
+Takes the helpers and subscribes; call from the plugin's initialize().
+
+**`reconfigure(identity, enabled, qos=0, retain=True)`**
+
+Takes changed settings; the next tick moves the topics.
+
+_property_ **`identity()`**
+
+The identity in use; a reconfigure takes effect with the next tick.
+
+_property_ **`enabled()`**
+
+_No docstring._
+
+_property_ **`available()`**
+
+_No docstring._
+
+**`publish(topic, payload, retained=None)`**
+
+Sends one message; False when MQTT is off or the broker is unreachable.
+
+**`tick(desired=None, reliable=True)`**
+
+Keeps the broker in step; True when the plugin should republish states.
+
+desired maps config topics to payloads (JSON strings); reliable tells
+whether the plugin knows all its entities, so stale configs may go.
+
+**`statusInfo()`**
+
+What the settings dialog shows about the connection.
+
+**`shutdown()`**
+
+Marks the instance offline; nothing is published afterwards.
+
+</details>
+
+#### Functions
+
+<details>
+<summary>Functions (6)</summary>
+
+**`slugify(value)`**
+
+Lower-case letters, digits and underscores, as used in topics and ids.
+
+**`cleanTopic(value, default)`**
+
+A topic without wildcards and without surrounding blanks or slashes.
+
+**`defaultInstanceName(appearanceName)`**
+
+The title from Settings &gt; Appearance, else the host name.
+
+**`coerceInt(value, default, low, high)`**
+
+A setting as an int within [low, high]; hand-edited values never raise.
+
+**`coerceFloat(value, default, low, high)`**
+
+A setting as a float within [low, high]; hand-edited values never raise.
+
+**`lwtTopic(globalGet)`**
+
+OctoPrint-MQTT's last-will topic, or None when it publishes none.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`
+
+MQTT payloads: counters, job and trips, task states and alerts.
+
+#### Functions
+
+<details>
+<summary>Functions (8)</summary>
+
+**`isoDate(value)`**
+
+ISO 8601 with the local offset; naive datetimes count as local time.
+
+**`mqttCounters(values, active=None)`**
+
+The counter fields of an MQTT message: seconds and millimetres.
+
+active holds the counted keys (printer setup); the others are left out.
+
+**`mqttTrips(trips, active=None)`**
+
+The job (None before the first print) and the trips for an MQTT message.
+
+**`countersMessage(values, trips=None, active=None)`**
+
+The message on the state topic.
+
+**`taskStatus(task)`**
+
+ok, soon or due for an open task; completed for a finished one-time task.
+
+**`tasksMessage(states, forecasts=None)`**
+
+The message on the tasks topic: counts and every task by id.
+
+**`tasksSignature(states)`**
+
+What sends the tasks message at once: names, states and completions.
+
+**`alertMessage(alert)`**
+
+One alert; event_type makes it a Home Assistant event.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.utils.odometer`
+
+#### class `Vector3D`
+
+3D vector value
+
+Supports addition, subtraction and multiplication with a scalar value (float, int) as well as calculating the
+length of the vector.
+
+**Example**
+
+```text
+```
+
+&gt;&gt;&gt; a = Vector3D(1.0, 1.0, 1.0)
+&gt;&gt;&gt; b = Vector3D(4.0, 4.0, 4.0)
+&gt;&gt;&gt; a + b == Vector3D(5.0, 5.0, 5.0)
+True
+&gt;&gt;&gt; b - a == Vector3D(3.0, 3.0, 3.0)
+True
+&gt;&gt;&gt; abs(a - b) == Vector3D(3.0, 3.0, 3.0)
+True
+&gt;&gt;&gt; a * 2 == Vector3D(2.0, 2.0, 2.0)
+True
+&gt;&gt;&gt; a * 2 == 2 * a
+True
+&gt;&gt;&gt; a.length == math.sqrt(a.x ** 2 + a.y ** 2 + a.z ** 2)
+True
+&gt;&gt;&gt; copied_a = Vector3D(a)
+&gt;&gt;&gt; a == copied_a
+True
+&gt;&gt;&gt; copied_a.x == a.x and copied_a.y == a.y and copied_a.z == a.z
+True
+
+<details>
+<summary>Methods (1)</summary>
+
+_property_ **`length()`**
+
+_No docstring._
+
+</details>
+
+#### class `Odometer`
+
+<details>
+<summary>Methods (6)</summary>
+
+**`set_g90_extruder(flag=False)`**
+
+_No docstring._
+
+**`reset()`**
+
+_No docstring._
+
+**`reset_extruded_length()`**
+
+_No docstring._
+
+**`processGCodeLine(line)`**
+
+_No docstring._
+
+**`getTotalAxisTraveling()`**
+
+_No docstring._
+
+**`getTotalExtrusionTraveling()`**
+
+_No docstring._
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.utils.printersetup`
+
+Printer setup: the parts a printer has and the counter each part feeds.
+
+The counted parts follow the printer profile, as OctoPrint reports temperatures
+by it; the connector adds what the profile cannot say (kinematics, filament
+changer, air filter, fans) and decides which counters it can feed at all.
+
+#### Functions
+
+<details>
+<summary>Functions (18)</summary>
+
+**`fact(value, source, detail=None)`**
+
+_No docstring._
+
+**`fromProfile(profile)`**
+
+What the printer profile says beyond the heaters.
+
+A round bed means a delta; a rectangular one is taken as Cartesian, marked
+as assumed, since serial firmware does not report its kinematics. Several
+extruders on a shared nozzle mean a filament changer.
+
+**`fromSerial(firmwareData=None, capabilities=None)`**
+
+Facts from the firmware's M115 answer and its capability report.
+
+**`serialFanFacts(profile, indices=())`**
+
+The fans of a serial printer: per printer profile tool, plus M106 fans seen.
+
+**`fromMoonraker(settings)`**
+
+Facts from Klipper's configuration (configfile.settings, lower-case sections).
+
+**`bambuModel(value)`**
+
+The bpm model key ("a1_mini") of a PrinterModel value or name.
+
+**`fromBambu(model, capabilities=None, amsModels=None)`**
+
+Facts from the Bambu connector: model, capabilities and AMS units.
+
+**`fromPandaBreathPlugin(configured)`**
+
+A Panda Breath set up in the OctoPrint-PandaBreath plugin.
+
+**`mergeFacts(*parts)`**
+
+Later facts win, except that a printer source beats a plugin source.
+
+**`cleanOverrides(overrides)`**
+
+The stored overrides with unknown values replaced by auto.
+
+**`cleanDisabled(disabled)`**
+
+_No docstring._
+
+**`fanList(facts, profile=None)`**
+
+The fans of the facts, tool fans by tool first, then the others as found.
+
+A serial printer's hotend fans follow the printer profile, so with a profile
+they are worked out from it. Facts stored by versions before fans were counted
+hold names only; they count as no fans until the printer is detected again.
+
+**`counterAvailable(key, connector)`**
+
+Whether this connection can feed the counter; an unknown one feeds all.
+
+**`profileTools(profile)`**
+
+_No docstring._
+
+**`buildParts(profile, facts, disabled=(), taskUsage=None, enabled=())`**
+
+The counted parts with their counters, in display order.
+
+Each counter: key, available (the connection feeds it), reason when not,
+defaultOn, enabled (available and switched on) and the number of open tasks
+on it. A counter that is on by default is switched on unless in disabled, one
+that is off by default only when in enabled.
+
+**`activeCounters(profile, facts, disabled=(), enabled=())`**
+
+The keys of every counter that is counted, shown and published.
+
+**`profileWarnings(profile, facts)`**
+
+Where the printer reports other parts than the printer profile declares.
+
+**`propertiesPayload(facts)`**
+
+Every property as detected: value, source, detail and whether it is assumed.
+
+Kinematics nobody reported is unknown (value None); a part nobody reported
+is taken as not present (value "none" without a source).
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.utils.tasks`
+
+Maintenance tasks: which counters can trigger them, input checks and due state.
+
+#### class `TaskValidationError`
+
+Bases: `ValueError`
+
+The submitted task is not valid; messages lists every problem.
+
+#### Functions
+
+<details>
+<summary>Functions (8)</summary>
+
+**`counterValue(counters, key)`**
+
+The current value of a trigger counter, or None if the snapshot lacks it.
+
+**`availableCounters(counters, active=None)`**
+
+The counters a task can use: the counted ones (active, printer setup), or
+without a setup the fixed ones and every heater and fan counted so far.
+
+**`triggerValues(counters)`**
+
+Every trigger counter with a value, by trigger key.
+
+**`isNumber(value)`**
+
+_No docstring._
+
+**`validateTask(data, available, now=None, current=None)`**
+
+Checks a submitted task and returns its cleaned fields.
+
+available lists the counters a task may use; the counter of the task being
+edited (current) stays allowed, even if it is not reported right now.
+lastDone (a Unix timestamp, only for new tasks) must not lie after now.
+
+**`validateDone(data, now=None)`**
+
+Checks a "done" request; returns (note, doneAt as Unix timestamp or None).
+
+**`taskState(task, counters, now)`**
+
+Due state of a task: one part per trigger, the further one decides.
+
+task holds counter, interval, reference, intervalDays and since (Unix
+timestamp); now is a Unix timestamp. A part whose counter is missing
+has no progress and never makes the task due; neither does one whose
+counter is switched off (counterDisabled), which is marked disabled.
+
+**`alertTransition(alertedStatus, status)`**
+
+The state to alert for when a task climbs above its alerted state, else None.
+
+A drop is no transition: the alerted state only goes down when the task is
+changed or done, so a counter missing for a moment gives no second alert.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.utils.trips`
+
+Job and trip counters: what the lifetime counters added since a print or a reset.
+
+#### Functions
+
+<details>
+<summary>Functions (4)</summary>
+
+**`core(snapshot)`**
+
+The counters of a snapshot without its tracking start, as kept for a job or trip.
+
+**`difference(current, baseline)`**
+
+What current counted since baseline, in the same form; nothing goes below zero.
+
+A counter that baseline lacks (a heater, fan or extruder reported later) counts
+from zero; one that current lacks (stored before it was counted) is left out.
+
+**`tripState(key, entry, current, trackingStarted)`**
+
+The job or a trip as shown: when it started and what it counted.
+
+entry is the stored row (startedAt, endedAt, baseline, final) or None. A trip
+never reset counts from the tracking start, like the lifetime counters; without
+a print so far the job is None. A job runs until it has its final counters.
+
+**`tripStates(trips, current, trackingStarted)`**
+
+The job and every trip, by key; current is a counter snapshot.
+
+</details>
+
+## JavaScript
+
+### `octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-APIClient.js`
+
+REST client for the MaintenanceManagerProPlus blueprint routes.
+
+Author: Ajimaru
+License: AGPLv3
+
+#### `MaintenanceManagerProPlusAPIClient(pluginId, baseUrl)`
+
+Calls the plugin's blueprint routes; task methods return OctoPrint's promise.
+
+**Parameters**
+
+- `pluginId` (string): Plugin identifier.
+- `baseUrl` (string): OctoPrint's base URL.
+
+<details>
+<summary>Members (10)</summary>
+
+**`callCounters(responseHandler)`**
+
+Raw counters; later changes arrive as plugin messages.
+
+**Parameters**
+
+- `responseHandler` (function(Object)): Gets counters, trips, active and fans.
+
+**`resetTrip(key)`**
+
+Starts trip "a" or "b" again from zero; answers with the job and both trips.
+
+**Parameters**
+
+- `key` (string): Trip key.
+
+**Returns (Promise):** Request.
+
+**`callTasks()`**
+
+Loads the tasks with their state and the available counters.
+
+**Returns (Promise):** Request.
+
+**`createTask(task)`**
+
+Adds a task.
+
+**Parameters**
+
+- `task` (Object): Task fields.
+
+**Returns (Promise):** Request answering with the task list.
+
+**`updateTask(taskId, task)`**
+
+Changes a task.
+
+**Parameters**
+
+- `taskId` (number): Task id.
+- `task` (Object): Task fields.
+
+**Returns (Promise):** Request answering with the task list.
+
+**`deleteTask(taskId)`**
+
+Deletes a task; its history stays.
+
+**Parameters**
+
+- `taskId` (number): Task id.
+
+**Returns (Promise):** Request answering with the task list.
+
+**`markTaskDone(taskId, data)`**
+
+Marks a task as done.
+
+**Parameters**
+
+- `taskId` (number): Task id.
+- `data` (Object): Optional `note` and `doneAt`.
+
+**Returns (Promise):** Request answering with the task list.
+
+**`repeatTask(taskId)`**
+
+Brings back a completed one-time task.
+
+**Parameters**
+
+- `taskId` (number): Task id.
+
+**Returns (Promise):** Request answering with the task list.
+
+**`callSchedule(start, end)`**
+
+Log entries and open tasks with their due dates between two Unix timestamps.
+
+**Parameters**
+
+- `start` (number): Unix timestamp.
+- `end` (number): Unix timestamp.
+
+**Returns (Promise):** Request.
+
+**`callLog(limit)`**
+
+Loads the latest history entries.
+
+**Parameters**
+
+- `limit` (number): Maximum number of entries.
+
+**Returns (Promise):** Request.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-format.js`
+
+Display formatting for MaintenanceManagerProPlus, shared by navbar, tab and popup.
+Pure functions, so they also run under Node for the tests; exported as
+`MaintenanceManagerProPlusFormat` in the browser and as a CommonJS module.
+
+Author: Ajimaru
+License: AGPLv3
+
+<details>
+<summary>Members (40)</summary>
+
+**`formatDistance(mm, locale)`**
+
+Whole millimetres below 1 m, then metres or kilometres with three decimals.
+The unit is picked on the rounded value, so 999.6 mm reads 1.000 m.
+
+**`formatPrintTime(seconds, format)`**
+
+"dhms": 1d 04h 05m 09s, units after the first one zero-padded.
+"hms": 28:05:09, the hours keep counting past a day.
+
+**`extruderLabels(count, label)`**
+
+One extruder is just "Extruder", several are numbered from 1.
+
+**`fanToolCount(fans)`**
+
+The number of tools the fans belong to.
+
+**`fanLabel(fan, labels, tools)`**
+
+Names a fan of the printer setup; tool fans are numbered when there are several.
+
+**`counterRows(counters, options)`**
+
+The rows shown in navbar and popup: the lifetime counters.
+
+**`counterTable(counters, trips, options)`**
+
+The rows of the counter table: lifetime, job, trip A and trip B per counter.
+The rows follow the lifetime counters; a counter a job or trip lacks (a heater
+reported later) shows 0, and "-" stands for no job yet. Only here fans show.
+
+**`counterColumns(counters, trips, options)`**
+
+The heads of the counter table: lifetime, job, trip A and trip B, each with its
+title, since when (the date, the full time as tooltip) and whether it can be reset.
+Every column has every field, as the bindings read them all. options holds the
+texts, sprintf and the date formatters (Unix timestamp -&gt; text).
+
+**`counterKind(key)`**
+
+Trigger counters are times (seconds) or distances (millimetres).
+
+**`counterLabel(key, labels, tools)`**
+
+Names a trigger counter like the counter rows; tools counts the tool heaters,
+labels.fans lists the fans of the printer setup.
+
+**`toolHeaterCount(keys)`**
+
+Counts the tool heaters among counter keys.
+
+**Parameters**
+
+- `keys` (string[]): Counter keys.
+
+**Returns (number):** Number of `heater:tool<n>` keys.
+
+**`toDialogUnits(key, value)`**
+
+Intervals are entered and shown in hours, metres and days.
+
+**`fromDialogUnits(key, value)`**
+
+Converts a dialog value (hours or metres, comma allowed) back to seconds or millimetres.
+
+**Parameters**
+
+- `key` (string): Counter key.
+- `value` ((string|number)): Value as entered.
+
+**Returns (?number):** Value in the counter's unit, null when not a number.
+
+**`dialogUnit(key)`**
+
+Unit shown in the task dialog for a counter.
+
+**Parameters**
+
+- `key` (string): Counter key.
+
+**Returns (string):** `h` for times, `m` for distances.
+
+**`partText(kind, part, locale)`**
+
+"312 h / 500 h", "2.5 d / 180 d"; an unknown counter reads "- / 500 h".
+
+**`progressPercent(progress)`**
+
+Progress as a whole percentage for a progress bar, clamped to 0–100.
+
+**Parameters**
+
+- `progress` (?number): Share of the interval used.
+
+**Returns (number):** Percentage.
+
+**`worstStatus(tasks)`**
+
+The most urgent status among tasks.
+
+**Parameters**
+
+- `tasks` (Object[]): Tasks with their state.
+
+**Returns (string):** `ok`, `soon` or `due`.
+
+**`countStatus(tasks, status)`**
+
+Counts the tasks with a given status.
+
+**Parameters**
+
+- `tasks` (Object[]): Tasks with their state.
+- `status` (string): `ok`, `soon` or `due`.
+
+**Returns (number):** Number of tasks.
+
+**`pendingAlerts(tasks, lastSeen)`**
+
+Tasks this browser has not been told about: alerted after lastSeen (a Unix
+timestamp). Without lastSeen, on a browser's first visit, every task that is due
+soon or due counts.
+
+**`mergeAlerts(shown, incoming)`**
+
+Adds new alerts to the shown ones; a task that climbs again replaces its entry.
+
+**`currentAlerts(shown, tasks)`**
+
+Keeps the shown alerts whose task is still due soon or due, with its current state.
+
+**`alertSummary(entries)`**
+
+What the notice shows: due tasks first; seen is what the browser keeps once it is closed.
+
+**`dueForPrintStart(tasks)`**
+
+Open tasks with alerts on that are due now, for the print start warning.
+
+**`usedText(entry, options)`**
+
+What a task used between two completions: "312 h Hotend heater · 41 d".
+
+**`historyKey(entry)`**
+
+Key of a task in the history; deleted tasks keep theirs by id.
+
+**`historyRows(entries, options, filter)`**
+
+History rows (entries newest first), optionally only those of one task (a historyKey).
+The newest entry of a completed one-time task can repeat it; options.tasks are the tasks.
+
+**`historyFilterOptions(entries)`**
+
+One filter option per task in the history, by name; the newest name wins.
+
+**`taskRows(tasks, options)`**
+
+The rows of the task table: one progress bar per trigger, the further one first.
+Completed one-time tasks are left out.
+
+**`dateInputValue(date)`**
+
+Value of an &lt;input type="date"&gt; for the local day of a Date.
+
+**`dateInputToTimestamp(value, now)`**
+
+Unix timestamp of the local start of an &lt;input type="date"&gt; day.
+Empty or today gives null, so the server takes the current time.
+
+**`fill(template, values)`**
+
+Fills "%(name)s" placeholders like _.sprintf, which the tests do not have.
+
+**`firstDayOfWeek(setting, localeFirstDay)`**
+
+0 = Sunday ... 6 = Saturday; "locale" takes the first day of the language.
+
+**`rotateWeekdays(names, firstDay)`**
+
+Weekday names given Sunday first (as moment has them), starting at firstDay.
+
+**`scheduleWeeks(year, month, firstDay, today)`**
+
+The whole weeks a month (0-11) touches; each day with its key and day number,
+and whether it lies in the month and is today.
+
+**`scheduleRange(weeks)`**
+
+Unix timestamps from the first shown day to the end of the last one.
+
+**`scheduleEntries(data, today)`**
+
+Entries by day key: log entries on the day they were done, open tasks on the
+day they fall due; a due task stays on today. Most urgent first.
+
+**`rateText(rate, key, options)`**
+
+"Ø 1.6 h per day, last 30 days"; options.labels has the two templates.
+
+**`leftText(task, options)`**
+
+What the counter trigger of a task has left: "8 h left".
+
+**`dayDifference(timestamp, today)`**
+
+Calendar days from today to the local day of a Unix timestamp.
+
+**`dateOnlyFormat(format)`**
+
+The date part of a moment date and time format: "YYYY-MM-DD HH:mm" -&gt; "YYYY-MM-DD".
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-mqtt.js`
+
+Shared MQTT settings tab: topic preview, status line and the field adapter.
+Keep this file identical in SpoolManagerExtended, TempETA and
+MaintenanceManagerProPlus; only NAMESPACE differs. Pure functions run under
+Node for the tests.
+
+Author: Ajimaru
+License: AGPLv3
+
+<details>
+<summary>Members (9)</summary>
+
+**`slugify(value)`**
+
+Same rules as slugify() in mqttcore.py.
+
+**Parameters**
+
+- `value` (any): Instance name or other text.
+
+**Returns (string):** Lower case with `_` for everything else; `octoprint` when empty.
+
+**`cleanTopic(value, fallback)`**
+
+Same rules as cleanTopic() in mqttcore.py.
+
+**Parameters**
+
+- `value` (any): Topic as entered.
+- `fallback` (string): Returned when nothing is left.
+
+**Returns (string):** Topic without wildcards and outer slashes.
+
+**`stateTopic(base, instance, append)`**
+
+The plugin's topic root, with or without the instance name.
+
+**Parameters**
+
+- `base` (string): Base topic.
+- `instance` (string): Instance name.
+- `append` (boolean): Whether to append the instance name.
+
+**Returns (string):** Topic.
+
+**`topicList(base, instance, append, entries)`**
+
+entries: [{suffix, note}]; suffix "" is the state topic itself.
+
+**Parameters**
+
+- `base` (string): Base topic.
+- `instance` (string): Instance name.
+- `append` (boolean): Whether to append the instance name.
+- `entries` (Object[]): Topic suffixes with notes.
+
+**Returns (Object[]):** `{topic, note}` for the topic preview.
+
+**`deviceName(product, instance)`**
+
+Same as Identity.device() in mqttcore.py.
+
+**Parameters**
+
+- `product` (string): Plugin name shown in Home Assistant.
+- `instance` (string): Instance name.
+
+**Returns (string):** Device name, e.g. `TempETA (workshop)`.
+
+**`ageText(seconds, t)`**
+
+Describe how long ago something happened.
+
+**Parameters**
+
+- `seconds` (number): Age in seconds.
+- `t` (Function): gettext function.
+
+**Returns (string):** "just now", "… s ago", "… min ago" or "… h ago"; empty for invalid input.
+
+**`statusView(status, t)`**
+
+Three badges: state "ok", "warn" or "off" plus a label and an optional detail.
+
+**Parameters**
+
+- `status` (?Object): Status from the plugin API, or null while loading.
+- `t` (Function): gettext function.
+
+**Returns (Object):** Badges `plugin`, `broker` and `ha`, each with `state` and `text`.
+
+**`createSettings(ko, options)`**
+
+Knockout adapter the shared tab template binds to.
+
+**Parameters**
+
+- `ko` (Object): Knockout.
+- `options` (Object): Adapter options.
+- `options.settings` (Function): The plugin's settings observables, or null before load.
+- `options.keys` (Object): Setting name for each of KEYS.
+- `options.topics` (Function): Returns `[{suffix, note}]` of the plugin's topics.
+- `options.fetchStatus` (Function): Returns a promise of `{status, instancePlaceholder}`.
+- `[options.available]` (Function): Returns false to disable the whole tab.
+- `options.product` (string): Device name in Home Assistant, before the instance.
+- `options.defaults` (Object): `{base, prefix}`.
+- `options.interval` (Object): `{min, max, step}` of the publish interval.
+
+**Returns (Object):** Computed fields and `refresh()` for the template.
+
+**`refresh()`**
+
+Load the MQTT status and the instance-name placeholder from the plugin.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-setup.js`
+
+Settings tab "Printer setup": the detected parts, the counter each one feeds and
+the switches. The view builders are pure, so they also run under Node for the tests;
+exported as `MaintenanceManagerProPlusSetup` in the browser and as a CommonJS module.
+
+Author: Ajimaru
+License: AGPLv3
+
+<details>
+<summary>Members (10)</summary>
+
+**`fill(template, values)`**
+
+Fills "%(name)s" and "%(name)d" placeholders.
+
+**Parameters**
+
+- `template` (string): Text with placeholders.
+- `values` (Object): Values by name.
+
+**Returns (string):** Filled text.
+
+**`effectiveValue(detected, override)`**
+
+The value in use: the one set here, else the detected one (null if unknown).
+
+**Parameters**
+
+- `detected` (Object): Detected property with its value.
+- `override` (string): Setting, `auto` for the detected value.
+
+**Returns ({value: any, manual: boolean):** } Value in use and whether it was set here.
+
+**`propertyRows(data, options)`**
+
+One row per property: the choices with "Auto (detected: ...)" first.
+
+**Parameters**
+
+- `data` (Object): /printersetup payload.
+- `options` (Object): Overrides, labels and texts.
+
+**Returns (Object[]):** Rows.
+
+**`partRows(data, state, options)`**
+
+One row per part: the counted ones from the server (the fans last), then the
+parts the properties add.
+
+**Parameters**
+
+- `data` (Object): /printersetup payload.
+- `state` (Object): Switched counters and overrides.
+- `options` (Object): `t` (gettext) and `counterLabel`.
+
+**Returns (Object[]):** Rows.
+
+**`warningTexts(data, t)`**
+
+Where the printer reports other parts than the printer profile declares.
+
+**Parameters**
+
+- `data` (Object): /printersetup payload.
+- `t` (function(string): string): gettext.
+
+**Returns (string[]):** Warnings.
+
+**`statusView(data, options)`**
+
+The status line: connection, model, printer profile and when it was detected.
+
+**Parameters**
+
+- `data` (Object): /printersetup payload.
+- `options` (Object): Date formatter and texts.
+
+**Returns (Object):** Fields of the status line.
+
+**`createSettings(ko, options)`**
+
+The knockout side of the tab.
+
+**Parameters**
+
+- `ko` (Object): Knockout.
+- `options` (Object): settings() gives the plugin's settings (observables) or null; fetch() and detect() return promises of the /printersetup payload; also counterLabel(key), formatDate(timestamp) and gettext.
+
+**Returns (Object):** Observables and actions bound by the settings tab.
+
+**`setCounter(key, on, defaultOn)`**
+
+A counter on by default is kept in disabledCounters while off, one off by
+default in enabledCounters while on.
+
+**Parameters**
+
+- `key` (string): Counter key.
+- `on` (boolean): Switched on.
+- `defaultOn` (boolean): Whether the counter is on by default.
+
+**`refresh()`**
+
+Loads the printer setup from the server.
+
+**`detect()`**
+
+Reads the connected printer again.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus.js`
+
+View model for MaintenanceManagerProPlus: navbar menu, tab with the counters, the
+schedule and the maintenance tasks, the alerts and the optional popup; plus the
+settings view model that binds the printer setup and MQTT tabs.
+
+Author: Ajimaru, based on work of OllisGit
+License: AGPLv3
+
+#### `MaintenanceManagerProPlusViewModel(parameters)`
+
+Navbar menu, Maintenance tab, dialogs, alerts and popup.
+
+**Parameters**
+
+- `parameters` (Array): settingsViewModel and loginStateViewModel.
+
+<details>
+<summary>Members (31)</summary>
+
+**`resetTrip(column)`**
+
+Asks, then starts a trip from zero (permission Manage maintenance).
+
+**Parameters**
+
+- `column` (Object): Trip column of the counter table.
+
+**`formatSince(timestamp)`**
+
+Date and time of a Unix timestamp, `-` without one.
+
+**Parameters**
+
+- `timestamp` (?number): Unix timestamp.
+
+**Returns (string):** Text.
+
+**`loadTasks()`**
+
+Loads the tasks and shows alerts this browser has not seen yet.
+
+**`loadHistory()`**
+
+Loads the latest task history entries.
+
+**`showTaskDialog(task)`**
+
+Opens the task dialog, empty for a new task.
+
+**Parameters**
+
+- `[task]` (Object): Task to edit.
+
+**`editTask(row)`**
+
+Opens the task dialog for a row of the task list.
+
+**Parameters**
+
+- `row` (Object): Task row.
+
+**`saveTask()`**
+
+Validates the task dialog and creates or updates the task.
+
+**`repeatTask(row)`**
+
+A completed one-time task (a history row) comes back and counts from now.
+
+**Parameters**
+
+- `row` (Object): History row.
+
+**`deleteTask(row)`**
+
+Asks, then deletes a task; its history stays.
+
+**Parameters**
+
+- `row` (Object): Task row.
+
+**`showDoneDialog(row)`**
+
+Opens the done dialog with today's date.
+
+**Parameters**
+
+- `row` (Object): Task row or task with `id`, `name` and `recurring`.
+
+**`saveDone()`**
+
+Marks the task of the done dialog as done.
+
+**`loadSchedule()`**
+
+Loads the done entries and open tasks of the shown month.
+
+**`showScheduleDetail(chip)`**
+
+Opens the details of a schedule entry.
+
+**Parameters**
+
+- `chip` (Object): Schedule entry as bound in the calendar.
+
+**`scheduleDone()`**
+
+Opens the done dialog for the task shown in the schedule details.
+
+**`scheduleEdit()`**
+
+Opens the task dialog for the task shown in the schedule details.
+
+**`loadCounters()`**
+
+Loads the counters, trips, active counters and fans.
+
+**`openTab()`**
+
+Shows the Maintenance tab.
+
+**`openTasks()`**
+
+Shows the task list of the Maintenance tab.
+
+**`showPopup()`**
+
+Shows the counter popup in the lower right corner.
+
+**`hidePopup()`**
+
+Removes the counter popup.
+
+**`applyPopupSetting()`**
+
+Shows or hides the popup as the setting and the login say.
+
+**`onBeforePrintStart(callback)`**
+
+Called by OctoPrint before a print starts from its UI; false holds the start
+back until the dialog calls callback.
+
+**Parameters**
+
+- `callback` (function()): Starts the print.
+
+**Returns ((boolean|undefined)):** false while the dialog asks.
+
+**`onBeforeBinding()`**
+
+Follows the popup and week start settings once they are loaded.
+
+**`onAfterBinding()`**
+
+Bootstrap modals inside the tab pane would sit in its stacking context;
+moved nodes keep their bindings.
+
+**`onStartupComplete()`**
+
+Loads counters, tasks and history once the UI is up.
+
+**`onUserLoggedIn()`**
+
+Also reloads the manage permission of the new user.
+
+**`onUserLoggedOut()`**
+
+Clears everything user-specific and closes popup and notices.
+
+**`onSettingsSaved()`**
+
+Turning alerts on shows what this browser has not seen yet; the printer setup
+may offer other counters to the tasks now.
+
+**`onServerReconnect()`**
+
+After an OctoPrint restart the counters may have moved on.
+
+**`onAfterTabChange()`**
+
+Reloads the history or the schedule when their sub-tab is shown.
+
+**`onDataUpdaterPluginMessage(plugin, data)`**
+
+Applies pushed counters and tasks and shows alerts and print start warnings.
+
+**Parameters**
+
+- `plugin` (string): Plugin identifier.
+- `data` (Object): Message payload.
+
+</details>
+
+#### `MaintenanceManagerProPlusSettingsViewModel(parameters)`
+
+The settings dialog: its panes bind settings.plugins.&lt;id&gt;.*, the MQTT tab the adapter.
+
+**Parameters**
+
+- `parameters` (Array): settingsViewModel.
+
+<details>
+<summary>Members (2)</summary>
+
+**`onBeforeBinding()`**
+
+Binds the plugin's settings once they are loaded.
+
+**`onSettingsShown()`**
+
+Refreshes the MQTT status line and the printer setup.
+
+</details>
