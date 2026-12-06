@@ -5,7 +5,7 @@ when the settings are saved.
 
 ## Printer setup
 
-![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/settings-setup.png)
+![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978/assets/img/settings-setup.png)
 
 The tab shows the parts of the printer and the counter each part feeds. The status line at
 the top names the connection, the printer model, the printer profile and when the printer
@@ -33,7 +33,7 @@ was last read; **Detect again** reads the connected printer once more.
 
 | Setting | Default | Effect |
 | --- | --- | --- |
-| Kinematics | Auto | Cartesian, CoreXY, delta or other, where the detection is wrong or the printer cannot tell |
+| Kinematics | Auto | Cartesian, CoreXY, delta or other, where the detection is wrong or the printer cannot tell; CoreXY adds the motor counters |
 | Filament changer | Auto | present or not present; on a single nozzle it adds the filament change counter |
 | External chamber heater | Auto | present or not present |
 | Air filter | Auto | present or not present |
@@ -56,15 +56,21 @@ Every counter can be switched off here; the tab tells how many tasks use each co
   only.
 - Each tool head has its extruder; with several heads also its tool change counter. The
   filament changer has the filament change counter.
-- On Bambu and Moonraker connections, axis and extruder travel, tool and filament changes
-  come from the print file; manual moves are not counted. Bambu has no per-head counters:
+- On CoreXY, CoreXZ and hybrid kinematics the motion system also has a counter for each
+  motor that drives two axes, with the axes it follows (*Motor A (X+Y)*). Klipper names the
+  kinematics; choosing CoreXY here counts like a CoreXY. Motor counters start at zero, as
+  the earlier axis travel cannot be split into motor travel; delta printers have none yet.
+  They follow the position the G-code gives, so jog moves before homing are counted from
+  an assumed position.
+- On Bambu and Moonraker connections, axis and extruder travel, motor travel, tool and
+  filament changes come from the print file; manual moves are not counted. Bambu has no per-head counters:
   its print files name filament slots, not nozzles.
 - On a serial printer, prints from its SD card count these counters only for files
   uploaded through OctoPrint; the note shows unless the firmware reports no SD card.
 
 ## Display
 
-![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/settings-display.png)
+![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978/assets/img/settings-display.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -74,7 +80,7 @@ Every counter can be switched off here; the tab tells how many tasks use each co
 
 ## Alerts
 
-![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/settings-alerts.png)
+![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978/assets/img/settings-alerts.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -86,7 +92,7 @@ A task with *Alerts* turned off in the task dialog raises neither. See
 
 ## MQTT
 
-![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/settings-mqtt.png)
+![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978/assets/img/settings-mqtt.png)
 
 Publishing needs the [OctoPrint-MQTT](https://plugins.octoprint.org/plugins/mqtt/) plugin,
 which holds the broker connection (host, login, TLS). Without it the settings are kept but
