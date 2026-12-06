@@ -5,7 +5,7 @@ when the settings are saved.
 
 ## Printer setup
 
-![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/settings-setup.png)
+![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/settings-setup.png)
 
 The tab shows the parts of the printer and the counter each part feeds. The status line at
 the top names the connection, the printer model, the printer profile and when the printer
@@ -59,10 +59,12 @@ Every counter can be switched off here; the tab tells how many tasks use each co
 - On Bambu and Moonraker connections, axis and extruder travel, tool and filament changes
   come from the print file; manual moves are not counted. Bambu has no per-head counters:
   its print files name filament slots, not nozzles.
+- On a serial printer, prints from its SD card count these counters only for files
+  uploaded through OctoPrint; the note shows unless the firmware reports no SD card.
 
 ## Display
 
-![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/settings-display.png)
+![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/settings-display.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -72,7 +74,7 @@ Every counter can be switched off here; the tab tells how many tasks use each co
 
 ## Alerts
 
-![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/settings-alerts.png)
+![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/settings-alerts.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -84,7 +86,7 @@ A task with *Alerts* turned off in the task dialog raises neither. See
 
 ## MQTT
 
-![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/settings-mqtt.png)
+![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/settings-mqtt.png)
 
 Publishing needs the [OctoPrint-MQTT](https://plugins.octoprint.org/plugins/mqtt/) plugin,
 which holds the broker connection (host, login, TLS). Without it the settings are kept but

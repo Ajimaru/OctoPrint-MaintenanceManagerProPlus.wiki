@@ -62,7 +62,8 @@ printer. Arcs are measured along the curve, so arc fitting in the slicer or ArcW
 no difference. Moves from OctoPrint's *Control* tab count as well. Not counted:
 
 - homing, and moves started on the printer's own display
-- prints running from the printer's SD card (their print time is counted)
+- prints from the printer's SD card of files that did not come through OctoPrint (see
+  below; their print time is counted)
 
 ### Tool heads and filament changes
 
@@ -85,9 +86,22 @@ position or Bambu's current layer. Prints started on the printer count too; move
 hand (*Control* tab, terminal) do not. A cancelled print counts up to where it stopped; a
 print already running when OctoPrint starts counts from there on.
 
+### Prints from a serial printer's SD card
+
+A print running from the printer's SD card gets no G-code from OctoPrint either, and the
+printer cannot hand the file back. So the file is read while it is uploaded through
+OctoPrint (*Upload to SD*); the plugin keeps support points along it and follows the
+printer's position in the file (`M27`) during the print. A cancelled print counts up to
+where it stopped.
+
+Files written to the card some other way (on a computer, or copied or moved there from
+OctoPrint's own storage) are not known: their travel is not counted, and the log says so
+at print start. A file on the card that no longer matches its upload (another size) is
+not counted either. The printer setup notes this on a serial printer's travel counters.
+
 ## Navbar menu
 
-![Navbar menu with due tasks and the lifetime counters](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/navbar-menu.png)
+![Navbar menu with due tasks and the lifetime counters](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/navbar-menu.png)
 
 The gauge icon in the navbar takes the colour of the most urgent task. Its menu says how many
 tasks are due or due soon (a click opens the task list) and lists the lifetime counters; fan
@@ -100,7 +114,7 @@ update live while printing.
 
 ### Counters
 
-![Counters sub-tab: lifetime, last job, Trip A and Trip B](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/counters.png)
+![Counters sub-tab: lifetime, last job, Trip A and Trip B](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/counters.png)
 
 | Column | Counts |
 | --- | --- |
@@ -121,7 +135,7 @@ language. Times read `1d 04h 05m 09s`, or `28:05:09` (see [Display](Configuratio
 
 ### Task list
 
-![Task list sub-tab: one task due, one due soon, the others in time](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/task-list.png)
+![Task list sub-tab: one task due, one due soon, the others in time](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/task-list.png)
 
 The list shows the maintenance tasks, most urgent first, each with a progress bar per
 trigger:
@@ -137,7 +151,7 @@ badges, and the navbar icon takes the colour of the most urgent task.
 
 **Add task** and the pencil button open the task dialog:
 
-![Dialog to edit a one-time maintenance task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/task-dialog.png)
+![Dialog to edit a one-time maintenance task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/task-dialog.png)
 
 | Field | Meaning |
 | --- | --- |
@@ -155,7 +169,7 @@ A new task counts from now; for the days you can enter when it was last done.
 
 **Done** asks for the day (today or earlier) and an optional note:
 
-![Done dialog of a recurring task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/done-dialog.png)
+![Done dialog of a recurring task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/done-dialog.png)
 
 - A **recurring** task starts again, its counter from the current value and its days from
   the done date.
@@ -165,7 +179,7 @@ A new task counts from now; for the days you can enter when it was last done.
 
 ### Task history
 
-![Task history sub-tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/task-history.png)
+![Task history sub-tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/task-history.png)
 
 Every *Done* goes to the history with what the task used since it was last done (or
 added), such as `312 h Hotend heater · 41 d`. The history can be narrowed to one task and
@@ -173,7 +187,7 @@ keeps its entries when the task is deleted.
 
 ### Schedule
 
-![Schedule sub-tab with a done, a due, a due-soon and a planned task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/schedule.png)
+![Schedule sub-tab with a done, a due, a due-soon and a planned task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/schedule.png)
 
 The schedule shows a month at a time: every *Done* on the day it was done, and every open
 task on the day it falls due.
@@ -188,9 +202,9 @@ Clicking an entry opens its details: when the task is due and why, both triggers
 it takes and its notes, with *Done* and *Edit* for users who may manage tasks. A done entry
 shows what the task used and when it is due next.
 
-![Details of a task due soon in the schedule](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/schedule-task.png)
+![Details of a task due soon in the schedule](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/schedule-task.png)
 
-![Details of a done entry in the schedule](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/schedule-done.png)
+![Details of a done entry in the schedule](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/schedule-done.png)
 
 ## How a task falls due
 
@@ -220,13 +234,13 @@ a notice with a link to the task list, and an MQTT message goes out. Each change
 once, and a restart doesn't repeat it. A browser that was closed at the time shows what it
 missed the next time it is opened, until its notice is closed.
 
-![Alert notice: one task due, one due soon](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/alert-notice.png)
+![Alert notice: one task due, one due soon](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/alert-notice.png)
 
 **Warn at print start**: a print started in OctoPrint while tasks are due asks first. A
 print started elsewhere (on the printer's display, in another interface or through the API)
 can't be held back; open browsers get a notice once it runs.
 
-![Print start warning listing the due task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/print-start-warning.png)
+![Print start warning listing the due task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/print-start-warning.png)
 
 Only what use and time bring about is alerted. Your own changes, such as adding a task that
 is already due or making an interval shorter, are not. *Done* starts the alerts of a
@@ -235,7 +249,7 @@ start warning, but it still shows when it is due.
 
 ## Counter popup
 
-![Counter popup in the lower right corner](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/popup.png)
+![Counter popup in the lower right corner](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6ee529e66bf79332421e39a7e8cfe4efb4a70396/assets/img/popup.png)
 
 As in the original plugin, the lifetime counters can also show in a popup in the lower
 right corner. It is off by default and switched on in [Display](Configuration#display).
@@ -267,7 +281,7 @@ Reports and per-part tracking, planned in the original project, are not implemen
 
 | Symptom | Cause and fix |
 | --- | --- |
-| Axis and extruder travel stay at zero | the counters are off in the printer setup, or the connection is neither serial, Bambu nor Klipper; on Bambu and Klipper the log says when the print file could not be fetched |
+| Axis and extruder travel stay at zero | the counters are off in the printer setup, or the connection is neither serial, Bambu nor Klipper; on Bambu and Klipper the log says when the print file could not be fetched; an SD print counts only files uploaded through OctoPrint |
 | A heater is not counted | it is not in the printer profile, or the connector passes on no temperature for it |
 | A fan is missing | only part cooling and hotend fans count from the start; switch the others on in the printer setup |
 | Task shows *Counter off* | its counter is switched off in the printer setup; the task waits on its days only |

@@ -1,10 +1,10 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`6752c4c`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/6752c4c313ac05c058a9d530858934a59998a38b)
+> Generated from the Python docstrings and JSDoc comments at commit [`6ee529e`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/6ee529e66bf79332421e39a7e8cfe4efb4a70396)
 > on every wiki sync. Edit the source code, not this page.
 
-**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
+**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
 
 **JavaScript:** [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-APIClient.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-apiclientjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-format.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-formatjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-mqtt.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-mqttjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-setup.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-setupjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplusjs)
 
@@ -101,7 +101,7 @@ start and end (datetimes) limit them to entries done in [start, end).
 Bases: `MaintenanceManagerProPlusAPI`, `octoprint.plugin.StartupPlugin`, `octoprint.plugin.ShutdownPlugin`, `octoprint.plugin.SettingsPlugin`, `octoprint.plugin.AssetPlugin`, `octoprint.plugin.TemplatePlugin`, `octoprint.plugin.EventHandlerPlugin`
 
 <details>
-<summary>Methods (26)</summary>
+<summary>Methods (27)</summary>
 
 **`is_template_autoescaped()`**
 
@@ -178,6 +178,10 @@ from OctoPrint's UI has asked already (onBeforePrintStart).
 **`on_event(event, payload)`**
 
 _No docstring._
+
+**`filePreprocessorHook(path, file_object, *args, **kwargs)`**
+
+Copies G-code uploads while the printer's storage cannot hand files back.
 
 **`capabilityReportHook(comm_instance, capabilities, *args, **kwargs)`**
 
@@ -491,11 +495,13 @@ The speeds of the counted fans of a Bambu or Moonraker printer.
 
 ### `octoprint_MaintenanceManagerProPlus.services.JobTravelService`
 
-Counts axis and extruder travel of Bambu and Moonraker prints from the print file.
+Counts axis and extruder travel of prints whose G-code OctoPrint does not send.
 
-These connectors pass on no G-code, so the job's file is fetched and followed up
-to the point the printer has reached: Klipper's byte position, Bambu's layer.
-Moves sent by hand (jog, terminal) are not counted.
+Bambu and Moonraker pass on no G-code, so the job's file is fetched and followed up
+to the point the printer has reached: Klipper's byte position, Bambu's layer. A
+serial printer printing from its SD card reports its byte position too; its file
+cannot be fetched, so the support points kept from the upload stand in for it.
+Moves sent by hand (jog, terminal) are not counted on Bambu and Moonraker.
 
 #### class `JobTravelService`
 
@@ -516,7 +522,8 @@ _No docstring._
 
 **`jobStarted()`**
 
-A print started; on Bambu and Moonraker its file is fetched and followed.
+A print started; on Bambu and Moonraker its file is fetched and followed,
+from a serial printer's SD card its upload's support points.
 
 **`jobDone()`**
 
@@ -655,6 +662,79 @@ Reads what the connected printer tells; None while none is connected.
 **`payload(taskUsage=None)`**
 
 What the settings tab shows: connection, profile, properties and parts.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.services.SdUploadService`
+
+Keeps the support points of G-code files uploaded to a serial printer's SD card.
+
+The serial connector cannot read a file on the card back, so the upload is copied on
+its way through OctoPrint (wrapUpload). FILE_ADDED tells where it went: a copy for the
+card is analysed in the background (utils/sdprint.py), any other copy is dropped. The
+result is kept per file on the card, across restarts.
+
+OctoPrint fires FILE_ADDED when the transfer to the card starts, so the analysis may
+still run when the print starts; isPending() tells that apart from an unknown file.
+
+#### class `TeeStream`
+
+Bases: `io.RawIOBase`
+
+Passes a stream on and writes a copy of everything read to copyFile.
+
+onEnd(complete) is called once: True when the source ran dry, False when the
+stream was closed before.
+
+<details>
+<summary>Methods (3)</summary>
+
+**`readable()`**
+
+_No docstring._
+
+**`readinto(buffer)`**
+
+_No docstring._
+
+**`close()`**
+
+_No docstring._
+
+</details>
+
+#### class `SdUploadService`
+
+<details>
+<summary>Methods (7)</summary>
+
+**`start()`**
+
+Removes copies left by uploads OctoPrint did not see end.
+
+**`wrapUpload(path, fileObject)`**
+
+Takes a copy of an upload; returns the file object to hand on.
+
+**`onFileAdded(storage, path)`**
+
+Analyses the copy of a file that went to the card, drops any other.
+
+**`onTransferFailed(path)`**
+
+The file never got onto the card complete; its analysis is dropped.
+
+**`onFileRemoved(storage, path)`**
+
+_No docstring._
+
+**`lookup(path)`**
+
+The analysis of a file on the card, or None.
+
+**`isPending(path)`**
+
+Whether the upload of this file is still copied or analysed.
 
 </details>
 
@@ -1080,7 +1160,7 @@ filamentChanges); axes in mm, extrusion (mm) and tool changes per tool head.
 #### Functions
 
 <details>
-<summary>Functions (4)</summary>
+<summary>Functions (5)</summary>
 
 **`extractGcode(source, plate, target)`**
 
@@ -1103,6 +1183,10 @@ Where the given layer starts: everything before it is printed.
 **`gcodeOf(line)`**
 
 The command of a file line without its comment, or an empty string.
+
+**`travelDelta(totals, before)`**
+
+What was added from before to totals, both shaped like take()'s result.
 
 </details>
 
@@ -1586,7 +1670,7 @@ Whether the counter is worked out from G-code, sent or in the print file.
 
 Whether this connection can feed the counter; an unknown one feeds all.
 
-**`counterNote(key, connector)`**
+**`counterNote(key, connector, facts=None)`**
 
 What to know about where the counter comes from on this connection, or None.
 
@@ -1629,6 +1713,75 @@ Every property as detected: value, source, detail and whether it is assumed.
 
 Kinematics nobody reported is unknown (value None); a part nobody reported
 is taken as not present (value "none" without a source).
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.utils.sdprint`
+
+Travel of prints from a serial printer's SD card, worked out when the file is uploaded.
+
+A serial printer cannot hand a file on its card back, so the upload is run through an
+odometer on its way to the card. Support points tie offsets on the card to the totals
+reached there. OctoPrint streams each line without its comment and drops blank lines;
+the firmware ends each line on the card with its own line end.
+
+#### class `PointCursor`
+
+Hands out the travel up to an offset on the card, like gcodefile.GCodeCursor.
+
+Axes and extrusion are interpolated between support points; tool and filament
+changes count once the point after them is passed.
+
+<details>
+<summary>Methods (5)</summary>
+
+**`close()`**
+
+_No docstring._
+
+**`advanceTo(target)`**
+
+_No docstring._
+
+**`advanceToEnd()`**
+
+_No docstring._
+
+**`skipTo(target)`**
+
+Moves to target without handing out what it covered.
+
+**`take()`**
+
+The travel since the last take, shaped like GCodeCursor.take().
+
+</details>
+
+#### Functions
+
+<details>
+<summary>Functions (4)</summary>
+
+**`stripComment(line)`**
+
+Cuts a line at the first ";" not escaped by a backslash, as OctoPrint does.
+
+**`streamedLine(line)`**
+
+The line as OctoPrint streams it to the card, or None when it is not sent.
+
+**`analyse(path, tools=1, filamentChanger=False, samples=SAMPLES)`**
+
+Runs a G-code file through an odometer and returns its support points.
+
+The result: bytes and lines sent to the card (without line ends), the tool setup
+used, and the points, the last one at the end of the file.
+
+**`lineEnd(analysis, sdSize=None)`**
+
+Bytes per line end on the card, fitted to the file's size there.
+
+DEFAULT_LINE_END without a size; None when the size does not fit the analysis.
 
 </details>
 
