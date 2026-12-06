@@ -1,10 +1,10 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`d1a4a83`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978)
+> Generated from the Python docstrings and JSDoc comments at commit [`50257ea`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/50257eabd6ef4784732353a8c32805df9327ef2e)
 > on every wiki sync. Edit the source code, not this page.
 
-**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
+**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
 
 **JavaScript:** [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-APIClient.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-apiclientjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-format.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-formatjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-mqtt.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-mqttjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-setup.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-setupjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplusjs)
 
@@ -17,7 +17,7 @@ SQLite storage of the counters and maintenance tasks, kept apart per OctoPrint i
 #### class `DatabaseManager`
 
 <details>
-<summary>Methods (16)</summary>
+<summary>Methods (20)</summary>
 
 **`initialize()`**
 
@@ -63,6 +63,24 @@ The facts last detected for this instance and when, or None.
 
 _No docstring._
 
+**`loadFilters()`**
+
+The air filters of this instance, oldest first.
+
+**`createFilter(fields)`**
+
+Stores a new air filter; its run time starts at zero. Returns it with its id.
+
+**`updateFilter(filterId, fields, forgetBase=False)`**
+
+Changes an air filter; returns it, or None if this instance has no such filter.
+
+forgetBase drops the last reading of a printer counter.
+
+**`deleteFilter(filterId)`**
+
+Deletes an air filter; returns False if there was none.
+
 **`loadTasks()`**
 
 All tasks of this instance, oldest first.
@@ -101,7 +119,7 @@ start and end (datetimes) limit them to entries done in [start, end).
 Bases: `MaintenanceManagerProPlusAPI`, `octoprint.plugin.StartupPlugin`, `octoprint.plugin.ShutdownPlugin`, `octoprint.plugin.SettingsPlugin`, `octoprint.plugin.AssetPlugin`, `octoprint.plugin.TemplatePlugin`, `octoprint.plugin.EventHandlerPlugin`
 
 <details>
-<summary>Methods (27)</summary>
+<summary>Methods (30)</summary>
 
 **`is_template_autoescaped()`**
 
@@ -118,6 +136,18 @@ The counted keys of the printer setup; None counts and shows everything.
 **`fanInfo()`**
 
 Every fan of the printer setup (id, role, tool, assumed), for the labels.
+
+**`filterInfo()`**
+
+Every air filter (id, name, place, source, ref, manual, running), for the UI.
+
+**`filter_tick()`**
+
+Runs on the counter timer: works out which air filters run.
+
+**`set_filter_manual(filterId, on)`**
+
+Switches an air filter run by hand, as asked via MQTT; False if it cannot be.
 
 **`on_counters_changed(active)`**
 
@@ -228,7 +258,7 @@ _No docstring._
 Bases: `octoprint.plugin.BlueprintPlugin`
 
 <details>
-<summary>Methods (21)</summary>
+<summary>Methods (25)</summary>
 
 _staticmethod_ **`countersPayload(values)`**
 
@@ -285,6 +315,30 @@ _No docstring._
 **`detectPrinterSetup()`**
 
 Route: `POST /printersetup/detect`
+
+_No docstring._
+
+**`createFilter()`**
+
+Route: `POST /filters`
+
+_No docstring._
+
+**`updateFilter(filterId)`**
+
+Route: `PUT /filters/<int:filterId>`
+
+_No docstring._
+
+**`deleteFilter(filterId)`**
+
+Route: `DELETE /filters/<int:filterId>`
+
+_No docstring._
+
+**`switchFilter(filterId)`**
+
+Route: `POST /filters/<int:filterId>/manual`
 
 _No docstring._
 
@@ -354,6 +408,17 @@ _No docstring._
 _No docstring._
 
 </details>
+
+### `octoprint_MaintenanceManagerProPlus.models.AirFilterModel`
+
+#### class `AirFilterModel`
+
+Bases: `BaseModel`
+
+An air filter of one instance: what it runs on and the seconds it ran.
+
+A deleted filter keeps its row (deleted set), so its id is never given again and
+tasks left on its counter never move to another filter.
 
 ### `octoprint_MaintenanceManagerProPlus.models.BaseModel`
 
@@ -458,9 +523,124 @@ Bases: `BaseModel`
 
 The trigger counters at the last save of a day; the schedule projects from them.
 
+### `octoprint_MaintenanceManagerProPlus.services.AirFilterService`
+
+Air filters: their definitions, what their sources report and when they run.
+
+#### class `FilterNotFound`
+
+Bases: `KeyError`
+
+This instance has no air filter with that id.
+
+#### class `FilterNotManual`
+
+Bases: `ValueError`
+
+The air filter is not switched by hand.
+
+#### class `FiltersReadOnly`
+
+Bases: `RuntimeError`
+
+The stored counters could not be read, so no filter can be stored.
+
+#### class `AirFilterService`
+
+<details>
+<summary>Methods (20)</summary>
+
+**`initialize()`**
+
+_No docstring._
+
+**`start()`**
+
+Listens to the Panda Breath plugin's status messages.
+
+**`shutdown()`**
+
+_No docstring._
+
+**`definitions()`**
+
+Every air filter, oldest first.
+
+**`get(filterId)`**
+
+_No docstring._
+
+**`info()`**
+
+The filters for the UI and MQTT: id, name, place, source, ref, manual, running.
+
+**`sourceFanIds()`**
+
+The fans counted filters run on; they are read even when not counted.
+
+**`klipperObjects()`**
+
+The Klipper objects the counted filters need, with their fields.
+
+**`noteFanSpeeds(speeds)`**
+
+_No docstring._
+
+**`noteTemperatures(data)`**
+
+Takes a temperature update: heaters with a target and the bed temperature.
+
+**`noteKlipperStatus(status, names=None)`**
+
+Takes what Klipper reported for klipperObjects(); None when nothing came.
+
+**`onPluginMessage(plugin, data, permissions=None)`**
+
+Takes the Panda Breath plugin's status; called for every plugin's messages.
+
+**`connected()`**
+
+A new connection: what the printer reported before no longer counts.
+
+**`disconnected()`**
+
+_No docstring._
+
+**`setActive(active)`**
+
+Takes the counted keys of the printer setup; None counts every filter.
+
+A switched-off filter forgets its printer counter reading, so the time it was
+off is not counted when it comes back.
+
+**`tick()`**
+
+Works out which filters run and hands that on; runs every second.
+
+**`create(fields)`**
+
+Adds a filter from validated fields (utils/filtertime.validateFilter).
+
+**`update(filterId, fields)`**
+
+Changes a filter's name, place and source; its run time stays.
+
+**`delete(filterId)`**
+
+Deletes a filter and its run time.
+
+**`setManual(filterId, on)`**
+
+Switches a filter run by hand; returns whether it changed.
+
+</details>
+
 ### `octoprint_MaintenanceManagerProPlus.services.FanService`
 
-Reads the speeds of the counted fans and hands them to the tracking service.
+Reads the fan speeds and hands them to the tracking service and the air filters.
+
+The fans the air filters run on are read as well; only the counted fans reach the
+fan run time. Klipper objects the air filters need come with the same query.
 
 #### class `FanService`
 
@@ -497,7 +677,7 @@ Reads every counted fan once; runs on the timer.
 
 **`readSpeeds()`**
 
-The speeds of the counted fans of a Bambu or Moonraker printer.
+The speeds of the fans to read of a Bambu or Moonraker printer.
 
 </details>
 
@@ -601,7 +781,7 @@ Printer setup: detects the parts of the connected printer and which counters cou
 #### class `PrinterSetupService`
 
 <details>
-<summary>Methods (18)</summary>
+<summary>Methods (20)</summary>
 
 **`initialize()`**
 
@@ -650,6 +830,14 @@ Every fan of the printer, in display order.
 **`countedFans()`**
 
 The fans whose run time is counted.
+
+**`airFilters()`**
+
+_No docstring._
+
+**`filterChoices()`**
+
+The sources an air filter can run on with this printer.
 
 **`apply()`**
 
@@ -822,9 +1010,11 @@ When each open task of states falls due, by task id.
 
 _No docstring._
 
-**`create(data)`**
+**`create(data, used=0.0)`**
 
 Adds a task; it counts from now, a given lastDone moves the day interval back.
+
+used is what the counter part has used already (an air filter that ran before).
 
 **`update(taskId, data)`**
 
@@ -859,10 +1049,10 @@ Bases: `PrinterCallback`
 <details>
 <summary>Methods (2)</summary>
 
-**`__init__(trackingService, heaters=lambda: None, fans=None)`**
+**`__init__(trackingService, heaters=lambda: None, listeners=(), logger=None)`**
 
 heaters returns the names to count, or None for every reported heater;
-fans, if given, gets every update (hotend fans follow the temperature).
+listeners get every update as reported (hotend fans, air filters).
 
 **`on_printer_add_temperature(data)`**
 
@@ -881,7 +1071,7 @@ The stored counters could not be read, so nothing is written until the next star
 #### class `TrackingService`
 
 <details>
-<summary>Methods (27)</summary>
+<summary>Methods (32)</summary>
 
 **`initialize(database, logger=None)`**
 
@@ -951,6 +1141,28 @@ Takes one temperature update from OctoPrint; heaters count printing or not.
 **`processFanSpeeds(speeds)`**
 
 Takes the speeds of the counted fans (id -&gt; 0..1); fans count printing or not.
+
+**`processFilterStates(on, readings=None)`**
+
+Takes the ids of the running air filters and the printer counter readings.
+
+readings maps filter ids to the seconds the printer counted itself.
+
+**`addFilter(filterId)`**
+
+Starts counting a new air filter from zero.
+
+**`removeFilter(filterId)`**
+
+_No docstring._
+
+**`forgetFilterBase(filterId)`**
+
+The printer counter of this filter starts again with its next reading.
+
+**`requestPush()`**
+
+Sends the counters to the browsers with the next tick, changed or not.
 
 **`getTrackingSince()`**
 
@@ -1102,6 +1314,114 @@ object names Klipper reports, which keep the case of the config file.
 
 </details>
 
+### `octoprint_MaintenanceManagerProPlus.utils.filtertime`
+
+Air filter run time: what each filter runs on and the seconds it ran.
+
+A filter is added by the user and runs on one source: a fan, a heater, a running
+print, a Panda Breath, a counter the printer keeps itself, or a switch. Its counter
+is "filter:&lt;id&gt;" (utils/tasks.py).
+
+#### class `FilterValidationError`
+
+Bases: `ValueError`
+
+The submitted filter is not valid; messages lists every problem.
+
+#### class `FilterTime`
+
+Seconds each filter ran, by filter id (a string).
+
+A filter on a running source gets the time between two updates when it ran at
+the earlier one. A printer counter adds what the printer counted between two
+readings; base holds its last reading as (raw seconds, wall-clock time).
+
+<details>
+<summary>Methods (7)</summary>
+
+**`update(on, timestamp)`**
+
+Adds the time since the last update; timestamp must come from a monotonic clock.
+
+**`addReading(name, raw, wallTime)`**
+
+Adds what a printer counter counted since its last reading; returns what happened.
+
+The first reading only sets the base. A counter that went back was reset on
+the printer, and one that ran ahead of the clock belongs elsewhere; both only
+move the base.
+
+**`add(name, seconds=0.0)`**
+
+Starts counting a filter; one it knows keeps its time.
+
+**`remove(name)`**
+
+_No docstring._
+
+**`forgetBase(name)`**
+
+The next reading of this filter's printer counter starts again.
+
+**`totals()`**
+
+_No docstring._
+
+**`bases()`**
+
+_No docstring._
+
+</details>
+
+#### Functions
+
+<details>
+<summary>Functions (8)</summary>
+
+**`isNumber(value)`**
+
+_No docstring._
+
+**`pandaFromKlipper(values)`**
+
+The Panda Breath state from Klipper's panda_breath object, or None.
+
+**`pandaFromPlugin(snapshot)`**
+
+The Panda Breath state from a status snapshot of its OctoPrint plugin, or None.
+
+**`pandaRunning(state, bedActual)`**
+
+Whether the Panda Breath runs its filter fan.
+
+Switched on, it runs in manual and dry mode; in auto mode once the bed is as warm
+as the filter threshold. The device reports no fan of its own.
+
+**`purifierSeconds(values)`**
+
+The seconds the printer's purifier counted itself, or None.
+
+**`isRunning(airFilter, inputs)`**
+
+Whether a filter runs now; a printer counter counts by its readings instead.
+
+inputs: connected, speeds (fan id -&gt; 0..1), heatersOn (names), printing,
+panda (state of pandaFromKlipper/pandaFromPlugin) and bedActual.
+
+**`runningIds(filters, inputs, counted=None)`**
+
+The ids of the running filters; counted limits them to the counted ids.
+
+**`validateFilter(data, choices, current=None, isNew=False)`**
+
+Checks a submitted filter and returns its cleaned fields.
+
+choices is what this printer offers (utils/printersetup.filterChoices); the
+source of the filter being edited (current) stays allowed. Only a new filter
+takes a replacement task: replaceAfterHours, alreadyRanHours and taskName.
+
+</details>
+
 ### `octoprint_MaintenanceManagerProPlus.utils.forecast`
 
 When maintenance tasks fall due: average use per day and the projected dates.
@@ -1218,7 +1538,7 @@ Home Assistant discovery configs of MaintenanceManagerProPlus.
 #### Functions
 
 <details>
-<summary>Functions (9)</summary>
+<summary>Functions (12)</summary>
 
 **`stateTopics(identity)`**
 
@@ -1231,6 +1551,18 @@ _No docstring._
 **`alertTopic(identity)`**
 
 _No docstring._
+
+**`filterCommandTopic(identity, filterId)`**
+
+Where Home Assistant switches an air filter run by hand.
+
+**`filterCommandWildcard(identity)`**
+
+_No docstring._
+
+**`filterCommandId(identity, topic)`**
+
+The filter id (a string) a command topic of this identity names, or None.
 
 **`toolIndex(name)`**
 
@@ -1248,17 +1580,17 @@ A per-head label numbered from 1, as in the Maintenance tab.
 
 A fan id as part of an object id: lower case letters, digits and underscores.
 
-**`entities(heaters, tasks, alerts, active=None, fans=None)`**
+**`entities(heaters, tasks, alerts, active=None, fans=None, filters=None)`**
 
 (component, objectId, topic kind, config) of every entity.
 
-heaters are OctoPrint heater names, fans (id, name) pairs and tasks (id, name)
-pairs; the alert event
+heaters are OctoPrint heater names, fans (id, name) pairs, filters (id, name,
+manual) of the counted air filters and tasks (id, name) pairs; the alert event
 exists only while alerts are on. active holds the counted keys of the
 printer setup; None has every counter. Topic kind state, tasks or alert
 names the topic the entity reads.
 
-**`buildConfigs(identity, heaters, tasks, alerts, version, active=None, fans=None)`**
+**`buildConfigs(identity, heaters, tasks, alerts, version, active=None, fans=None, filters=None)`**
 
 Config topic to JSON payload for every entity; empty while discovery is off.
 
@@ -1535,7 +1867,7 @@ MQTT payloads: counters, job and trips, task states and alerts.
 #### Functions
 
 <details>
-<summary>Functions (8)</summary>
+<summary>Functions (9)</summary>
 
 **`isoDate(value)`**
 
@@ -1547,13 +1879,17 @@ The counter fields of an MQTT message: seconds, millimetres and counts.
 
 active holds the counted keys (printer setup); the others are left out.
 
+**`filterSwitches(filters, active=None)`**
+
+ON or OFF of every counted air filter run by hand, by filter id.
+
 **`mqttTrips(trips, active=None)`**
 
 The job (None before the first print) and the trips for an MQTT message.
 
-**`countersMessage(values, trips=None, active=None)`**
+**`countersMessage(values, trips=None, active=None, filters=None)`**
 
-The message on the state topic.
+The message on the state topic; filters (plugin filterInfo) give the switches.
 
 **`taskStatus(task)`**
 
@@ -1685,7 +2021,7 @@ changer, air filter, fans) and decides which counters it can feed at all.
 #### Functions
 
 <details>
-<summary>Functions (24)</summary>
+<summary>Functions (27)</summary>
 
 **`fact(value, source, detail=None)`**
 
@@ -1743,6 +2079,26 @@ A serial printer's hotend fans follow the printer profile, so with a profile
 they are worked out from it. Facts stored by versions before fans were counted
 hold names only; they count as no fans until the printer is detected again.
 
+**`filterChoices(facts, profile=None)`**
+
+The sources an air filter can run on with this printer.
+
+fans and heaters list what a fan or heater source may name; the other sources
+map to whether this printer offers them.
+
+**`filterSourceAvailable(airFilter, choices)`**
+
+Whether this printer offers what the filter runs on.
+
+**`filterSuggestions(facts, profile=None, filters=(), overrides=None)`**
+
+Air filters the printer reports, with the source to count them by.
+
+kind tells the UI how to name one: purifier (the printer's own counter), filterFan
+(a Klipper fan named like a filter), exhaust (a Bambu printer's chamber fan) or
+pandaBreath. A suggestion goes once a filter runs on its source; none are made
+while the air filter property is set to none.
+
 **`isGcodeCounter(key)`**
 
 Whether the counter is worked out from G-code, sent or in the print file.
@@ -1778,17 +2134,19 @@ CoreXY; it is used as long as the kinematics in use is the detected one.
 
 _No docstring._
 
-**`buildParts(profile, facts, disabled=(), taskUsage=None, enabled=(), overrides=None)`**
+**`buildParts(profile, facts, disabled=(), taskUsage=None, enabled=(), overrides=None, filters=())`**
 
 The counted parts with their counters, in display order.
 
 Each counter: key, available (the connection feeds it), reason when not,
-note on where a counter comes from on this connection, defaultOn, enabled (available and switched on) and the number of open tasks
-on it; a motor counter also has the axes it follows (formula). A counter that is
-on by default is switched on unless in disabled, one that is off by default only
-when in enabled.
+note on where a counter comes from on this connection, defaultOn, enabled
+(available and switched on) and the number of open tasks on it; a motor counter
+also has the axes it follows (formula), an air filter counter its filter. A
+counter that is on by default is switched on unless in disabled, one that is off
+by default only when in enabled. The air filter part is always there, so filters
+can be added.
 
-**`activeCounters(profile, facts, disabled=(), enabled=(), overrides=None)`**
+**`activeCounters(profile, facts, disabled=(), enabled=(), overrides=None, filters=())`**
 
 The keys of every counter that is counted, shown and published.
 
@@ -1887,7 +2245,7 @@ The submitted task is not valid; messages lists every problem.
 #### Functions
 
 <details>
-<summary>Functions (13)</summary>
+<summary>Functions (15)</summary>
 
 **`extrusionKey(index)`**
 
@@ -1896,6 +2254,14 @@ The extrusion counter of a tool head; the first one is plain "extrusion".
 **`toolChangesKey(index)`**
 
 The counter of how often a tool head was picked up.
+
+**`filterKey(filterId)`**
+
+The run time counter of an air filter.
+
+**`filterId(key)`**
+
+The air filter id (a string) of a filter counter, or None.
 
 **`toolIndex(key, prefix)`**
 
@@ -1916,8 +2282,8 @@ The current value of a trigger counter, or None if the snapshot lacks it.
 **`availableCounters(counters, active=None)`**
 
 The counters a task can use: the counted ones (active, printer setup), or
-without a setup the fixed ones and every heater, fan, motor and tool head counted
-so far.
+without a setup the fixed ones and every heater, fan, motor, air filter and tool
+head counted so far.
 
 **`triggerValues(counters)`**
 
@@ -1974,8 +2340,9 @@ The counters of a snapshot without its tracking start, as kept for a job or trip
 
 What current counted since baseline, in the same form; nothing goes below zero.
 
-A counter that baseline lacks (a heater, fan, motor or tool head reported later) counts
-from zero; one that current lacks (stored before it was counted) is left out.
+A counter that baseline lacks (a heater, fan, motor, air filter or tool head added
+later) counts from zero; one that current lacks (stored before it was counted) is
+left out.
 
 **`tripState(key, entry, current, trackingStarted)`**
 
@@ -2010,7 +2377,7 @@ Calls the plugin's blueprint routes; task methods return OctoPrint's promise.
 - `baseUrl` (string): OctoPrint's base URL.
 
 <details>
-<summary>Members (10)</summary>
+<summary>Members (11)</summary>
 
 **`callCounters(responseHandler)`**
 
@@ -2027,6 +2394,17 @@ Starts trip "a" or "b" again from zero; answers with the job and both trips.
 **Parameters**
 
 - `key` (string): Trip key.
+
+**Returns (Promise):** Request.
+
+**`setFilterManual(filterId, on)`**
+
+Switches an air filter run by hand; answers with every air filter.
+
+**Parameters**
+
+- `filterId` (string): Air filter id.
+- `on` (boolean): Running.
 
 **Returns (Promise):** Request.
 
@@ -2121,7 +2499,7 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (41)</summary>
+<summary>Members (42)</summary>
 
 **`formatDistance(mm, locale)`**
 
@@ -2149,6 +2527,10 @@ Names a fan of the printer setup; tool fans are numbered when there are several.
 
 Names a motor that drives several axes: "Motor A".
 
+**`filterLabel(entry, labels)`**
+
+Names an air filter: its name and, if given, its place.
+
 **`counterRows(counters, options)`**
 
 The rows shown in navbar and popup: the lifetime counters.
@@ -2173,7 +2555,7 @@ Trigger counters are times (seconds), distances (millimetres) or counts.
 **`counterLabel(key, labels, tools)`**
 
 Names a trigger counter like the counter rows; tools counts the tool heaters,
-labels.fans lists the fans of the printer setup.
+labels.fans lists the fans of the printer setup, labels.filters the air filters.
 
 **`toolHeaterCount(keys)`**
 
@@ -2470,7 +2852,7 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (10)</summary>
+<summary>Members (20)</summary>
 
 **`fill(template, values)`**
 
@@ -2505,6 +2887,18 @@ One row per property: the choices with "Auto (detected: ...)" first.
 
 **Returns (Object[]):** Rows.
 
+**`filterSourceText(filter, t, counterLabel)`**
+
+What an air filter runs on, as told under its counter.
+
+**Parameters**
+
+- `filter` (Object): Air filter (source, ref).
+- `t` (function(string): string): gettext.
+- `counterLabel` (function(string): string): Names a counter key.
+
+**Returns (string):** Text.
+
 **`partRows(data, state, options)`**
 
 One row per part: the counted ones from the server (the fans last), then the
@@ -2517,6 +2911,65 @@ parts the properties add.
 - `options` (Object): `t` (gettext) and `counterLabel`.
 
 **Returns (Object[]):** Rows.
+
+**`suggestionRows(data, options)`**
+
+The air filters the printer reports that are not counted yet, each with a name.
+
+**Parameters**
+
+- `data` (Object): /printersetup payload.
+- `options` (Object): `t` (gettext) and `counterLabel`.
+
+**Returns (Object[]):** Rows: key, name, text and the suggestion itself.
+
+**`sourceOptions(data, t, current)`**
+
+The sources an air filter can run on with this printer; the current one of an
+edited filter stays offered.
+
+**Parameters**
+
+- `data` (Object): /printersetup payload.
+- `t` (function(string): string): gettext.
+- `current` (string): Source of the filter being edited.
+
+**Returns (Object[]):** Options: value and text.
+
+**`refOptions(data, source, counterLabel, current)`**
+
+The fans or heaters a fan or heater source can name; the current one stays.
+
+**Parameters**
+
+- `data` (Object): /printersetup payload.
+- `source` (string): fan or heater.
+- `counterLabel` (function(string): string): Names a counter key.
+- `current` (string): Ref of the filter being edited.
+
+**Returns (Object[]):** Options: value and text.
+
+**`parseHours(value)`**
+
+Reads a number of hours as typed; a decimal comma is taken as well.
+
+**Parameters**
+
+- `value` (any): Input.
+
+**Returns (number|null|undefined):** Hours, null when empty, undefined when invalid.
+
+**`filterRequest(fields, isNew, t)`**
+
+The request of the air filter editor, or the problems with it.
+
+**Parameters**
+
+- `fields` (Object): name, place, source, ref and, for a new filter, replaceHours, alreadyRanHours and taskName.
+- `isNew` (boolean): Whether the filter is added.
+- `t` (function(string): string): gettext.
+
+**Returns ({body: Object, errors: string[]):** } Request body and problems.
 
 **`warningTexts(data, t)`**
 
@@ -2547,7 +3000,7 @@ The knockout side of the tab.
 **Parameters**
 
 - `ko` (Object): Knockout.
-- `options` (Object): settings() gives the plugin's settings (observables) or null; fetch() and detect() return promises of the /printersetup payload; also counterLabel(key), formatDate(timestamp) and gettext.
+- `options` (Object): settings() gives the plugin's settings (observables) or null; fetch() and detect() return promises of the /printersetup payload, as do createFilter(body), updateFilter(id, body) and deleteFilter(id); also counterLabel(key), confirm(message, onProceed), formatDate(timestamp) and gettext.
 
 **Returns (Object):** Observables and actions bound by the settings tab.
 
@@ -2561,6 +3014,34 @@ default in enabledCounters while on.
 - `key` (string): Counter key.
 - `on` (boolean): Switched on.
 - `defaultOn` (boolean): Whether the counter is on by default.
+
+**`addFilter(row)`**
+
+Opens the editor for a new filter, filled from a suggestion if given.
+
+**Parameters**
+
+- `row` (Object): Suggestion row, or anything else for an empty filter.
+
+**`editFilter(counter)`**
+
+Opens the editor for a filter of the parts table.
+
+**Parameters**
+
+- `counter` (Object): Counter row with its filter.
+
+**`saveFilter()`**
+
+Stores the filter of the editor; a new one also adds its replacement task.
+
+**`deleteFilter(counter)`**
+
+Asks, then deletes a filter with its run time.
+
+**Parameters**
+
+- `counter` (Object): Counter row with its filter.
 
 **`refresh()`**
 
@@ -2590,7 +3071,7 @@ Navbar menu, Maintenance tab, dialogs, alerts and popup.
 - `parameters` (Array): settingsViewModel and loginStateViewModel.
 
 <details>
-<summary>Members (31)</summary>
+<summary>Members (32)</summary>
 
 **`resetTrip(column)`**
 
@@ -2599,6 +3080,14 @@ Asks, then starts a trip from zero (permission Manage maintenance).
 **Parameters**
 
 - `column` (Object): Trip column of the counter table.
+
+**`toggleFilter(row)`**
+
+Switches an air filter run by hand (permission Manage maintenance).
+
+**Parameters**
+
+- `row` (Object): Counter row of the filter.
 
 **`formatSince(timestamp)`**
 

@@ -1,9 +1,9 @@
 # User Guide
 
 MaintenanceManagerProPlus works like an odometer for the printer: it adds up the print
-time, how long the heaters and fans were on and the travel of every axis and the extruder,
-and tells you when maintenance such as tightening belts, greasing rails or replacing a
-nozzle is due.
+time, how long the heaters, fans and air filters ran and the travel of every axis and the
+extruder, and tells you when maintenance such as tightening belts, greasing rails or
+replacing a nozzle or a filter is due.
 
 The interface follows OctoPrint's language setting; English and German are included.
 
@@ -30,6 +30,7 @@ Counted from the plugin's first start, kept across restarts and never reset auto
 | Print time | all prints from start to end or cancel; pauses are not counted |
 | Heater time | how long the bed, each hotend and the chamber heater had a target above zero, printing or not, so preheating counts as well |
 | Fan run time | how long each fan ran at any speed above zero, printing or not |
+| Air filter run time | how long each air filter you added ran, by the source you chose for it (see below) |
 | Axis travel | the distance moved on X, Y and Z, each axis on its own (a diagonal move adds to both X and Y) |
 | Motor travel | on CoreXY, CoreXZ and hybrid kinematics: how far each motor that drives two axes moved its belt (CoreXY: motor A follows X+Y, motor B X-Y) |
 | Extruder travel | the distance each tool head's extruder motor moved, retractions included, so not the filament used |
@@ -55,6 +56,27 @@ Fans come from the connection:
   to run while its hotend is at 50 °C or more, as Marlin does by default.
 
 Which counters run is set in the [printer setup](Configuration#printer-setup).
+
+### Air filters
+
+An air filter (HEPA, activated carbon) is added in the
+[printer setup](Configuration#air-filters), with a name, an optional place and the source
+it runs on:
+
+| Source | The filter runs |
+| --- | --- |
+| A fan | while that fan runs at any speed, such as a Nevermore or a Bambu chamber fan; the fan's own counter may be off |
+| A heater | while that heater has a target above zero, such as the chamber heater |
+| While printing | from the start to the end of a print, pauses included |
+| Panda Breath | while the Panda Breath runs its filter fan: switched on in manual or dry mode, or in auto mode once the bed is as warm as its filter threshold; read from Klipper or from OctoPrint-PandaBreath |
+| The printer's own counter | the purifier of a Snapmaker U1 counts its own run time (`inner_fan_work_time`); what it counted while OctoPrint was off is added too |
+| Switched by hand | while its switch in the *Counters* sub-tab or in Home Assistant is on; the switch is kept over a restart, the time OctoPrint was off is not counted |
+
+Sources read from the printer count nothing while it is disconnected. The filter's run
+time is a counter like any other: it shows in the navbar, the Maintenance tab (lifetime,
+job and trips), MQTT and Home Assistant, and maintenance tasks can use it. With *Replace
+after* the printer setup adds a recurring task on it right away; *Done* on that task means
+the filter was replaced.
 
 ### Travel
 
@@ -102,11 +124,11 @@ not counted either. The printer setup notes this on a serial printer's travel co
 
 ## Navbar menu
 
-![Navbar menu with due tasks and the lifetime counters](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978/assets/img/navbar-menu.png)
+![Navbar menu with due tasks and the lifetime counters](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50257eabd6ef4784732353a8c32805df9327ef2e/assets/img/navbar-menu.png)
 
 The gauge icon in the navbar takes the colour of the most urgent task. Its menu says how many
-tasks are due or due soon (a click opens the task list) and lists the lifetime counters; fan
-times are left out. **Details…** opens the Maintenance tab.
+tasks are due or due soon (a click opens the task list) and lists the lifetime counters
+with the air filters; fan times are left out. **Details…** opens the Maintenance tab.
 
 ## Maintenance tab
 
@@ -115,7 +137,7 @@ update live while printing.
 
 ### Counters
 
-![Counters sub-tab: lifetime, last job, Trip A and Trip B](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978/assets/img/counters.png)
+![Counters sub-tab: lifetime, last job, Trip A and Trip B](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50257eabd6ef4784732353a8c32805df9327ef2e/assets/img/counters.png)
 
 | Column | Counts |
 | --- | --- |
@@ -127,6 +149,10 @@ A print cut off by a restart or power cut ends with the counters last saved. Unt
 first reset a trip equals the lifetime counters. The reset button next to a trip's name asks
 first and needs the permission *Manage maintenance*.
 
+An air filter switched by hand has a power button next to its name; green means it runs.
+Switching it needs the permission *Manage maintenance*. A filter on another source shows a
+small fan while it runs.
+
 The lifetime counters cannot be reset: the tasks and the schedule count with them, so a
 reset would move every task. To track a part, add a task for it or use a trip.
 
@@ -136,13 +162,14 @@ language. Times read `1d 04h 05m 09s`, or `28:05:09` (see [Display](Configuratio
 
 ### Task list
 
-![Task list sub-tab: one task due, one due soon, the others in time](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978/assets/img/task-list.png)
+![Task list sub-tab: one task due, one due soon, the others in time](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50257eabd6ef4784732353a8c32805df9327ef2e/assets/img/task-list.png)
 
 The list shows the maintenance tasks, most urgent first, each with a progress bar per
 trigger:
 
-- **Counter**: print time, a heater, a fan, an axis, a motor, an extruder, the tool or
-  filament changes, every so many hours, metres or changes since the task was last done.
+- **Counter**: print time, a heater, a fan, an air filter, an axis, a motor, an extruder,
+  the tool or filament changes, every so many hours, metres or changes since the task was
+  last done.
 - **Days**: every so many days.
 - **Both**: the task is due on whichever comes first, such as "nozzle: every 500 hotend
   hours or every 180 days".
@@ -152,7 +179,7 @@ badges, and the navbar icon takes the colour of the most urgent task.
 
 **Add task** and the pencil button open the task dialog:
 
-![Dialog to edit a one-time maintenance task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978/assets/img/task-dialog.png)
+![Dialog to edit a one-time maintenance task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50257eabd6ef4784732353a8c32805df9327ef2e/assets/img/task-dialog.png)
 
 | Field | Meaning |
 | --- | --- |
@@ -170,7 +197,7 @@ A new task counts from now; for the days you can enter when it was last done.
 
 **Done** asks for the day (today or earlier) and an optional note:
 
-![Done dialog of a recurring task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978/assets/img/done-dialog.png)
+![Done dialog of a recurring task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50257eabd6ef4784732353a8c32805df9327ef2e/assets/img/done-dialog.png)
 
 - A **recurring** task starts again, its counter from the current value and its days from
   the done date.
@@ -180,7 +207,7 @@ A new task counts from now; for the days you can enter when it was last done.
 
 ### Task history
 
-![Task history sub-tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978/assets/img/task-history.png)
+![Task history sub-tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50257eabd6ef4784732353a8c32805df9327ef2e/assets/img/task-history.png)
 
 Every *Done* goes to the history with what the task used since it was last done (or
 added), such as `312 h Hotend heater · 41 d`. The history can be narrowed to one task and
@@ -188,7 +215,7 @@ keeps its entries when the task is deleted.
 
 ### Schedule
 
-![Schedule sub-tab with a done, a due, a due-soon and a planned task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978/assets/img/schedule.png)
+![Schedule sub-tab with a done, a due, a due-soon and a planned task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50257eabd6ef4784732353a8c32805df9327ef2e/assets/img/schedule.png)
 
 The schedule shows a month at a time: every *Done* on the day it was done, and every open
 task on the day it falls due.
@@ -203,9 +230,9 @@ Clicking an entry opens its details: when the task is due and why, both triggers
 it takes and its notes, with *Done* and *Edit* for users who may manage tasks. A done entry
 shows what the task used and when it is due next.
 
-![Details of a task due soon in the schedule](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978/assets/img/schedule-task.png)
+![Details of a task due soon in the schedule](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50257eabd6ef4784732353a8c32805df9327ef2e/assets/img/schedule-task.png)
 
-![Details of a done entry in the schedule](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978/assets/img/schedule-done.png)
+![Details of a done entry in the schedule](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50257eabd6ef4784732353a8c32805df9327ef2e/assets/img/schedule-done.png)
 
 ## How a task falls due
 
@@ -235,13 +262,13 @@ a notice with a link to the task list, and an MQTT message goes out. Each change
 once, and a restart doesn't repeat it. A browser that was closed at the time shows what it
 missed the next time it is opened, until its notice is closed.
 
-![Alert notice: one task due, one due soon](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978/assets/img/alert-notice.png)
+![Alert notice: one task due, one due soon](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50257eabd6ef4784732353a8c32805df9327ef2e/assets/img/alert-notice.png)
 
 **Warn at print start**: a print started in OctoPrint while tasks are due asks first. A
 print started elsewhere (on the printer's display, in another interface or through the API)
 can't be held back; open browsers get a notice once it runs.
 
-![Print start warning listing the due task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978/assets/img/print-start-warning.png)
+![Print start warning listing the due task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50257eabd6ef4784732353a8c32805df9327ef2e/assets/img/print-start-warning.png)
 
 Only what use and time bring about is alerted. Your own changes, such as adding a task that
 is already due or making an interval shorter, are not. *Done* starts the alerts of a
@@ -250,7 +277,7 @@ start warning, but it still shows when it is due.
 
 ## Counter popup
 
-![Counter popup in the lower right corner](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d1a4a8336bd0b7dde7186d9bafe126f0e12a0978/assets/img/popup.png)
+![Counter popup in the lower right corner](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50257eabd6ef4784732353a8c32805df9327ef2e/assets/img/popup.png)
 
 As in the original plugin, the lifetime counters can also show in a popup in the lower
 right corner. It is off by default and switched on in [Display](Configuration#display).
@@ -285,6 +312,7 @@ Reports and per-part tracking, planned in the original project, are not implemen
 | Axis and extruder travel stay at zero | the counters are off in the printer setup, or the connection is neither serial, Bambu nor Klipper; on Bambu and Klipper the log says when the print file could not be fetched; an SD print counts only files uploaded through OctoPrint |
 | A heater is not counted | it is not in the printer profile, or the connector passes on no temperature for it |
 | A fan is missing | only part cooling and hotend fans count from the start; switch the others on in the printer setup |
+| An air filter does not count | its source is not running or not reported (the printer setup says *Its source is not available on this printer*), the printer is disconnected, or its counter is off |
 | Task shows *Counter off* | its counter is switched off in the printer setup; the task waits on its days only |
 | No alerts | *Maintenance alerts* is off, or the task has *Alerts* off |
 | Both plugins count | the original MaintenanceManager is still active; disable it |
