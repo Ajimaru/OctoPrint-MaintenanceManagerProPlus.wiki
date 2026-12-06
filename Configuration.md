@@ -5,7 +5,7 @@ when the settings are saved.
 
 ## Printer setup
 
-![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/82aad18ecfda346819a93fb90a7864ca7f253c73/assets/img/settings-setup.png)
+![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/settings-setup.png)
 
 The tab shows the parts of the printer and the counter each part feeds. The status line at
 the top names the connection, the printer model, the printer profile and when the printer
@@ -34,13 +34,15 @@ was last read; **Detect again** reads the connected printer once more.
 | Setting | Default | Effect |
 | --- | --- | --- |
 | Kinematics | Auto | Cartesian, CoreXY, delta or other, where the detection is wrong or the printer cannot tell |
-| Filament changer | Auto | present or not present |
+| Filament changer | Auto | present or not present; on a single nozzle it adds the filament change counter |
 | External chamber heater | Auto | present or not present |
 | Air filter | Auto | present or not present |
 
 *Auto* takes the detected value. A part that nothing reports, such as an air filter on a
-serial printer, counts as not present. Parts without a counter yet (filament changer, air
-filter, a Panda Breath OctoPrint does not know as a heater) are listed already.
+serial printer, counts as not present. Parts without a counter yet (air filter, a Panda
+Breath OctoPrint does not know as a heater) are listed already. A filament changer chosen
+here counts once the settings are saved; on a printer with several tool heads it has no
+counter.
 
 ### Parts and counters
 
@@ -52,12 +54,15 @@ Every counter can be switched off here; the tab tells how many tasks use each co
   Home Assistant. Its value is kept and goes on from there when it is switched on again.
 - A maintenance task on a switched-off counter shows *Counter off* and waits on its days
   only.
-- On Bambu and Moonraker connections, axis and extruder travel come from the print file;
-  manual moves are not counted.
+- Each tool head has its extruder; with several heads also its tool change counter. The
+  filament changer has the filament change counter.
+- On Bambu and Moonraker connections, axis and extruder travel, tool and filament changes
+  come from the print file; manual moves are not counted. Bambu has no per-head counters:
+  its print files name filament slots, not nozzles.
 
 ## Display
 
-![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/82aad18ecfda346819a93fb90a7864ca7f253c73/assets/img/settings-display.png)
+![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/settings-display.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -67,7 +72,7 @@ Every counter can be switched off here; the tab tells how many tasks use each co
 
 ## Alerts
 
-![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/82aad18ecfda346819a93fb90a7864ca7f253c73/assets/img/settings-alerts.png)
+![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/settings-alerts.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -79,7 +84,7 @@ A task with *Alerts* turned off in the task dialog raises neither. See
 
 ## MQTT
 
-![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/82aad18ecfda346819a93fb90a7864ca7f253c73/assets/img/settings-mqtt.png)
+![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6752c4c313ac05c058a9d530858934a59998a38b/assets/img/settings-mqtt.png)
 
 Publishing needs the [OctoPrint-MQTT](https://plugins.octoprint.org/plugins/mqtt/) plugin,
 which holds the broker connection (host, login, TLS). Without it the settings are kept but
