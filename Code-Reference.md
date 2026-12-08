@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`d7e5c8b`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/d7e5c8b6c05cc250eb5955487733b94762a78d0c)
+> Generated from the Python docstrings and JSDoc comments at commit [`793ded6`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/793ded6e475576cc812f7080e22450a5bbe128e6)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`](#octoprint_maintenancemanagerproplusserviceschamberheaterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
@@ -1180,6 +1180,7 @@ _No docstring._
 
 Logs the task as done with what it used since it was last done.
 
+The log entry keeps the parts used: those of the request, else the task's.
 A recurring task starts again: its counter from the current value, its
 days from the done date. A one-time task is completed instead.
 countersPayload is the JSON form of the counters kept in the log entry.
@@ -2088,7 +2089,7 @@ The message on the tasks topic: counts and every task by id.
 
 **`tasksSignature(states)`**
 
-What sends the tasks message at once: names, states and completions.
+What sends the tasks message at once: names, states, completions and parts.
 
 **`alertMessage(alert)`**
 
@@ -2529,7 +2530,7 @@ The submitted task is not valid; messages lists every problem.
 #### Functions
 
 <details>
-<summary>Functions (15)</summary>
+<summary>Functions (16)</summary>
 
 **`extrusionKey(index)`**
 
@@ -2585,9 +2586,16 @@ available lists the counters a task may use; the counter of the task being
 edited (current) stays allowed, even if it is not reported right now.
 lastDone (a Unix timestamp, only for new tasks) must not lie after now.
 
+**`validateParts(value, errors)`**
+
+Checks a list of parts; returns it cleaned, an empty list if there is none.
+
 **`validateDone(data, now=None)`**
 
-Checks a "done" request; returns (note fields, doneAt as Unix timestamp or None).
+Checks a "done" request; returns (note fields, doneAt, parts).
+
+doneAt is a Unix timestamp or None; parts are the parts used, or None when the
+request names none, so the task's own list applies.
 
 **`taskState(task, counters, now)`**
 
@@ -2793,7 +2801,7 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (46)</summary>
+<summary>Members (52)</summary>
 
 **`fixedUnit(measure, units)`**
 
@@ -2963,6 +2971,32 @@ Open tasks with alerts on that are due now, for the print start warning.
 **`usedText(entry, options)`**
 
 What a task used between two completions: "312 h Hotend heater · 41 d".
+
+**`formatQuantity(quantity, locale)`**
+
+A part quantity as typed: up to three decimals, no trailing zeros.
+
+**`partLink(ref)`**
+
+The web address of a part number or link, or null when it is no http(s) link.
+
+**`partItems(parts, locale)`**
+
+Parts for display: "2× Nozzle 0.4" with the part number or link beside it.
+
+**`partsText(parts, locale)`**
+
+All parts in one line: "1× Nozzle 0.4, 2× M3 screw"; empty without parts.
+
+**`cleanParts(rows)`**
+
+The parts of a dialog as the server takes them. Rows without name and part
+number are left out, as are rows not ticked as used; a quantity that is no
+number is sent as typed, so the server reports it.
+
+**`partNames(tasks, entries)`**
+
+Every part name of the tasks and the history, sorted, for name suggestions.
 
 **`historyKey(entry)`**
 
@@ -3473,7 +3507,7 @@ Navbar menu, Maintenance tab, dialogs, alerts and popup.
 - `parameters` (Array): settingsViewModel, loginStateViewModel, printerStateViewModel and filesViewModel.
 
 <details>
-<summary>Members (35)</summary>
+<summary>Members (41)</summary>
 
 **`resetTrip(column)`**
 
@@ -3530,6 +3564,20 @@ Loads the tasks and shows alerts this browser has not seen yet.
 
 Loads the latest task history entries.
 
+**`partRow(part)`**
+
+One row of a part list; every row has every bound field.
+
+**Parameters**
+
+- `[part]` (Object): Part with `name`, `quantity` and `ref`.
+
+**Returns (Object):** Row with observables.
+
+**`partValues(rows)`**
+
+The plain values of part rows, as format.cleanParts takes them.
+
 **`showTaskDialog(task)`**
 
 Opens the task dialog, empty for a new task.
@@ -3537,6 +3585,18 @@ Opens the task dialog, empty for a new task.
 **Parameters**
 
 - `[task]` (Object): Task to edit.
+
+**`addTaskPart()`**
+
+Adds an empty part row to the task dialog.
+
+**`removeTaskPart(row)`**
+
+Removes a part row from the task dialog.
+
+**Parameters**
+
+- `row` (Object): Part row.
 
 **`editTask(row)`**
 
@@ -3572,7 +3632,19 @@ Opens the done dialog with today's date.
 
 **Parameters**
 
-- `row` (Object): Task row or task with `id`, `name` and `recurring`.
+- `row` (Object): Task row or task with `id`, `name`, `recurring` and `parts`.
+
+**`addDonePart()`**
+
+Adds an empty part row to the done dialog.
+
+**`removeDonePart(row)`**
+
+Removes a part row the user added to the done dialog.
+
+**Parameters**
+
+- `row` (Object): Part row.
 
 **`saveDone()`**
 
