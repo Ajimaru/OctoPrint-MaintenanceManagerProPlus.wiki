@@ -125,7 +125,7 @@ not counted either. The printer setup notes this on a serial printer's travel co
 
 ## Navbar menu
 
-![Navbar menu with due tasks and the lifetime counters](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/navbar-menu.png)
+![Navbar menu with due tasks and the lifetime counters](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/cc724a547133158594b60d6373eb2ae07f74623f/assets/img/navbar-menu.png)
 
 The gauge icon in the navbar takes the colour of the most urgent task. Its menu says how many
 tasks are due or due soon (a click opens the task list) and lists the lifetime counters
@@ -142,7 +142,7 @@ update live while printing.
 
 ### Counters
 
-![Counters sub-tab: lifetime, last job, Trip A and Trip B](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/counters.png)
+![Counters sub-tab: lifetime, last job, Trip A and Trip B](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/cc724a547133158594b60d6373eb2ae07f74623f/assets/img/counters.png)
 
 | Column | Counts |
 | --- | --- |
@@ -169,7 +169,7 @@ for the filament and hours for the heaters (see [Display](Configuration#display)
 
 ### Task list
 
-![Task list sub-tab: one task due, one due soon, the others in time](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/task-list.png)
+![Task list sub-tab: one task due, one due soon, the others in time](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/cc724a547133158594b60d6373eb2ae07f74623f/assets/img/task-list.png)
 
 The list shows the maintenance tasks, most urgent first, each with a progress bar per
 trigger:
@@ -186,7 +186,7 @@ badges, and the navbar icon takes the colour of the most urgent task.
 
 **Add task** and the pencil button open the task dialog:
 
-![Dialog to edit a one-time maintenance task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/task-dialog.png)
+![Dialog to edit a one-time maintenance task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/cc724a547133158594b60d6373eb2ae07f74623f/assets/img/task-dialog.png)
 
 | Field | Meaning |
 | --- | --- |
@@ -205,7 +205,7 @@ A new task counts from now; for the days you can enter when it was last done.
 **Done** asks for the day (today or earlier) and an optional note, formatted like the task
 notes:
 
-![Done dialog of a recurring task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/done-dialog.png)
+![Done dialog of a recurring task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/cc724a547133158594b60d6373eb2ae07f74623f/assets/img/done-dialog.png)
 
 - A **recurring** task starts again, its counter from the current value and its days from
   the done date.
@@ -215,7 +215,7 @@ notes:
 
 ### Task history
 
-![Task history sub-tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/task-history.png)
+![Task history sub-tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/cc724a547133158594b60d6373eb2ae07f74623f/assets/img/task-history.png)
 
 Every *Done* goes to the history with what the task used since it was last done (or
 added), such as `312 h Hotend heater · 41 d`. The history can be narrowed to one task and
@@ -223,7 +223,7 @@ keeps its entries when the task is deleted.
 
 ### Schedule
 
-![Schedule sub-tab with a done, a due, a due-soon and a planned task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/schedule.png)
+![Schedule sub-tab with a done, a due, a due-soon and a planned task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/cc724a547133158594b60d6373eb2ae07f74623f/assets/img/schedule.png)
 
 The schedule shows a month at a time: every *Done* on the day it was done, and every open
 task on the day it falls due.
@@ -238,9 +238,9 @@ Clicking an entry opens its details: when the task is due and why, both triggers
 it takes and its notes, with *Done* and *Edit* for users who may manage tasks. A done entry
 shows what the task used and when it is due next.
 
-![Details of a task due soon in the schedule](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/schedule-task.png)
+![Details of a task due soon in the schedule](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/cc724a547133158594b60d6373eb2ae07f74623f/assets/img/schedule-task.png)
 
-![Details of a done entry in the schedule](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/schedule-done.png)
+![Details of a done entry in the schedule](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/cc724a547133158594b60d6373eb2ae07f74623f/assets/img/schedule-done.png)
 
 ## How a task falls due
 
@@ -270,13 +270,13 @@ a notice with a link to the task list, and an MQTT message goes out. Each change
 once, and a restart doesn't repeat it. A browser that was closed at the time shows what it
 missed the next time it is opened, until its notice is closed.
 
-![Alert notice: one task due, one due soon](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/alert-notice.png)
+![Alert notice: one task due, one due soon](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/cc724a547133158594b60d6373eb2ae07f74623f/assets/img/alert-notice.png)
 
 **Warn at print start**: a print started in OctoPrint while tasks are due asks first. A
 print started elsewhere (on the printer's display, in another interface or through the API)
 can't be held back; open browsers get a notice once it runs.
 
-![Print start warning listing the due task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/print-start-warning.png)
+![Print start warning listing the due task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/cc724a547133158594b60d6373eb2ae07f74623f/assets/img/print-start-warning.png)
 
 Only what use and time bring about is alerted. Your own changes, such as adding a task that
 is already due or making an interval shorter, are not. *Done* starts the alerts of a
@@ -285,7 +285,7 @@ start warning, but it still shows when it is due.
 
 ## Maintenance mode
 
-![Bar above the Maintenance tab with the maintenance mode on](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/maintenance-tab.png)
+![Bar above the Maintenance tab with the maintenance mode on](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/cc724a547133158594b60d6373eb2ae07f74623f/assets/img/maintenance-tab.png)
 
 While the printer is being serviced, the maintenance mode blocks every print start from
 OctoPrint, so nobody starts a print by mistake or from afar. It is switched in the navbar
@@ -293,7 +293,7 @@ menu, in the bar above the Maintenance tab, through the API and, with MQTT, as a
 Home Assistant. Switching it needs the permission *Manage maintenance*; it stays on across
 restarts.
 
-![Navbar menu with the maintenance mode on](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/maintenance-navbar.png)
+![Navbar menu with the maintenance mode on](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/cc724a547133158594b60d6373eb2ae07f74623f/assets/img/maintenance-navbar.png)
 
 What it blocks:
 
@@ -318,7 +318,7 @@ handler that switches a light.
 
 ## Counter popup
 
-![Counter popup in the lower right corner](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/popup.png)
+![Counter popup in the lower right corner](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/cc724a547133158594b60d6373eb2ae07f74623f/assets/img/popup.png)
 
 As in the original plugin, the lifetime counters can also show in a popup in the lower
 right corner. It is off by default and switched on in [Display](Configuration#display).
