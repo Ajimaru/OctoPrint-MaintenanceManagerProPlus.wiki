@@ -5,7 +5,7 @@ when the settings are saved; air filters are the exception, they are stored at o
 
 ## Printer setup
 
-![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/20f7dfa058eac7e7250721b8fbbf704ad169d283/assets/img/settings-setup.png)
+![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/settings-setup.png)
 
 The tab shows the parts of the printer and the counter each part feeds. The status line at
 the top names the connection, the printer model, the printer profile and when the printer
@@ -14,8 +14,9 @@ was last read; **Detect again** reads the connected printer once more.
 ### What the plugin knows about the printer
 
 - **Printer profile**: the number of extruders (one for a shared nozzle), *Heated bed* and
-  *Heated chamber*. Tool heads, bed and chamber heater follow the profile, as OctoPrint
-  reports temperatures by it; where the printer reports other parts, the tab says so.
+  *Heated chamber*. Tool heads and bed follow the profile, as OctoPrint reports
+  temperatures by it; where the printer reports other parts, the tab says so. The chamber
+  heater is picked under *Printer properties* (see below).
 - **Connection**, read after every connect and with *Detect again*:
   - serial: the firmware name, and from its `M115` answer the number of extruders and
     whether it has a chamber heater. Marlin does not report its kinematics: a rectangular
@@ -23,7 +24,8 @@ was last read; **Detect again** reads the connected printer once more.
     delta.
   - Bambu: the model, and with it the kinematics, the number of nozzles and whether there
     is a chamber heater; the AMS units and an air filter.
-  - Klipper (Moonraker): kinematics, extruders, heaters, filament changers, air filters
+  - Klipper (Moonraker): kinematics, extruders, heaters (every `[heater_generic]` by
+    name; a Panda Breath and a DragonBreath are recognised), filament changers, air filters
     (a `[purifier]` or a fan named like a filter: nevermore, bento, filter, scrubber) and
     fans from Klipper's configuration. `[fan]` is the part cooling fan of the first tool
     head; a `[heater_fan]` for a single extruder is that tool head's hotend fan, and a
@@ -36,14 +38,32 @@ was last read; **Detect again** reads the connected printer once more.
 | --- | --- | --- |
 | Kinematics | Auto | Cartesian, CoreXY, delta or other, where the detection is wrong or the printer cannot tell; CoreXY adds the motor counters |
 | Filament changer | Auto | present or not present; on a single nozzle it adds the filament change counter |
-| External chamber heater | Auto | present or not present |
+| External chamber heater | Auto | Panda Breath, DragonBreath, other or not present |
+| Chamber heater | Auto | which heater's on-time counts as the chamber heater (see below) |
 | Air filter | Auto | present or not present; *Not present* hides the suggested air filters, filters you added stay |
 
 *Auto* takes the detected value. A part that nothing reports, such as an air filter on a
-serial printer, counts as not present. A part without a counter (a Panda Breath OctoPrint
-does not know as a heater) is listed already. A filament changer chosen
-here counts once the settings are saved; on a printer with several tool heads it has no
-counter.
+serial printer, counts as not present. A filament changer chosen here counts once the
+settings are saved; on a printer with several tool heads it has no counter.
+
+**Chamber heater** picks the one heater whose on-time counts as *Chamber heater*; it
+counts whether or not the printer profile has *Heated chamber*. The choices depend on the
+printer:
+
+- **Klipper heater *name***: any `[heater_generic]` of Klipper's configuration, read by the
+  plugin itself every five seconds (on while its target is above zero). *Auto* takes a
+  heater named like `chamber`, else a DragonBreath, else a Panda Breath.
+- **Reported by the printer** (serial and Bambu): the chamber heater OctoPrint reports.
+  *Auto* takes it where the printer profile has *Heated chamber* or the Bambu model has a
+  chamber heater (X1E, H2S, H2D).
+- **Panda Breath (OctoPrint-PandaBreath)**, once that plugin is set up: on while the Panda
+  Breath is switched on and works (manual and dry mode, in auto mode once the bed is as warm
+  as its filter threshold). The device does not report when its heater draws power, so this
+  is the time it runs. *Auto* takes it where the printer has no chamber heater of its own.
+- **Not present**: no chamber heater is counted.
+
+A heater picked for another printer stays set; the tab marks it as not on this printer and
+nothing is counted until it is there again.
 
 ### Parts and counters
 
@@ -71,7 +91,7 @@ Every counter can be switched off here; the tab tells how many tasks use each co
 
 ### Air filters
 
-![Editor for a new air filter with a replacement task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/20f7dfa058eac7e7250721b8fbbf704ad169d283/assets/img/settings-air-filter.png)
+![Editor for a new air filter with a replacement task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/settings-air-filter.png)
 
 The *Air filters* row lists every air filter with its counter switch and what it runs on.
 **Add air filter** opens the editor below the table; filters the printer reports appear as
@@ -102,7 +122,7 @@ says so.
 
 ## Display
 
-![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/20f7dfa058eac7e7250721b8fbbf704ad169d283/assets/img/settings-display.png)
+![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/settings-display.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -120,7 +140,7 @@ Assistant can show another unit per entity.
 
 ## Alerts
 
-![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/20f7dfa058eac7e7250721b8fbbf704ad169d283/assets/img/settings-alerts.png)
+![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/settings-alerts.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -132,7 +152,7 @@ A task with *Alerts* turned off in the task dialog raises neither. See
 
 ## MQTT
 
-![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/20f7dfa058eac7e7250721b8fbbf704ad169d283/assets/img/settings-mqtt.png)
+![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/2081767804dc446fba39df9524029ea7d545f33e/assets/img/settings-mqtt.png)
 
 Publishing needs the [OctoPrint-MQTT](https://plugins.octoprint.org/plugins/mqtt/) plugin,
 which holds the broker connection (host, login, TLS). Without it the settings are kept but

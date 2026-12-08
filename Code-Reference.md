@@ -1,10 +1,10 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`20f7dfa`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/20f7dfa058eac7e7250721b8fbbf704ad169d283)
+> Generated from the Python docstrings and JSDoc comments at commit [`2081767`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/2081767804dc446fba39df9524029ea7d545f33e)
 > on every wiki sync. Edit the source code, not this page.
 
-**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
+**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`](#octoprint_maintenancemanagerproplusserviceschamberheaterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
 
 **JavaScript:** [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-APIClient.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-apiclientjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-format.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-formatjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-mqtt.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-mqttjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-notes.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-notesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-setup.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-setupjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplusjs)
 
@@ -151,7 +151,8 @@ Every air filter (id, name, place, source, ref, manual, running), for the UI.
 
 **`filter_tick()`**
 
-Runs on the counter timer: works out which air filters run.
+Runs on the counter timer: works out which air filters run and hands the
+chamber heater read by the plugin itself on.
 
 **`set_filter_manual(filterId, on)`**
 
@@ -687,12 +688,72 @@ Switches a filter run by hand; returns whether it changed.
 
 </details>
 
+### `octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`
+
+Chamber heater on-time from a source OctoPrint's temperatures do not carry.
+
+A Klipper heater picked by name is read with the fan query (FanService); a Panda
+Breath run by the OctoPrint-PandaBreath plugin is followed by its status messages.
+A chamber heater OctoPrint reports itself counts from its temperature updates.
+
+#### class `ChamberHeaterService`
+
+<details>
+<summary>Methods (11)</summary>
+
+**`__init__(plugin, trackingService, chamberHeater, logger=None, clock=None)`**
+
+chamberHeater returns the counted chamber heater (PrinterSetupService).
+
+**`start()`**
+
+Listens to the Panda Breath plugin's status messages.
+
+**`shutdown()`**
+
+_No docstring._
+
+**`klipperObjects()`**
+
+The Klipper heater to read with the fans, with its fields.
+
+**`noteKlipperStatus(status, names=None)`**
+
+Takes what Klipper reported for klipperObjects(); None when nothing came.
+
+**`noteTemperatures(data)`**
+
+Takes a temperature update; the Panda Breath's auto mode follows the bed.
+
+**`onPluginMessage(plugin, data, permissions=None)`**
+
+Takes the Panda Breath plugin's status; called for every plugin's messages.
+
+**`connected()`**
+
+A new connection: what the printer reported before no longer counts.
+
+**`disconnected()`**
+
+_No docstring._
+
+**`state()`**
+
+Whether the chamber heater read here is on; None when unknown or not read here.
+
+**`tick()`**
+
+Hands the chamber heater's state on; runs every second.
+
+</details>
+
 ### `octoprint_MaintenanceManagerProPlus.services.FanService`
 
 Reads the fan speeds and hands them to the tracking service and the air filters.
 
 The fans the air filters run on are read as well; only the counted fans reach the
-fan run time. Klipper objects the air filters need come with the same query.
+fan run time. Klipper objects the air filters and the chamber heater need come with
+the same query.
 
 #### class `FanService`
 
@@ -860,7 +921,7 @@ Printer setup: detects the parts of the connected printer and which counters cou
 #### class `PrinterSetupService`
 
 <details>
-<summary>Methods (20)</summary>
+<summary>Methods (21)</summary>
 
 **`initialize()`**
 
@@ -900,7 +961,15 @@ The motor model as last applied; None counts the axes only.
 
 **`countedHeaters()`**
 
-The OctoPrint heater names whose on-time is counted.
+The OctoPrint heater names whose on-time is counted from its temperatures.
+
+A chamber heater read by the plugin itself is left out here.
+
+**`chamberHeater()`**
+
+The counted chamber heater as last applied: kind, name, value, ...
+
+Its kind is None when no chamber heater is counted.
 
 **`fans()`**
 
@@ -1154,7 +1223,7 @@ The stored counters could not be read, so nothing is written until the next star
 #### class `TrackingService`
 
 <details>
-<summary>Methods (32)</summary>
+<summary>Methods (33)</summary>
 
 **`initialize(database, logger=None)`**
 
@@ -1220,6 +1289,13 @@ changes and travel per motor id (mm); switched off counters keep their value.
 **`processTemperatures(data)`**
 
 Takes one temperature update from OctoPrint; heaters count printing or not.
+
+**`processChamber(on)`**
+
+Takes the chamber heater read by the plugin itself; None when unknown.
+
+Counted apart from OctoPrint's temperature updates, which then leave the
+chamber out (see PrinterSetupService.countedHeaters).
 
 **`processFanSpeeds(speeds)`**
 
@@ -1691,14 +1767,14 @@ On-time of the heaters, added up from OctoPrint's temperature updates.
 
 Seconds each heater had a target above zero, by OctoPrint heater name.
 
-The time between two updates counts for every heater that was on at the
-earlier one. An update without heaters, as OctoPrint sends on disconnect,
-closes all intervals.
+The time between two updates of a source counts for every heater that was on
+at its earlier one. An update without heaters, as OctoPrint sends on disconnect,
+closes all intervals of that source.
 
 <details>
 <summary>Methods (2)</summary>
 
-**`update(data, timestamp)`**
+**`update(data, timestamp, source=SOURCE_PRINTER)`**
 
 Adds the time since the last update; timestamp must come from a monotonic clock.
 
@@ -2155,7 +2231,7 @@ changer, air filter, fans) and decides which counters it can feed at all.
 #### Functions
 
 <details>
-<summary>Functions (27)</summary>
+<summary>Functions (35)</summary>
 
 **`fact(value, source, detail=None)`**
 
@@ -2181,6 +2257,14 @@ The fans of a serial printer: per printer profile tool, plus M106 fans seen.
 
 Facts from Klipper's configuration (configfile.settings, lower-case sections).
 
+**`klipperHeaterKind(name, section=None)`**
+
+What a Klipper heater_generic is: chamber, dragonBreath, pandaBreath or other.
+
+**`klipperHeaters(settings)`**
+
+Every heater_generic of Klipper's configuration: name and kind, as configured.
+
 **`bambuModel(value)`**
 
 The bpm model key ("a1_mini") of a PrinterModel value or name.
@@ -2200,6 +2284,13 @@ Later facts win, except that a printer source beats a plugin source.
 **`cleanOverrides(overrides)`**
 
 The stored overrides with unknown values replaced by auto.
+
+A chamber heater picked by name stays, even while this printer has no such
+heater; the setup then says it is missing.
+
+**`isChamberChoice(value)`**
+
+Whether value is a chamber heater choice of any printer (auto excluded).
 
 **`cleanDisabled(disabled)`**
 
@@ -2232,6 +2323,39 @@ kind tells the UI how to name one: purifier (the printer's own counter), filterF
 (a Klipper fan named like a filter), exhaust (a Bambu printer's chamber fan) or
 pandaBreath. A suggestion goes once a filter runs on its source; none are made
 while the air filter property is set to none.
+
+**`pandaPluginConfigured(facts)`**
+
+Whether a Panda Breath is set up in the OctoPrint-PandaBreath plugin.
+
+**`chamberHeaterChoices(facts)`**
+
+The chamber heaters this printer offers, as override values (without auto).
+
+The printer's own heater is what OctoPrint reports as "chamber"; on Klipper its
+heaters are read by name instead, since the Moonraker connector reports only one
+named "chamber".
+
+**`autoChamberHeater(facts, profile=None)`**
+
+The chamber heater Auto counts.
+
+Klipper's chamber heater as detected; elsewhere the printer's own heater where the
+printer profile has a heated chamber or the Bambu model has one (a serial
+firmware reports a chamber sensor, not a heater); else a Panda Breath set up in
+its plugin.
+
+**`chamberHeaterSource(facts, overrides=None, profile=None)`**
+
+The chamber heater counted: the choice in use and where it is read from.
+
+kind is printer (OctoPrint's temperature updates), klipper (read by name), pandaBreath
+(the plugin's status) or None; missing marks a choice this printer does not offer.
+external tells whether it is a Panda Breath or DragonBreath.
+
+**`chamberHeaterPayload(facts, overrides=None, profile=None)`**
+
+The chamber heater for the settings tab: choices, detected value and the one in use.
 
 **`isGcodeCounter(key)`**
 
@@ -2284,7 +2408,7 @@ can be added.
 
 The keys of every counter that is counted, shown and published.
 
-**`profileWarnings(profile, facts)`**
+**`profileWarnings(profile, facts, overrides=None)`**
 
 Where the printer reports other parts than the printer profile declares.
 
@@ -3091,7 +3215,7 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (21)</summary>
+<summary>Members (23)</summary>
 
 **`fill(template, values)`**
 
@@ -3114,6 +3238,30 @@ The value in use: the one set here, else the detected one (null if unknown).
 - `override` (string): Setting, `auto` for the detected value.
 
 **Returns ({value: any, manual: boolean):** } Value in use and whether it was set here.
+
+**`chamberChoiceText(value, heaters, t)`**
+
+The text of a chamber heater choice.
+
+**Parameters**
+
+- `value` (string): none, printer, pandaBreath or klipper:&lt;name&gt;.
+- `heaters` (Object): Klipper heater kinds by name.
+- `t` (Function): gettext.
+
+**Returns (string):** Text.
+
+**`chamberRow(data, t)`**
+
+The chamber heater row: Auto, none and what this printer offers. A choice
+stored for another printer stays listed, marked as not on this printer.
+
+**Parameters**
+
+- `data` (Object): /printersetup payload.
+- `t` (Function): gettext.
+
+**Returns (Object|null):** Row, null without chamber heater data.
 
 **`propertyRows(data, options)`**
 
