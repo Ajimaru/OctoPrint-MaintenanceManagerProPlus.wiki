@@ -5,7 +5,7 @@ when the settings are saved; air filters are the exception, they are stored at o
 
 ## Printer setup
 
-![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/25fd78fd93396771ff665043bdbbe7b0f19f3068/assets/img/settings-setup.png)
+![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/9b8ca4adcc4c4946b003b00ae5222b7808a83e00/assets/img/settings-setup.png)
 
 The tab shows the parts of the printer and the counter each part feeds. The status line at
 the top names the connection, the printer model, the printer profile and when the printer
@@ -41,8 +41,12 @@ was last read; **Detect again** reads the connected printer once more.
 | External chamber heater | Auto | Panda Breath, DragonBreath, other or not present |
 | Chamber heater | Auto | which heater's on-time counts as the chamber heater (see below) |
 | Air filter | Auto | present or not present; *Not present* hides the suggested air filters, filters you added stay |
+| Tool heads | – | shown only: the number of heads from the printer profile (one for a shared nozzle); Klipper and Bambu printers confirm it or show what they report |
+| Heated bed | – | shown only: present or not, from the printer profile; Klipper printers confirm it or show what they report |
 
-*Auto* takes the detected value. A part that nothing reports, such as an air filter on a
+*Auto* takes the detected value. Tool heads and the heated bed are set in OctoPrint's
+printer profile (Settings → Printer Profiles); a printer that reports otherwise gets a
+warning at the top of the tab. A part that nothing reports, such as an air filter on a
 serial printer, counts as not present. A filament changer chosen here counts once the
 settings are saved; on a printer with several tool heads it has no counter.
 
@@ -65,9 +69,22 @@ printer:
 A heater picked for another printer stays set; the tab marks it as not on this printer and
 nothing is counted until it is there again.
 
+### Build plate
+
+| Setting | Default | Effect |
+| --- | --- | --- |
+| Detection | Warn until the plate is swapped | *Off* does not read the print file; *Warn* shows a lasting browser notice when the file asks for another plate than the installed one; *Swap automatically* installs that plate for the print |
+| Use the plate type of the slicer | on | takes the plate type OrcaSlicer and Bambu Studio write; off, only the mark `mmpp_plate` counts |
+
+Below the settings the tab shows the installed plates and what the last print
+file asked for. The plates themselves are parts (Maintenance tab → *Parts*); see
+[Build plates](User-Guide#build-plates) for how a file names its plate and what to set
+in each slicer.
+
 ### Parts and counters
 
 Every counter can be switched off here; the tab tells how many tasks use each counter.
+The whole printer has *Print time* and *Prints*, the number of prints started.
 
 - Part cooling and hotend fans are counted from the start; every other fan (chamber,
   exhaust, mainboard, …) starts switched off.
@@ -91,7 +108,7 @@ Every counter can be switched off here; the tab tells how many tasks use each co
 
 ### Air filters
 
-![Editor for a new air filter with a replacement task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/25fd78fd93396771ff665043bdbbe7b0f19f3068/assets/img/settings-air-filter.png)
+![Editor for a new air filter with a replacement task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/9b8ca4adcc4c4946b003b00ae5222b7808a83e00/assets/img/settings-air-filter.png)
 
 The *Air filters* row lists every air filter with its counter switch and what it runs on.
 **Add air filter** opens the editor below the table; filters the printer reports appear as
@@ -122,7 +139,7 @@ says so.
 
 ## Display
 
-![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/25fd78fd93396771ff665043bdbbe7b0f19f3068/assets/img/settings-display.png)
+![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/9b8ca4adcc4c4946b003b00ae5222b7808a83e00/assets/img/settings-display.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -140,7 +157,7 @@ Assistant can show another unit per entity.
 
 ## Alerts
 
-![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/25fd78fd93396771ff665043bdbbe7b0f19f3068/assets/img/settings-alerts.png)
+![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/9b8ca4adcc4c4946b003b00ae5222b7808a83e00/assets/img/settings-alerts.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -152,7 +169,7 @@ A task with *Alerts* turned off in the task dialog raises neither. See
 
 ## MQTT
 
-![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/25fd78fd93396771ff665043bdbbe7b0f19f3068/assets/img/settings-mqtt.png)
+![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/9b8ca4adcc4c4946b003b00ae5222b7808a83e00/assets/img/settings-mqtt.png)
 
 Publishing needs the [OctoPrint-MQTT](https://plugins.octoprint.org/plugins/mqtt/) plugin,
 which holds the broker connection (host, login, TLS). Without it the settings are kept but

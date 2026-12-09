@@ -1,10 +1,10 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`25fd78f`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/25fd78fd93396771ff665043bdbbe7b0f19f3068)
+> Generated from the Python docstrings and JSDoc comments at commit [`9b8ca4a`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/9b8ca4adcc4c4946b003b00ae5222b7808a83e00)
 > on every wiki sync. Edit the source code, not this page.
 
-**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PartModel`](#octoprint_maintenancemanagerproplusmodelspartmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`](#octoprint_maintenancemanagerproplusserviceschamberheaterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PartService`](#octoprint_maintenancemanagerproplusservicespartservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.parts`](#octoprint_maintenancemanagerproplusutilsparts) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
+**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PartModel`](#octoprint_maintenancemanagerproplusmodelspartmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.BuildPlateService`](#octoprint_maintenancemanagerproplusservicesbuildplateservice) · [`octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`](#octoprint_maintenancemanagerproplusserviceschamberheaterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PartService`](#octoprint_maintenancemanagerproplusservicespartservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.buildplate`](#octoprint_maintenancemanagerproplusutilsbuildplate) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.parts`](#octoprint_maintenancemanagerproplusutilsparts) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.slicerplate`](#octoprint_maintenancemanagerproplusutilsslicerplate) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
 
 **JavaScript:** [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-APIClient.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-apiclientjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-format.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-formatjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-mqtt.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-mqttjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-notes.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-notesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-parts.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-partsjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-setup.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-setupjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplusjs)
 
@@ -161,7 +161,7 @@ start and end (datetimes) limit them to entries done in [start, end).
 Bases: `MaintenanceManagerProPlusAPI`, `octoprint.plugin.StartupPlugin`, `octoprint.plugin.ShutdownPlugin`, `octoprint.plugin.SettingsPlugin`, `octoprint.plugin.AssetPlugin`, `octoprint.plugin.TemplatePlugin`, `octoprint.plugin.EventHandlerPlugin`
 
 <details>
-<summary>Methods (40)</summary>
+<summary>Methods (41)</summary>
 
 **`is_template_autoescaped()`**
 
@@ -202,6 +202,10 @@ _No docstring._
 **`push_parts()`**
 
 Sends the tracked parts to the browser clients.
+
+**`buildPlateInfo()`**
+
+The build plate check for the UI, None before the plugin is set up.
 
 **`filter_tick()`**
 
@@ -341,7 +345,7 @@ _No docstring._
 Bases: `octoprint.plugin.BlueprintPlugin`
 
 <details>
-<summary>Methods (34)</summary>
+<summary>Methods (36)</summary>
 
 _staticmethod_ **`countersPayload(values)`**
 
@@ -492,6 +496,18 @@ _No docstring._
 **`getLog()`**
 
 Route: `GET /log`
+
+_No docstring._
+
+**`getBuildPlate()`**
+
+Route: `GET /buildplate`
+
+_No docstring._
+
+**`dismissBuildPlate()`**
+
+Route: `POST /buildplate/dismiss`
 
 _No docstring._
 
@@ -789,6 +805,64 @@ Switches a filter run by hand; returns whether it changed.
 
 </details>
 
+### `octoprint_MaintenanceManagerProPlus.services.BuildPlateService`
+
+Build plates: reads which plate a print asks for and checks it against the bed.
+
+The plate comes from the print file (utils/slicerplate.py). Files that OctoPrint
+streams itself are read here; the files of Bambu, Moonraker and SD card prints
+reach this service through JobTravelService, which fetches them anyway. When the
+file asks for another plate than the installed one, the browsers get a lasting
+warning, or the plate is swapped for the print (setting buildPlateMode).
+
+#### class `BuildPlateService`
+
+<details>
+<summary>Methods (10)</summary>
+
+**`initialize()`**
+
+_No docstring._
+
+**`mode()`**
+
+_No docstring._
+
+**`usesSlicerType()`**
+
+Whether the slicer's plate type counts; else only the user's mark.
+
+**`jobStarted(connection)`**
+
+A print started; its file is read here when OctoPrint has it on disk.
+
+**`noteFile(path)`**
+
+The G-code of the running print, fetched elsewhere (JobTravelService).
+
+**`plateInfo(info, startedAt=None)`**
+
+What the print file asks for (slicerplate.readPlateInfo); startedAt names
+the print it belongs to, None the running one.
+
+**`partsChanged()`**
+
+Drops the warning once the plate it asks for is installed.
+
+**`dismiss()`**
+
+Closes the warning; False when there is none.
+
+**`payload()`**
+
+For the browsers: mode, plates at the bed, last detection, open warning.
+
+**`reportFor(job)`**
+
+The plate a finished print asked for, for its maintenance report.
+
+</details>
+
 ### `octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`
 
 Chamber heater on-time from a source OctoPrint's temperatures do not carry.
@@ -1040,7 +1114,7 @@ The part cannot do that in its state; messages says why.
 #### class `PartService`
 
 <details>
-<summary>Methods (20)</summary>
+<summary>Methods (21)</summary>
 
 **`initialize()`**
 
@@ -1124,6 +1198,13 @@ The part plan of a done task that swaps a part; writes nothing.
 
 Returns (plan for the database, partSwap for the log entry). The new part
 takes the place of the old one; the tasks on the old part follow it.
+
+**`swapPlate(inId, baseline, at)`**
+
+Installs the build plate a print asked for in place of the installed
+plates, which go to stock; both sides of the swap are taken at the print's
+start (baseline: its counters, at: its Unix time), so the print counts for
+the new plate. Tasks stay with their plates. Returns the plates taken out.
 
 **`applyResult(result)`**
 
@@ -1452,7 +1533,7 @@ The stored counters could not be read, so nothing is written until the next star
 #### class `TrackingService`
 
 <details>
-<summary>Methods (33)</summary>
+<summary>Methods (34)</summary>
 
 **`initialize(database, logger=None)`**
 
@@ -1568,6 +1649,10 @@ _No docstring._
 
 The current counters, as stored, published and shown.
 
+**`jobStart()`**
+
+(startedAt, baseline counters) of the last print, or None before the first.
+
 **`getTrips()`**
 
 The job and the trips: when each started and what it counted since.
@@ -1598,6 +1683,48 @@ True while the stored counters could not be read.
 **`republish()`**
 
 Sends the counters again with the next publish, changed or not.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.utils.buildplate`
+
+Build plates: which tracked part a print file asks for, and the plate types of a part.
+
+A build plate is a tracked part with the slicer plate types it stands for
+(bedTypes), installed at the bed or, on a printer without a heated bed, at the
+whole printer. The plate type the slicer wrote wins; the user's mark
+(utils/slicerplate.py) picks among the plates of that type, and stands alone when
+the slicer wrote none.
+
+#### Functions
+
+<details>
+<summary>Functions (5)</summary>
+
+**`cleanMode(value)`**
+
+_No docstring._
+
+**`isPlate(part)`**
+
+_No docstring._
+
+**`installedPlates(parts)`**
+
+The plates installed, wherever they are.
+
+**`platePlace(installed, places)`**
+
+Where a plate swapped in goes: where the plate it replaces is, else the bed,
+else the whole printer (a printer without a heated bed).
+
+**`match(info, parts)`**
+
+Which plate the print file (utils/slicerplate.readPlateInfo) asks for.
+
+Returns status, partId (the plate that fits, else None), installedIds (the
+plates at the bed) and conflict (the mark named another plate than the
+slicer's type; the slicer won).
 
 </details>
 
@@ -2054,12 +2181,13 @@ tasks are open tasks as taskState takes them; startedAt and endedAt are Unix
 timestamps. A task counts as moved when its counter progressed or its status
 changed; a task that only follows days is listed only on a status change.
 
-**`jobReport(job, tasks, path=None, origin=None, status=None, parts=None)`**
+**`jobReport(job, tasks, path=None, origin=None, status=None, parts=None, buildPlate=None)`**
 
 The report of an ended job (startedAt, endedAt, baseline, final), else None.
 
 parts are the tracked parts (PartService.records); the report lists what the
-print added to each part installed at its end.
+print added to each part installed at its end. buildPlate is the plate the
+print file asked for (BuildPlateService.reportFor), None when unknown.
 
 </details>
 
@@ -2484,7 +2612,7 @@ The submitted part or action is not valid; messages lists every problem.
 #### Functions
 
 <details>
-<summary>Functions (24)</summary>
+<summary>Functions (26)</summary>
 
 **`partKey(partId, metric)`**
 
@@ -2533,6 +2661,11 @@ What a place counted between baseline (flat values) and current counters.
 A counter the place lacks right now is left out; one missing from the baseline
 counts from zero.
 
+**`flatPeriodMetrics(place, values, baseline, heads)`**
+
+periodMetrics between two flat value sets (utils/tasks.py triggerValues), such
+as the counters saved for a past day; heads is the number of tool heads.
+
 **`addMetrics(total, more)`**
 
 _No docstring._
@@ -2573,14 +2706,19 @@ What a print added to every part installed at its end, by place metric.
 
 **`validatePart(data, places=None, now=None, isNew=False)`**
 
-Checks a submitted part; returns name, ref and the note fields.
+Checks a submitted part; returns name, ref, the note fields and bedTypes.
 
 A new part also takes where it goes: place (None keeps it in stock) and
 installedAt, the Unix time it was installed (defaults to now, never later).
 
-**`validateInstall(data, places)`**
+**`validateBedTypes(value, errors)`**
 
-Checks an install request: place, the part it replaces and where that goes.
+The plate types of a part: trimmed text, each once (case ignored).
+
+**`validateInstall(data, places, now=None)`**
+
+Checks an install request: place, the part it replaces and where that goes,
+and installedAt, the Unix time a part from stock was installed (None: now).
 
 **`validateRemove(data)`**
 
@@ -2888,6 +3026,34 @@ DEFAULT_LINE_END without a size; None when the size does not fit the analysis.
 
 </details>
 
+### `octoprint_MaintenanceManagerProPlus.utils.slicerplate`
+
+Which build plate a print file asks for, read from the slicer's comments.
+
+OrcaSlicer, Bambu Studio and their forks write the plate type of the print
+(curr_bed_type) with their settings, at the start or the end of the G-code. Any
+slicer can carry a mark of the user's own, "; mmpp_plate = &lt;value&gt;", added to a
+custom start G-code; Orca-type slicers also take "mmpp_plate=&lt;value&gt;" in their
+printer, filament or process notes. The value names a part ("#3"), a part name or
+a plate type.
+
+#### Functions
+
+<details>
+<summary>Functions (2)</summary>
+
+**`readPlateInfo(path)`**
+
+The plate a G-code file asks for: bedType (the slicer's plate type, None
+when the slicer offers no choice), plateRef (the user's mark), refSource
+(gcode or notes) and slicer (its name and version), each None when missing.
+
+**`parseLines(lines)`**
+
+readPlateInfo for lines already read.
+
+</details>
+
 ### `octoprint_MaintenanceManagerProPlus.utils.tasks`
 
 Maintenance tasks: which counters can trigger them, input checks and due state.
@@ -3040,7 +3206,7 @@ Calls the plugin's blueprint routes; task methods return OctoPrint's promise.
 - `baseUrl` (string): OctoPrint's base URL.
 
 <details>
-<summary>Members (18)</summary>
+<summary>Members (20)</summary>
 
 **`callCounters(responseHandler)`**
 
@@ -3078,6 +3244,18 @@ Switches the maintenance mode; answers with its new state.
 **Parameters**
 
 - `on` (boolean): Whether print starts are blocked.
+
+**Returns (Promise):** Request.
+
+**`callBuildPlate()`**
+
+The build plate check: mode, plates at the bed, last detection, open warning.
+
+**Returns (Promise):** Request.
+
+**`dismissBuildPlate()`**
+
+Closes the build plate warning for everyone; answers with the check.
 
 **Returns (Promise):** Request.
 
@@ -3733,7 +3911,7 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (11)</summary>
+<summary>Members (14)</summary>
 
 **`taskPartId(task, format)`**
 
@@ -3751,9 +3929,21 @@ What replaces it: a part in stock, or a new part named like the old one.
 
 A spare named like the old part comes first, else a new part.
 
-**`defaultReplaces(parts, place, name, ownId)`**
+**`defaultReplaces(parts, place, name, ownId, plate)`**
 
 The part a newly installed one most likely replaces: same name, else none.
+
+**`defaultPlace(part, places)`**
+
+Where a part goes first: its last place; a build plate on the bed.
+
+**`splitBedTypes(bedTypes, known)`**
+
+Splits a part's plate types into the known ones and the user's own.
+
+**`joinBedTypes(known, otherText)`**
+
+The plate types to send: the checked known ones, then the typed ones.
 
 **`swapRequest(outId, inValue, outTo)`**
 
@@ -3797,7 +3987,7 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (23)</summary>
+<summary>Members (28)</summary>
 
 **`fill(template, values)`**
 
@@ -3855,6 +4045,34 @@ One row per property: the choices with "Auto (detected: ...)" first.
 - `options` (Object): Overrides, labels and texts.
 
 **Returns (Object[]):** Rows.
+
+**`heatedBedRow(data, t)`**
+
+The heated bed, shown with the properties but not set here: it comes from the
+printer profile; a printer that reports its own (Klipper) confirms it.
+
+**Parameters**
+
+- `data` (Object): /printersetup payload.
+- `t` (Function): gettext.
+
+**Returns (Object|null):** title, text, source and whether the printer disagrees.
+
+**`toolHeadsRow(data, t)`**
+
+The tool heads, shown with the properties but not set here: their number comes
+from the printer profile (one for a shared nozzle); Klipper and Bambu confirm it.
+
+**Parameters**
+
+- `data` (Object): /printersetup payload.
+- `t` (Function): gettext.
+
+**Returns (Object|null):** title, text, source and whether the printer disagrees.
+
+**`profileRows(data, t)`**
+
+The rows the printer profile decides: tool heads and heated bed.
 
 **`filterSourceText(filter, t, counterLabel)`**
 
@@ -3973,6 +4191,22 @@ The status line: connection, model, printer profile and when it was detected.
 
 **Returns (Object):** Fields of the status line.
 
+**`plateTitle(plate)`**
+
+"#3 Satin".
+
+**`buildPlateView(data, t)`**
+
+The build plate line of the setup: the plates at the bed and what the last
+print file asked for.
+
+**Parameters**
+
+- `data` (Object): /printersetup payload.
+- `t` (Function): gettext.
+
+**Returns (Object):** installed and last (texts; last is "" before any print).
+
 **`createSettings(ko, options)`**
 
 The knockout side of the tab.
@@ -4051,7 +4285,7 @@ Navbar menu, Maintenance tab, dialogs, alerts and popup.
 - `parameters` (Array): settingsViewModel, loginStateViewModel, printerStateViewModel and filesViewModel.
 
 <details>
-<summary>Members (41)</summary>
+<summary>Members (42)</summary>
 
 **`resetTrip(column)`**
 
@@ -4225,6 +4459,10 @@ Shows the Maintenance tab.
 **`openTasks()`**
 
 Shows the task list of the Maintenance tab.
+
+**`openParts()`**
+
+Shows the parts of the Maintenance tab.
 
 **`showPopup()`**
 
