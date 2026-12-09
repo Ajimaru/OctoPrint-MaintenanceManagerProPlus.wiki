@@ -5,7 +5,7 @@ when the settings are saved; air filters are the exception, they are stored at o
 
 ## Printer setup
 
-![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50280557603aae4f459991924b244404586ad731/assets/img/settings-setup.png)
+![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/f58cda0beff02e8235e7e6c44065df4be5696acd/assets/img/settings-setup.png)
 
 The tab shows the parts of the printer and the counter each part feeds. The status line at
 the top names the connection, the printer model, the printer profile and when the printer
@@ -111,7 +111,7 @@ The whole printer has *Print time* and *Prints*, the number of prints started.
 
 ### Air filters
 
-![Editor for a new air filter with a replacement task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50280557603aae4f459991924b244404586ad731/assets/img/settings-air-filter.png)
+![Editor for a new air filter with a replacement task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/f58cda0beff02e8235e7e6c44065df4be5696acd/assets/img/settings-air-filter.png)
 
 The *Air filters* row lists every air filter with its counter switch and what it runs on.
 **Add air filter** opens the editor below the table; filters the printer reports appear as
@@ -142,7 +142,7 @@ says so.
 
 ## Display
 
-![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50280557603aae4f459991924b244404586ad731/assets/img/settings-display.png)
+![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/f58cda0beff02e8235e7e6c44065df4be5696acd/assets/img/settings-display.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -151,6 +151,7 @@ says so.
 | Extrusion | Automatic | the same for the extruders |
 | Times | Automatic (`1d 04h 05m 09s`) | print time, heaters, fans and air filters: automatic as `1d 04h 05m 09s` or `28:05:09`, or always `min`, `h` or `d` |
 | Week starts on | By language | first day of the week in the schedule: by OctoPrint's UI language, Monday or Sunday |
+| Currency symbol | `€` | shown with part prices and costs; the maintenance report sends it along with the costs of a print |
 
 The units apply to the navbar menu, the Maintenance tab, the popup and the maintenance
 tasks; the task dialog and the air filter editor take intervals in them too. With
@@ -160,7 +161,7 @@ Assistant can show another unit per entity.
 
 ## Alerts
 
-![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50280557603aae4f459991924b244404586ad731/assets/img/settings-alerts.png)
+![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/f58cda0beff02e8235e7e6c44065df4be5696acd/assets/img/settings-alerts.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -172,7 +173,7 @@ A task with *Alerts* turned off in the task dialog raises neither. See
 
 ## MQTT
 
-![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/50280557603aae4f459991924b244404586ad731/assets/img/settings-mqtt.png)
+![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/f58cda0beff02e8235e7e6c44065df4be5696acd/assets/img/settings-mqtt.png)
 
 Publishing needs the [OctoPrint-MQTT](https://plugins.octoprint.org/plugins/mqtt/) plugin,
 which holds the broker connection (host, login, TLS). Without it the settings are kept but
