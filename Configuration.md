@@ -5,7 +5,7 @@ when the settings are saved; air filters are the exception, they are stored at o
 
 ## Printer setup
 
-![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/793ded6e475576cc812f7080e22450a5bbe128e6/assets/img/settings-setup.png)
+![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/25fd78fd93396771ff665043bdbbe7b0f19f3068/assets/img/settings-setup.png)
 
 The tab shows the parts of the printer and the counter each part feeds. The status line at
 the top names the connection, the printer model, the printer profile and when the printer
@@ -91,7 +91,7 @@ Every counter can be switched off here; the tab tells how many tasks use each co
 
 ### Air filters
 
-![Editor for a new air filter with a replacement task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/793ded6e475576cc812f7080e22450a5bbe128e6/assets/img/settings-air-filter.png)
+![Editor for a new air filter with a replacement task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/25fd78fd93396771ff665043bdbbe7b0f19f3068/assets/img/settings-air-filter.png)
 
 The *Air filters* row lists every air filter with its counter switch and what it runs on.
 **Add air filter** opens the editor below the table; filters the printer reports appear as
@@ -122,7 +122,7 @@ says so.
 
 ## Display
 
-![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/793ded6e475576cc812f7080e22450a5bbe128e6/assets/img/settings-display.png)
+![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/25fd78fd93396771ff665043bdbbe7b0f19f3068/assets/img/settings-display.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -140,7 +140,7 @@ Assistant can show another unit per entity.
 
 ## Alerts
 
-![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/793ded6e475576cc812f7080e22450a5bbe128e6/assets/img/settings-alerts.png)
+![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/25fd78fd93396771ff665043bdbbe7b0f19f3068/assets/img/settings-alerts.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -152,7 +152,7 @@ A task with *Alerts* turned off in the task dialog raises neither. See
 
 ## MQTT
 
-![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/793ded6e475576cc812f7080e22450a5bbe128e6/assets/img/settings-mqtt.png)
+![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/25fd78fd93396771ff665043bdbbe7b0f19f3068/assets/img/settings-mqtt.png)
 
 Publishing needs the [OctoPrint-MQTT](https://plugins.octoprint.org/plugins/mqtt/) plugin,
 which holds the broker connection (host, login, TLS). Without it the settings are kept but
@@ -179,12 +179,13 @@ by hand can be switched.
 
 The plugin adds the permission **Manage maintenance** (by default the admins group, see
 OctoPrint's *Access Control*). It is needed to add, change, delete or complete tasks, to
-reset the trips and to switch air filters run by hand. Adding, changing and deleting air
+add, install, remove and delete tracked parts, to reset the trips and to switch air filters
+run by hand. Adding, changing and deleting air
 filters needs OctoPrint's *Settings* permission, like the rest of this dialog. Every
-logged-in user sees the counters and the tasks.
+logged-in user sees the counters, the tasks and the parts.
 
 ## Storage
 
-The counters, tasks and history are kept in an SQLite database,
+The counters, tasks, parts and history are kept in an SQLite database,
 `data/MaintenanceManagerProPlus/maintenanceManagerProPlus.db` inside OctoPrint's base folder
 (`~/.octoprint` on OctoPi). It is part of OctoPrint's backup.
