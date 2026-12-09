@@ -1,12 +1,12 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`1588107`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/1588107effda5d574874e808391efbcd73f0766f)
+> Generated from the Python docstrings and JSDoc comments at commit [`5028055`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/50280557603aae4f459991924b244404586ad731)
 > on every wiki sync. Edit the source code, not this page.
 
-**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PartModel`](#octoprint_maintenancemanagerproplusmodelspartmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.BuildPlateService`](#octoprint_maintenancemanagerproplusservicesbuildplateservice) · [`octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`](#octoprint_maintenancemanagerproplusserviceschamberheaterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PartService`](#octoprint_maintenancemanagerproplusservicespartservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.buildplate`](#octoprint_maintenancemanagerproplusutilsbuildplate) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.parts`](#octoprint_maintenancemanagerproplusutilsparts) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.slicerplate`](#octoprint_maintenancemanagerproplusutilsslicerplate) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
+**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.GuideModel`](#octoprint_maintenancemanagerproplusmodelsguidemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PartModel`](#octoprint_maintenancemanagerproplusmodelspartmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.BuildPlateService`](#octoprint_maintenancemanagerproplusservicesbuildplateservice) · [`octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`](#octoprint_maintenancemanagerproplusserviceschamberheaterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.GuideService`](#octoprint_maintenancemanagerproplusservicesguideservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PartService`](#octoprint_maintenancemanagerproplusservicespartservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.buildplate`](#octoprint_maintenancemanagerproplusutilsbuildplate) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.guides`](#octoprint_maintenancemanagerproplusutilsguides) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.parts`](#octoprint_maintenancemanagerproplusutilsparts) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.slicerplate`](#octoprint_maintenancemanagerproplusutilsslicerplate) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
 
-**JavaScript:** [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-APIClient.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-apiclientjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-format.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-formatjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-mqtt.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-mqttjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-notes.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-notesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-parts.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-partsjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-setup.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-setupjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplusjs)
+**JavaScript:** [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-APIClient.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-apiclientjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-format.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-formatjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-guides.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-guidesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-mqtt.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-mqttjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-notes.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-notesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-parts.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-partsjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-setup.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-setupjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplusjs)
 
 ## Python
 
@@ -17,7 +17,7 @@ SQLite storage of the counters and maintenance tasks, kept apart per OctoPrint i
 #### class `DatabaseManager`
 
 <details>
-<summary>Methods (29)</summary>
+<summary>Methods (33)</summary>
 
 **`initialize()`**
 
@@ -115,6 +115,24 @@ Deletes a part, after writing fields (its closed period); False if none.
 
 Writes the parts of an install or swap in one transaction (_applyPartPlan).
 
+**`loadGuides()`**
+
+The guides of this instance, oldest first.
+
+**`createGuide(fields)`**
+
+Stores a new guide and returns it with its id.
+
+**`updateGuide(guideId, fields)`**
+
+Changes a guide; returns it, or None if this instance has no such guide.
+
+**`deleteGuide(guideId)`**
+
+Deletes a guide and takes it off every task and part in one transaction.
+
+Returns the changed tasks and parts, or None if this instance has no such guide.
+
 **`loadTasks()`**
 
 All tasks of this instance, oldest first.
@@ -161,7 +179,7 @@ start and end (datetimes) limit them to entries done in [start, end).
 Bases: `MaintenanceManagerProPlusAPI`, `octoprint.plugin.StartupPlugin`, `octoprint.plugin.ShutdownPlugin`, `octoprint.plugin.SettingsPlugin`, `octoprint.plugin.AssetPlugin`, `octoprint.plugin.TemplatePlugin`, `octoprint.plugin.EventHandlerPlugin`
 
 <details>
-<summary>Methods (41)</summary>
+<summary>Methods (43)</summary>
 
 **`is_template_autoescaped()`**
 
@@ -202,6 +220,14 @@ _No docstring._
 **`push_parts()`**
 
 Sends the tracked parts to the browser clients.
+
+**`guideInfo()`**
+
+Every guide, for the UI.
+
+**`push_guides()`**
+
+Sends the guides to the browser clients.
 
 **`buildPlateInfo()`**
 
@@ -345,7 +371,7 @@ _No docstring._
 Bases: `octoprint.plugin.BlueprintPlugin`
 
 <details>
-<summary>Methods (36)</summary>
+<summary>Methods (40)</summary>
 
 _staticmethod_ **`countersPayload(values)`**
 
@@ -511,6 +537,30 @@ Route: `POST /buildplate/dismiss`
 
 _No docstring._
 
+**`getGuides()`**
+
+Route: `GET /guides`
+
+_No docstring._
+
+**`createGuide()`**
+
+Route: `POST /guides`
+
+_No docstring._
+
+**`updateGuide(guideId)`**
+
+Route: `PUT /guides/<int:guideId>`
+
+_No docstring._
+
+**`deleteGuide(guideId)`**
+
+Route: `DELETE /guides/<int:guideId>`
+
+_No docstring._
+
 **`getParts()`**
 
 Route: `GET /parts`
@@ -603,6 +653,14 @@ One row per OctoPrint instance; a new counter is a new column (scheme upgrade).
 Bases: `BaseModel`
 
 Run time of one fan of one instance; a new fan is a new row, not a column.
+
+### `octoprint_MaintenanceManagerProPlus.models.GuideModel`
+
+#### class `GuideModel`
+
+Bases: `BaseModel`
+
+A link to a maintenance or support document of one instance.
 
 ### `octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`
 
@@ -969,6 +1027,55 @@ The speeds of the fans to read of a Bambu or Moonraker printer.
 
 </details>
 
+### `octoprint_MaintenanceManagerProPlus.services.GuideService`
+
+Guides: links to maintenance and support documents, tied to tasks and parts.
+
+#### class `GuideNotFound`
+
+Bases: `KeyError`
+
+This instance has no guide with that id.
+
+#### class `GuideService`
+
+<details>
+<summary>Methods (8)</summary>
+
+**`initialize()`**
+
+_No docstring._
+
+**`records()`**
+
+Every guide, oldest first.
+
+**`ids()`**
+
+_No docstring._
+
+**`get(guideId)`**
+
+_No docstring._
+
+**`info()`**
+
+Every guide for the UI and the API.
+
+**`create(data)`**
+
+_No docstring._
+
+**`update(guideId, data)`**
+
+_No docstring._
+
+**`delete(guideId)`**
+
+Deletes a guide; the tasks and parts that linked to it lose the link.
+
+</details>
+
 ### `octoprint_MaintenanceManagerProPlus.services.JobTravelService`
 
 Counts axis and extruder travel of prints whose G-code OctoPrint does not send.
@@ -1114,7 +1221,7 @@ The part cannot do that in its state; messages says why.
 #### class `PartService`
 
 <details>
-<summary>Methods (21)</summary>
+<summary>Methods (22)</summary>
 
 **`initialize()`**
 
@@ -1209,6 +1316,10 @@ the new plate. Tasks stay with their plates. Returns the plates taken out.
 **`applyResult(result)`**
 
 Takes the parts a done task with a part swap wrote.
+
+**`storeParts(parts)`**
+
+Takes parts changed elsewhere (a deleted guide taken off them).
 
 </details>
 
@@ -2046,6 +2157,37 @@ What was added from before to totals, both shaped like take()'s result.
 
 </details>
 
+### `octoprint_MaintenanceManagerProPlus.utils.guides`
+
+Guides: links to maintenance and support documents, tied to tasks and parts.
+
+#### class `GuideValidationError`
+
+Bases: `ValueError`
+
+The submitted guide is not valid; messages lists every problem.
+
+#### Functions
+
+<details>
+<summary>Functions (3)</summary>
+
+**`validateGuide(data)`**
+
+Checks a submitted guide; returns title, url, kind and the note fields.
+
+**`validateGuideIds(value, errors, known=None)`**
+
+The guide ids of a task or part: whole numbers, each once, in the given order.
+
+known (a set of ids) rejects guides that do not exist.
+
+**`loadGuideIds(text)`**
+
+Guide ids stored as JSON; a damaged list reads as none.
+
+</details>
+
 ### `octoprint_MaintenanceManagerProPlus.utils.hadiscovery`
 
 Home Assistant discovery configs of MaintenanceManagerProPlus.
@@ -2475,11 +2617,15 @@ Formatted notes: plain text, the editor document (Quill delta) and sanitized HTM
 #### Functions
 
 <details>
-<summary>Functions (3)</summary>
+<summary>Functions (4)</summary>
 
 **`normalizeLinkUrl(url)`**
 
 A link without a scheme points to another site, never to the OctoPrint page.
+
+**`safeLinkUrl(url)`**
+
+The link as a web or mail address, or None if it points anywhere else.
 
 **`sanitizeHtml(html)`**
 
@@ -2713,12 +2859,13 @@ Part counter -&gt; counter key of its place, for every installed part.
 
 What a print added to every part installed at its end, by place metric.
 
-**`validatePart(data, places=None, now=None, isNew=False)`**
+**`validatePart(data, places=None, now=None, isNew=False, guides=None)`**
 
-Checks a submitted part; returns name, ref, the note fields and bedTypes.
+Checks a submitted part; returns name, ref, the note fields, bedTypes, guides.
 
 A new part also takes where it goes: place (None keeps it in stock) and
 installedAt, the Unix time it was installed (defaults to now, never later).
+guides is the set of existing guide ids, None skips that check.
 
 **`validateBedTypes(value, errors)`**
 
@@ -3124,13 +3271,15 @@ Every trigger counter with a value, by trigger key.
 
 _No docstring._
 
-**`validateTask(data, available, now=None, current=None)`**
+**`validateTask(data, available, now=None, current=None, guides=None)`**
 
 Checks a submitted task and returns its cleaned fields.
 
 available lists the counters a task may use; the counter of the task being
 edited (current) stays allowed, even if it is not reported right now.
 lastDone (a Unix timestamp, only for new tasks) must not lie after now.
+guides is the set of existing guide ids, None skips that check; a change
+that does not send guides keeps them.
 
 **`validateParts(value, errors)`**
 
@@ -3215,7 +3364,7 @@ Calls the plugin's blueprint routes; task methods return OctoPrint's promise.
 - `baseUrl` (string): OctoPrint's base URL.
 
 <details>
-<summary>Members (20)</summary>
+<summary>Members (24)</summary>
 
 **`callCounters(responseHandler)`**
 
@@ -3383,6 +3532,43 @@ Deletes a part.
 - `partId` (number): Part id.
 
 **Returns (Promise):** Request answering with the parts.
+
+**`callGuides()`**
+
+Loads the guides, their kinds and the manage permission.
+
+**Returns (Promise):** Request.
+
+**`createGuide(guide)`**
+
+Adds a guide.
+
+**Parameters**
+
+- `guide` (Object): Title, url, kind and notes.
+
+**Returns (Promise):** Request answering with the guides and the new id.
+
+**`updateGuide(guideId, guide)`**
+
+Changes a guide.
+
+**Parameters**
+
+- `guideId` (number): Guide id.
+- `guide` (Object): Title, url, kind and notes.
+
+**Returns (Promise):** Request answering with the guides.
+
+**`deleteGuide(guideId)`**
+
+Deletes a guide; tasks and parts lose their link to it.
+
+**Parameters**
+
+- `guideId` (number): Guide id.
+
+**Returns (Promise):** Request answering with the guides.
 
 **`installPart(partId, data)`**
 
@@ -3760,6 +3946,66 @@ labels, locale, units, the texts and dateText (Unix timestamp -&gt; text).
 
 </details>
 
+### `octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-guides.js`
+
+Sub-tab "Guides" of the Maintenance tab: links to maintenance and support
+documents, and the guide links of tasks and parts. Built on Knockout passed in,
+so it also runs under Node for the tests; exported as
+`MaintenanceManagerProPlusGuides` in the browser and as a CommonJS module.
+
+Author: Ajimaru
+License: AGPLv3
+
+<details>
+<summary>Members (10)</summary>
+
+**`escapeHtml(text)`**
+
+Text for HTML: OctoPrint's confirmation dialog takes its message as HTML.
+
+**`safeUrl(url)`**
+
+The link if it is a web or mail address, else null.
+
+**`kindLabel(kind, t)`**
+
+The name of a kind; written out so the strings are extracted.
+
+**`guideLinks(guides, ids, t)`**
+
+The guides of ids that exist and have a safe link, in the order of ids.
+
+**`guideUsage(guideId, tasks, parts)`**
+
+The tasks and parts that link to a guide: {tasks: [name], parts: [name]}.
+
+**`guideRows(guides, tasks, parts, kind, t)`**
+
+The guides as rows of the table, by title, of one kind or all.
+
+**`guideChoices(guides, t)`**
+
+The guides to tick in a task or part dialog, by title.
+
+**`linksHtml(links, escape)`**
+
+Links of a list for HTML outside Knockout (the alert notice); escape: text → HTML.
+
+**`createGuides(ko, options)`**
+
+The guides sub-tab.
+
+options: gettext, api {list, create, update, remove} (promises), tasks() and
+parts() (for the usage column), errorMessages(error), notifyError(error),
+confirm({title, message, proceed, onproceed}), modal(name, "show"|"hide"),
+notes ({load(text, delta), read()} or null) and changed() (after a change).
+
+**`linksFor(ids)`**
+
+The links of a task or part (its guide ids).
+
+</details>
+
 ### `octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-mqtt.js`
 
 Shared MQTT settings tab: topic preview, status line and the field adapter.
@@ -3939,7 +4185,11 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (15)</summary>
+<summary>Members (16)</summary>
+
+**`escapeHtml(text)`**
+
+Text for HTML: OctoPrint's confirmation dialog takes its message as HTML.
 
 **`taskPartId(task, format)`**
 
@@ -4317,7 +4567,7 @@ Navbar menu, Maintenance tab, dialogs, alerts and popup.
 - `parameters` (Array): settingsViewModel, loginStateViewModel, printerStateViewModel and filesViewModel.
 
 <details>
-<summary>Members (42)</summary>
+<summary>Members (43)</summary>
 
 **`resetTrip(column)`**
 
@@ -4373,6 +4623,10 @@ Loads the tasks and shows alerts this browser has not seen yet.
 **`loadHistory()`**
 
 Loads the latest task history entries.
+
+**`guideLinks(ids)`**
+
+The guide links of a task, a part or an alert entry's task.
 
 **`partRow(part)`**
 
