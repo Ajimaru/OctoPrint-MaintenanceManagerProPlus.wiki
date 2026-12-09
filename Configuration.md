@@ -5,7 +5,7 @@ when the settings are saved; air filters are the exception, they are stored at o
 
 ## Printer setup
 
-![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/9b8ca4adcc4c4946b003b00ae5222b7808a83e00/assets/img/settings-setup.png)
+![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/0aac4559271db1f2ca75438d8b857d8593571bf6/assets/img/settings-setup.png)
 
 The tab shows the parts of the printer and the counter each part feeds. The status line at
 the top names the connection, the printer model, the printer profile and when the printer
@@ -108,7 +108,7 @@ The whole printer has *Print time* and *Prints*, the number of prints started.
 
 ### Air filters
 
-![Editor for a new air filter with a replacement task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/9b8ca4adcc4c4946b003b00ae5222b7808a83e00/assets/img/settings-air-filter.png)
+![Editor for a new air filter with a replacement task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/0aac4559271db1f2ca75438d8b857d8593571bf6/assets/img/settings-air-filter.png)
 
 The *Air filters* row lists every air filter with its counter switch and what it runs on.
 **Add air filter** opens the editor below the table; filters the printer reports appear as
@@ -139,7 +139,7 @@ says so.
 
 ## Display
 
-![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/9b8ca4adcc4c4946b003b00ae5222b7808a83e00/assets/img/settings-display.png)
+![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/0aac4559271db1f2ca75438d8b857d8593571bf6/assets/img/settings-display.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -157,7 +157,7 @@ Assistant can show another unit per entity.
 
 ## Alerts
 
-![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/9b8ca4adcc4c4946b003b00ae5222b7808a83e00/assets/img/settings-alerts.png)
+![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/0aac4559271db1f2ca75438d8b857d8593571bf6/assets/img/settings-alerts.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -169,7 +169,7 @@ A task with *Alerts* turned off in the task dialog raises neither. See
 
 ## MQTT
 
-![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/9b8ca4adcc4c4946b003b00ae5222b7808a83e00/assets/img/settings-mqtt.png)
+![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/0aac4559271db1f2ca75438d8b857d8593571bf6/assets/img/settings-mqtt.png)
 
 Publishing needs the [OctoPrint-MQTT](https://plugins.octoprint.org/plugins/mqtt/) plugin,
 which holds the broker connection (host, login, TLS). Without it the settings are kept but
