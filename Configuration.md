@@ -5,7 +5,7 @@ when the settings are saved; air filters are the exception, they are stored at o
 
 ## Printer setup
 
-![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/0aac4559271db1f2ca75438d8b857d8593571bf6/assets/img/settings-setup.png)
+![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/bac76d3c6ec5bb423129938130965093eb904347/assets/img/settings-setup.png)
 
 The tab shows the parts of the printer and the counter each part feeds. The status line at
 the top names the connection, the printer model, the printer profile and when the printer
@@ -16,7 +16,7 @@ was last read; **Detect again** reads the connected printer once more.
 - **Printer profile**: the number of extruders (one for a shared nozzle), *Heated bed* and
   *Heated chamber*. Tool heads and bed follow the profile, as OctoPrint reports
   temperatures by it; where the printer reports other parts, the tab says so. The chamber
-  heater is picked under *Printer properties* (see below).
+  heater whose on-time counts is picked under *Printer properties* (see below).
 - **Connection**, read after every connect and with *Detect again*:
   - serial: the firmware name, and from its `M115` answer the number of extruders and
     whether it has a chamber heater. Marlin does not report its kinematics: a rectangular
@@ -38,8 +38,8 @@ was last read; **Detect again** reads the connected printer once more.
 | --- | --- | --- |
 | Kinematics | Auto | Cartesian, CoreXY, delta or other, where the detection is wrong or the printer cannot tell; CoreXY adds the motor counters |
 | Filament changer | Auto | present or not present; on a single nozzle it adds the filament change counter |
-| External chamber heater | Auto | Panda Breath, DragonBreath, other or not present |
-| Chamber heater | Auto | which heater's on-time counts as the chamber heater (see below) |
+| External chamber heater | Auto | the device: Panda Breath, DragonBreath, other or not present |
+| Counted chamber heater | Auto | which heater's on-time counts as the chamber heater, often the external one (see below) |
 | Air filter | Auto | present or not present; *Not present* hides the suggested air filters, filters you added stay |
 | Tool heads | – | shown only: the number of heads from the printer profile (one for a shared nozzle); Klipper and Bambu printers confirm it or show what they report |
 | Heated bed | – | shown only: present or not, from the printer profile; Klipper printers confirm it or show what they report |
@@ -50,8 +50,11 @@ warning at the top of the tab. A part that nothing reports, such as an air filte
 serial printer, counts as not present. A filament changer chosen here counts once the
 settings are saved; on a printer with several tool heads it has no counter.
 
-**Chamber heater** picks the one heater whose on-time counts as *Chamber heater*; it
-counts whether or not the printer profile has *Heated chamber*. The choices depend on the
+*External chamber heater* names the device that is fitted; **Counted chamber heater**
+picks the one heater whose on-time counts as *Chamber heater*. Both rows often mean the
+same device, such as a Panda Breath that Klipper runs as its `panda_breath` heater: it is
+counted once, and the tab says *Same device as the external chamber heater*. It counts
+whether or not the printer profile has *Heated chamber*. The choices depend on the
 printer:
 
 - **Klipper heater *name***: any `[heater_generic]` of Klipper's configuration, read by the
@@ -108,7 +111,7 @@ The whole printer has *Print time* and *Prints*, the number of prints started.
 
 ### Air filters
 
-![Editor for a new air filter with a replacement task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/0aac4559271db1f2ca75438d8b857d8593571bf6/assets/img/settings-air-filter.png)
+![Editor for a new air filter with a replacement task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/bac76d3c6ec5bb423129938130965093eb904347/assets/img/settings-air-filter.png)
 
 The *Air filters* row lists every air filter with its counter switch and what it runs on.
 **Add air filter** opens the editor below the table; filters the printer reports appear as
@@ -139,7 +142,7 @@ says so.
 
 ## Display
 
-![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/0aac4559271db1f2ca75438d8b857d8593571bf6/assets/img/settings-display.png)
+![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/bac76d3c6ec5bb423129938130965093eb904347/assets/img/settings-display.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -157,7 +160,7 @@ Assistant can show another unit per entity.
 
 ## Alerts
 
-![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/0aac4559271db1f2ca75438d8b857d8593571bf6/assets/img/settings-alerts.png)
+![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/bac76d3c6ec5bb423129938130965093eb904347/assets/img/settings-alerts.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -169,7 +172,7 @@ A task with *Alerts* turned off in the task dialog raises neither. See
 
 ## MQTT
 
-![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/0aac4559271db1f2ca75438d8b857d8593571bf6/assets/img/settings-mqtt.png)
+![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/bac76d3c6ec5bb423129938130965093eb904347/assets/img/settings-mqtt.png)
 
 Publishing needs the [OctoPrint-MQTT](https://plugins.octoprint.org/plugins/mqtt/) plugin,
 which holds the broker connection (host, login, TLS). Without it the settings are kept but
