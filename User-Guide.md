@@ -126,7 +126,7 @@ not counted either. The printer setup notes this on a serial printer's travel co
 
 ## Navbar menu
 
-![Navbar menu with due tasks and the lifetime counters](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/navbar-menu.png)
+![Navbar menu with due tasks and the lifetime counters](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/navbar-menu.png)
 
 The gauge icon in the navbar takes the colour of the most urgent task. Its menu says how many
 tasks are due or due soon (a click opens the task list) and lists the lifetime counters
@@ -143,7 +143,7 @@ history*. Values update live while printing.
 
 ### Counters
 
-![Counters sub-tab: lifetime, last job, Trip A and Trip B](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/counters.png)
+![Counters sub-tab: lifetime, last job, Trip A and Trip B](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/counters.png)
 
 | Column | Counts |
 | --- | --- |
@@ -171,7 +171,7 @@ for the filament and hours for the heaters (see [Display](Configuration#display)
 
 ### Task list
 
-![Task list sub-tab: one task due, one due soon, the others in time](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/task-list.png)
+![Task list sub-tab: one task due, one due soon, the others in time](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/task-list.png)
 
 The list shows the maintenance tasks, most urgent first, each with a progress bar per
 trigger:
@@ -189,7 +189,7 @@ badges, and the navbar icon takes the colour of the most urgent task.
 
 **Add task** and the pencil button open the task dialog:
 
-![Dialog to edit a one-time maintenance task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/task-dialog.png)
+![Dialog to edit a one-time maintenance task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/task-dialog.png)
 
 | Field | Meaning |
 | --- | --- |
@@ -214,7 +214,7 @@ formatted like the task notes. The parts used start as the task's list: untick a
 was not used, change its quantity, or add one. They go to the history; the task keeps its
 own list.
 
-![Done dialog of a recurring task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/done-dialog.png)
+![Done dialog of a recurring task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/done-dialog.png)
 
 - A **recurring** task starts again, its counter from the current value and its days from
   the done date.
@@ -232,7 +232,7 @@ every task counting on the old part follows the new one, counting from zero.
 
 ### Parts
 
-![Parts sub-tab with all parts: installed ones with what they counted, their purchase and how far they are used up, equal spares in a group that shows its entries, a build plate in stock, a retired nozzle](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/parts.png)
+![Parts sub-tab with all parts: installed ones with what they counted, their purchase, how far they are used up and their spares in stock, equal spares in a group that shows its entries, a build plate in stock, a retired nozzle](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/parts.png)
 
 The *Parts* sub-tab tracks single parts, such as a nozzle, a belt or a build plate. Each
 part gets a number that is never given again (`#1 Nozzle 0.4`) and is in stock, installed
@@ -263,11 +263,11 @@ and what it counted there. The *Total* row adds them up to the part's totals. Re
 before this table existed show where the part went only when that can be told from what
 followed.
 
-![Install history of a build plate: three installs on the bed with what each counted](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/part-history.png)
+![Install history of a build plate: three installs on the bed with what each counted](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/part-history.png)
 
 **Add part** opens the part dialog:
 
-![Part dialog: a build plate with its plate types, installed on the bed since a date, with vendor, price and an expected life of 2000 prints](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/part-dialog.png)
+![Part dialog: a build plate with its plate types, installed on the bed since a date, with vendor, price and an expected life of 2000 prints](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/part-dialog.png)
 
 | Field | Meaning |
 | --- | --- |
@@ -275,8 +275,12 @@ followed.
 | Part number or link | optional; `http://` and `https://` links open in a new tab |
 | Build plate | marks the part as a build plate, with the slicer plate types it stands for (see [Build plates](#build-plates)) |
 | Where | new parts only: in stock as a spare, or installed at a place |
-| Installed on | new installed parts only: a past date counts from the counters saved at the start of that day; a date before the tracking started counts everything since then |
-| Quantity | parts in stock only: how many equal, unused spares the entry holds (1 to 999) |
+| Installed pieces | installed parts only: how many of the part are in the printer at the same time, such as one silicone sock per tool head (see [Several installed pieces](#several-installed-pieces)) |
+| Further pieces at | the place of each further installed piece |
+| Further pieces since | when further pieces are added to an installed part: their installation date |
+| Installed on | installed parts only; it can be corrected later (see [Correcting the installation date](#correcting-the-installation-date)): a past date counts from the counters saved at the start of that day; a date before the tracking started counts everything since then |
+| Quantity | unused parts in stock only: how many equal spares the entry holds (1 to 999) |
+| Spares in stock | installed and used parts only, also when adding an installed one: how many unused spares of the part there are, without the part itself (0 to 999, see [Spares in stock](#spares-in-stock)) |
 | Vendor | optional, where the part was bought; vendors of other parts are offered while typing |
 | Purchased on | optional purchase date |
 | Price | optional, per piece, in the currency symbol of the [display settings](Configuration#display) |
@@ -300,8 +304,8 @@ The buttons of a row (their names show on hover):
   stock. A spare takes *Installed on*: a past day counts from the counters saved at the
   start of that day, and a part it replaces leaves on that day too (not before it was
   installed itself). Installs of the spare after that day are replaced, and so is one at
-  the same place that ran on that day: to correct the installation date of a part, take it
-  out to stock and install it again with the right date, earlier or later.
+  the same place that ran on that day. To correct the date of an installed part, change
+  *Installed on* in its dialog.
 - *Replace it with a spare part* picks a spare that takes an installed part's place.
 - *Remove it* takes an installed part out, to stock or retired; a spare can be retired, a
   retired part brought back to stock.
@@ -310,7 +314,7 @@ The buttons of a row (their names show on hover):
   empty, and what the part counted is not copied.
 - *Delete* removes a part with what it counted; its tasks stop.
 
-![Install dialog: a spare replaces the installed nozzle, installed on a past day](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/install-dialog.png)
+![Install dialog: a spare replaces the installed nozzle, installed on a past day](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/install-dialog.png)
 
 When a part is replaced here, *Tasks follow the new part* (on when the old part is retired)
 moves the tasks counting on the old part to the new one, counting from zero, without a
@@ -322,6 +326,34 @@ the part's installation, so "replace the nozzle after 2 km of filament" also cou
 the nozzle extruded before the task was added. The schedule projects it from the use of
 the part's place. A task on a retired or deleted part stops counting.
 
+### Several installed pieces
+
+Each installed piece is a part with its own number, place, counters and history, so it can be
+moved, replaced or retired without the others. *Installed pieces* in the part dialog adds
+several in one go (at most 20):
+
+- *Add part* with *Installed*: the number of pieces, and a place for each. Pieces at a tool
+  head are offered the following tool heads, others the same place as the first.
+- *Edit part* of an installed part: the field shows how many parts with the same name and
+  part number are installed. A higher number adds further ones with the data of the part,
+  installed now or on a past day. It does not take them from stock; to put in a spare, use
+  *Install it at a place*. To have fewer, remove a piece in the list.
+
+A price counts per piece: four installed pieces each add their share to the cost of a print.
+
+![Adding four silicone socks, one at each tool head, with three spares in stock](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/part-pieces-dialog.png)
+
+### Correcting the installation date
+
+Change *Installed on* in the dialog of an installed part. Its totals are counted again from
+the counters saved at the start of that day. A part it replaced leaves on that day too, so
+what one counts more the other counts less. A date before the replaced part was installed,
+or while the part itself was installed elsewhere, is refused. Tasks on the part that were
+done keep what they counted since then.
+
+A date that is not complete, such as one without a year, or that does not exist, such as
+February 30, is not saved: the dialog names the field.
+
 ### Spares in stock
 
 Several equal spares, such as a pack of five nozzles, are one entry with a *Quantity*; the
@@ -330,16 +362,27 @@ takes one piece out: it becomes a part with its own number, its own counters and
 data, and the entry stays in stock with the others. The last piece keeps the number of the
 entry.
 
-![Copy of a nozzle entry: a new part in stock with the same data, quantity 5 and its own purchase date](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/part-copy-dialog.png)
+![Copy of a nozzle entry: a new part in stock with the same data, quantity 5 and its own purchase date](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/part-copy-dialog.png)
 
 - Only parts never installed share an entry. A part that goes back to stock has counted
   something, so it stays an entry of its own.
+- An installed or used part shows its spares, the unused parts in stock with the same name
+  and part number, as *Spares in stock* in its dialog; the list names them under an
+  installed part. Change the number there: without an entry one is added with the data of
+  the part (the purchase date stays empty), else its quantity changes, and 0 deletes
+  that entry only; the part itself stays. With several entries the field is locked: change
+  the quantity of an entry in the list.
+- *Add part* with *Installed* takes *Spares in stock* too: one piece installed and the rest of
+  the pack in stock, with the same purchase date. Spares there are of the typed name and part
+  number show in the field.
 - New spares of the same kind: raise the quantity, or copy the entry when they were bought at
   another date or price. Entries with the same name and part number show as one row with
   their sum; click it to see them. Its install button takes from the oldest entry.
 - *Retire it* and *Delete* act on the whole entry. If one piece is lost, lower the quantity.
 - A build plate is always one piece, since prints find it by its number: copy it for another
   one of the same type.
+
+![Edit dialog of an installed nozzle with three spares in stock](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/part-spares-dialog.png)
 
 ### Build plates
 
@@ -364,7 +407,7 @@ compares it with the installed plate:
 
 What happens then is set in the [settings](Configuration#build-plate):
 
-![Build plate warning: the print file asks for another plate than the installed one](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/build-plate-notice.png)
+![Build plate warning: the print file asks for another plate than the installed one](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/build-plate-notice.png)
 
 - **Warn** (the default): a lasting browser notice says which plate the file asks for and
   which is installed. It stays, also after a reload, until that plate is installed (Parts
@@ -402,7 +445,7 @@ any spelling: `; MMPP_PLATE: Satin` works as well.
 
 ### Guides
 
-![Guides sub-tab: a manual, a maintenance guide and a video, with the tasks and parts that use them](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/guides.png)
+![Guides sub-tab: a manual, a maintenance guide and a video, with the tasks and parts that use them](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/guides.png)
 
 Guides are links to the documents you need for maintenance: the printer's manual, a
 maintenance guide, a video, a wiki page or the support's mail address. **Add guide** asks for
@@ -410,7 +453,7 @@ a title, the link, the kind (*Maintenance guide*, *Support*, *Manual*, *Video* o
 and an optional note. A link without `http://` or `https://` gets `https://`; only web and
 mail addresses are taken. Guides open in a new tab.
 
-![Guide dialog: title, link, kind and notes](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/guide-dialog.png)
+![Guide dialog: title, link, kind and notes](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/guide-dialog.png)
 
 Link a guide in the task dialog or the part dialog: tick it under *Guides*. A task's guides
 show in the task list, in its *Schedule* details, in *Done* and in the alert notices and the
@@ -419,7 +462,7 @@ the open tasks and the parts that link to a guide. Deleting a guide removes it f
 
 ### Task history
 
-![Task history sub-tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/task-history.png)
+![Task history sub-tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/task-history.png)
 
 Every *Done* goes to the history with what the task used since it was last done (or
 added), such as `312 h Hotend heater · 41 d`, the parts used, if any, a part swap
@@ -437,11 +480,11 @@ task is deleted.
   **CSV**, **Excel (XLSX)** or **PDF**: date, task, one-time, counter, used (in the display
   units of the task list), days, parts, part swap, done by and note.
 
-![Task history searched for a belt task, export menu open](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/task-history-export.png)
+![Task history searched for a belt task, export menu open](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/task-history-export.png)
 
 ### Schedule
 
-![Schedule sub-tab with a done, a due, a due-soon and a planned task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/schedule.png)
+![Schedule sub-tab with a done, a due, a due-soon and a planned task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/schedule.png)
 
 The schedule shows a month at a time: every *Done* on the day it was done, and every open
 task on the day it falls due.
@@ -456,9 +499,9 @@ Clicking an entry opens its details: when the task is due and why, both triggers
 it takes and its notes, with *Done* and *Edit* for users who may manage tasks. A done entry
 shows what the task used and when it is due next.
 
-![Details of a task due soon in the schedule](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/schedule-task.png)
+![Details of a task due soon in the schedule](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/schedule-task.png)
 
-![Details of a done entry in the schedule](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/schedule-done.png)
+![Details of a done entry in the schedule](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/schedule-done.png)
 
 ## How a task falls due
 
@@ -488,13 +531,13 @@ a notice with a link to the task list and the task's guides, and an MQTT message
 once, and a restart doesn't repeat it. A browser that was closed at the time shows what it
 missed the next time it is opened, until its notice is closed.
 
-![Alert notice: one task due, one due soon](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/alert-notice.png)
+![Alert notice: one task due, one due soon](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/alert-notice.png)
 
 **Warn at print start**: a print started in OctoPrint while tasks are due asks first. A
 print started elsewhere (on the printer's display, in another interface or through the API)
 can't be held back; open browsers get a notice once it runs.
 
-![Print start warning listing the due task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/print-start-warning.png)
+![Print start warning listing the due task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/print-start-warning.png)
 
 Only what use and time bring about is alerted. Your own changes, such as adding a task that
 is already due or making an interval shorter, are not. *Done* starts the alerts of a
@@ -503,7 +546,7 @@ start warning, but it still shows when it is due.
 
 ## Maintenance mode
 
-![Bar above the Maintenance tab with the maintenance mode on](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/maintenance-tab.png)
+![Bar above the Maintenance tab with the maintenance mode on](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/maintenance-tab.png)
 
 While the printer is being serviced, the maintenance mode blocks loading files and every
 print start from OctoPrint, so nobody starts a print by mistake or from afar. It is switched in the navbar
@@ -511,7 +554,7 @@ menu, in the bar above the Maintenance tab, through the API and, with MQTT, as a
 Home Assistant. Switching it needs the permission *Manage maintenance*; it stays on across
 restarts.
 
-![Navbar menu with the maintenance mode on](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/maintenance-navbar.png)
+![Navbar menu with the maintenance mode on](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/maintenance-navbar.png)
 
 It only goes on while no job is in the way. OctoPrint keeps a file loaded after its print
 has ended and has no button to unload it, so the plugin does that:
@@ -522,7 +565,7 @@ has ended and has no button to unload it, so the plugin does that:
 | a file is loaded, nothing prints | a dialog names the file and offers **Unload and turn on** | the file is unloaded and the mode goes on |
 | a print is running or paused | stays off, a dialog says why | stays off; open browsers get a notice |
 
-![Dialog that offers to unload the file and turn the maintenance mode on](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/maintenance-unload-dialog.png)
+![Dialog that offers to unload the file and turn the maintenance mode on](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/maintenance-unload-dialog.png)
 
 Unloading from OctoPrint also needs the permission to select files. A file that cannot be
 unloaded, such as while Klipper reports an error, goes when the printer is disconnected.
@@ -553,7 +596,7 @@ handler that switches a light.
 
 ## Counter popup
 
-![Counter popup in the lower right corner](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/d87e78ac0214c173d0ce9ac97b71c6f97b866c08/assets/img/popup.png)
+![Counter popup in the lower right corner](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/e0cbdc3639dff42e735f004ae0bd41dfa3f9fd6e/assets/img/popup.png)
 
 As in the original plugin, the lifetime counters can also show in a popup in the lower
 right corner. It is off by default and switched on in [Display](Configuration#display).
