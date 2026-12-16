@@ -1,27 +1,74 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`f21e78a`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/f21e78a75915d57e48d581da8e6ce4e6edece712)
+> Generated from the Python docstrings and JSDoc comments at commit [`304cc1a`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/304cc1a568d971aa5a5a6b0808a2665e852f4697)
 > on every wiki sync. Edit the source code, not this page.
 
-**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.GuideModel`](#octoprint_maintenancemanagerproplusmodelsguidemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PartModel`](#octoprint_maintenancemanagerproplusmodelspartmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.BuildPlateService`](#octoprint_maintenancemanagerproplusservicesbuildplateservice) · [`octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`](#octoprint_maintenancemanagerproplusserviceschamberheaterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.GuideService`](#octoprint_maintenancemanagerproplusservicesguideservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PartService`](#octoprint_maintenancemanagerproplusservicespartservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.buildplate`](#octoprint_maintenancemanagerproplusutilsbuildplate) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.guides`](#octoprint_maintenancemanagerproplusutilsguides) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.logexport`](#octoprint_maintenancemanagerproplusutilslogexport) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.parts`](#octoprint_maintenancemanagerproplusutilsparts) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.slicerplate`](#octoprint_maintenancemanagerproplusutilsslicerplate) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
+**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.GuideModel`](#octoprint_maintenancemanagerproplusmodelsguidemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.InstanceModel`](#octoprint_maintenancemanagerproplusmodelsinstancemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PartModel`](#octoprint_maintenancemanagerproplusmodelspartmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.BuildPlateService`](#octoprint_maintenancemanagerproplusservicesbuildplateservice) · [`octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`](#octoprint_maintenancemanagerproplusserviceschamberheaterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.GuideService`](#octoprint_maintenancemanagerproplusservicesguideservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PartService`](#octoprint_maintenancemanagerproplusservicespartservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.buildplate`](#octoprint_maintenancemanagerproplusutilsbuildplate) · [`octoprint_MaintenanceManagerProPlus.utils.dbbackend`](#octoprint_maintenancemanagerproplusutilsdbbackend) · [`octoprint_MaintenanceManagerProPlus.utils.dbcopy`](#octoprint_maintenancemanagerproplusutilsdbcopy) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.guides`](#octoprint_maintenancemanagerproplusutilsguides) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.logexport`](#octoprint_maintenancemanagerproplusutilslogexport) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.parts`](#octoprint_maintenancemanagerproplusutilsparts) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.slicerplate`](#octoprint_maintenancemanagerproplusutilsslicerplate) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
 
-**JavaScript:** [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-APIClient.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-apiclientjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-format.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-formatjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-guides.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-guidesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-mqtt.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-mqttjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-notes.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-notesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-parts.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-partsjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-setup.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-setupjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplusjs)
+**JavaScript:** [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-APIClient.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-apiclientjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-database.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-databasejs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-format.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-formatjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-guides.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-guidesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-mqtt.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-mqttjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-notes.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-notesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-parts.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-partsjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-setup.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-setupjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplusjs)
 
 ## Python
 
 ### `octoprint_MaintenanceManagerProPlus.DatabaseManager`
 
-SQLite storage of the counters and maintenance tasks, kept apart per OctoPrint instance.
+Storage of the counters and maintenance tasks, kept apart per OctoPrint instance.
+
+The local SQLite file by default; optionally an external MySQL/MariaDB database that
+several OctoPrint instances share, each with its own rows.
+
+#### class `DatabaseUnavailable`
+
+Bases: `Exception`
+
+The database cannot be read, or not be written, in its current state.
+
+#### class `SchemeLocked`
+
+Bases: `Exception`
+
+Another instance is creating or upgrading the shared scheme right now.
 
 #### class `DatabaseManager`
 
 <details>
-<summary>Methods (38)</summary>
+<summary>Methods (54)</summary>
+
+_property_ **`external()`**
+
+_No docstring._
+
+_property_ **`status()`**
+
+_No docstring._
+
+_property_ **`readable()`**
+
+_No docstring._
+
+_property_ **`writable()`**
+
+_No docstring._
+
+_property_ **`lastError()`**
+
+_No docstring._
+
+_property_ **`schemeVersion()`**
+
+_No docstring._
 
 **`initialize()`**
 
-Opens the database and creates the schema; an unreadable file is kept aside.
+Opens the database in use; an external one that fails is tried again later.
+
+**`start()`**
+
+Starts the timer that retries an external database and keeps the heartbeat.
+
+**`tick()`**
+
+Tries an unusable external database again, else keeps the heartbeat.
 
 **`close()`**
 
@@ -197,6 +244,49 @@ _staticmethod_ **`logTaskKey(taskId, taskName)`**
 
 Key of a task in the log; entries without a task id go by name.
 
+**`info()`**
+
+The database in use, its state and scheme, for the settings dialog.
+
+**`knownInstances()`**
+
+The instances that used the external database, newest heartbeat first.
+
+**`localSummary()`**
+
+What the local SQLite file holds of this instance, for the copy offer.
+
+**`testConnection(settings)`**
+
+Tries the settings with a connection of its own; the database in use stays.
+
+Returns server version and character set, the scheme version and the
+instances found, or the reason it failed.
+
+**`dump()`**
+
+SQL text of all the plugin's tables in the external database (MySQL only).
+
+**`copyCommitted(token)`**
+
+_No docstring._
+
+**`copyFromLocal(sourceName=None, checkpoint=None)`**
+
+Copies this instance's rows from the local SQLite file into the external database.
+
+Runs at start, before anything is loaded. Returns (maps, counts), see
+utils/dbcopy.py; raises when there is nothing to copy or the target already
+holds this instance's data.
+
+**`upgradeExternalScheme()`**
+
+Upgrades the shared database to this plugin's scheme; returns (from, to).
+
+MySQL commits each table change at once, so every step can run again and the
+version is written after each one. Another instance upgrading meanwhile raises
+SchemeLocked.
+
 </details>
 
 ### `octoprint_MaintenanceManagerProPlus`
@@ -206,13 +296,25 @@ Key of a task in the log; entries without a task id go by name.
 Bases: `MaintenanceManagerProPlusAPI`, `octoprint.plugin.StartupPlugin`, `octoprint.plugin.ShutdownPlugin`, `octoprint.plugin.SettingsPlugin`, `octoprint.plugin.AssetPlugin`, `octoprint.plugin.TemplatePlugin`, `octoprint.plugin.EventHandlerPlugin`
 
 <details>
-<summary>Methods (43)</summary>
+<summary>Methods (47)</summary>
 
 **`is_template_autoescaped()`**
 
 _No docstring._
 
 **`initialize()`**
+
+_No docstring._
+
+**`databaseRestartRequired()`**
+
+True when the saved database settings differ from the ones in use.
+
+**`databaseStatusPayload()`**
+
+The database in use and its state, for the banner and the settings.
+
+**`push_database_status()`**
 
 _No docstring._
 
@@ -369,6 +471,10 @@ _No docstring._
 
 _No docstring._
 
+**`get_settings_restricted_paths()`**
+
+_No docstring._
+
 **`on_settings_save(data)`**
 
 _No docstring._
@@ -398,7 +504,7 @@ _No docstring._
 Bases: `octoprint.plugin.BlueprintPlugin`
 
 <details>
-<summary>Methods (41)</summary>
+<summary>Methods (46)</summary>
 
 _staticmethod_ **`countersPayload(values)`**
 
@@ -447,6 +553,34 @@ _No docstring._
 **`getCounters()`**
 
 Route: `GET /counters`
+
+_No docstring._
+
+**`handleDatabaseUnavailable(error)`**
+
+_No docstring._
+
+**`getDatabase()`**
+
+Route: `GET /database`
+
+_No docstring._
+
+**`testDatabase()`**
+
+Route: `POST /database/test`
+
+_No docstring._
+
+**`upgradeDatabase()`**
+
+Route: `POST /database/upgrade`
+
+_No docstring._
+
+**`dumpDatabase()`**
+
+Route: `GET /database/dump`
 
 _No docstring._
 
@@ -702,6 +836,14 @@ A link to a maintenance or support document of one instance.
 Bases: `BaseModel`
 
 On-time of one heater of one instance; a new heater is a new row, not a column.
+
+### `octoprint_MaintenanceManagerProPlus.models.InstanceModel`
+
+#### class `InstanceModel`
+
+Bases: `BaseModel`
+
+One row per OctoPrint instance using the database; tells a shared name apart.
 
 ### `octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`
 
@@ -1166,7 +1308,7 @@ Maintenance mode: while it is on, OctoPrint starts no print on this printer.
 
 **`initialize()`**
 
-Loads the stored state; an unreadable one counts as off.
+Loads the stored state; None means the state has not been verified.
 
 _property_ **`active()`**
 
@@ -1551,7 +1693,7 @@ The one-time task is already completed.
 
 **`initialize()`**
 
-_No docstring._
+Loads the tasks; on failure the list stays empty until loaded again.
 
 **`availableCounters(counters=None)`**
 
@@ -1688,7 +1830,7 @@ The stored counters could not be read, so nothing is written until the next star
 #### class `TrackingService`
 
 <details>
-<summary>Methods (34)</summary>
+<summary>Methods (35)</summary>
 
 **`initialize(database, logger=None)`**
 
@@ -1697,6 +1839,13 @@ _No docstring._
 **`shutdown()`**
 
 _No docstring._
+
+**`reloadFromDatabase()`**
+
+Loads the stored counters again once the database has become usable.
+
+Counted while it was not: dropped where stored counters exist, kept on an
+empty database. Returns False when the counters still cannot be read.
 
 **`startTracking()`**
 
@@ -1880,6 +2029,147 @@ Which plate the print file (utils/slicerplate.readPlateInfo) asks for.
 Returns status, partId (the plate that fits, else None), installedIds (the
 plates at the bed) and conflict (the mark named another plate than the
 slicer's type; the slicer won).
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.utils.dbbackend`
+
+Connection settings, the MySQL/MariaDB connection and its error texts.
+
+The MySQL driver is imported only when an external database is used, so a missing
+driver never stops the plugin on the local SQLite database.
+
+#### class `DatabaseSettings`
+
+Where the data is kept: the local SQLite file or an external MySQL/MariaDB.
+
+<details>
+<summary>Methods (3)</summary>
+
+_classmethod_ **`fromDict(data)`**
+
+From the plugin settings or a request: the database* keys.
+
+**`signature()`**
+
+What a switch of database is told apart by.
+
+**`errors()`**
+
+What is missing for an external database; empty when complete.
+
+</details>
+
+#### Functions
+
+<details>
+<summary>Functions (9)</summary>
+
+**`validateInstanceName(name)`**
+
+_No docstring._
+
+**`mysqlConnectParams(settings)`**
+
+The driver arguments; FOUND_ROWS makes an UPDATE count matched rows like SQLite.
+
+**`buildMySQL(settings, pooled=True)`**
+
+A peewee database for the settings; pooled for the live one.
+
+**`isMySQL(database)`**
+
+_No docstring._
+
+**`errorCode(exception)`**
+
+_No docstring._
+
+**`isConnectionError(exception)`**
+
+True for a lost or refused connection, which a later try may get past.
+
+**`classifyConnectionError(exception)`**
+
+A fixed sentence for a connection error; driver details stay in the log.
+
+**`assertSafeIdentifier(identifier)`**
+
+Guards a table or column name before it goes into raw SQL.
+
+**`dumpLines(database, models, schemeVersion, pluginVersion, now=None)`**
+
+SQL text that recreates the plugin's tables with every instance's rows.
+
+The database must be connected; values are escaped by the MySQL driver.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.utils.dbcopy`
+
+Copies one instance's rows from the local database into a shared one.
+
+Rows get new ids there, so every stored reference to a guide, air filter, part or
+task is rewritten: counter keys, id lists, JSON counters, the part swap of a done
+task, and outside the database the counter switches and the build plate state.
+
+#### class `CopyRefused`
+
+Bases: `Exception`
+
+The target already holds data of this instance.
+
+#### Functions
+
+<details>
+<summary>Functions (11)</summary>
+
+**`emptyMaps()`**
+
+_No docstring._
+
+**`remapKey(key, maps)`**
+
+A counter key with its part or air filter id rewritten; other keys stay.
+
+**`remapCounters(value, maps)`**
+
+Counter keys and id-keyed counters (filterTime, partMetrics), at any depth.
+
+**`remapIdList(ids, maps, kind)`**
+
+The new ids of a list of ids; ids without a new one are left out.
+
+**`remapPartSwap(swap, maps)`**
+
+The parts of a done task's swap; a part that is gone keeps its name only.
+
+**`remapBuildPlate(state, maps)`**
+
+The build plate state file: the parts of the last print and of the warning.
+
+**`remapKeyList(keys, maps)`**
+
+A settings list of counter keys (counter switches).
+
+**`remapRow(model, row, maps)`**
+
+One row (field name -&gt; value) ready for the target; the id is left out.
+
+**`ownRows(model, database, instanceName)`**
+
+_No docstring._
+
+**`existingUserTables(database, instanceName)`**
+
+The tables of the target that already hold rows this instance made.
+
+**`copyInstance(source, target, instanceName, sourceName=None)`**
+
+Copies the rows of instanceName; returns (maps, row counts by table).
+
+Both databases must be connected. Everything is written in one transaction of
+the target; CopyRefused when it already holds rows the user made.
 
 </details>
 
@@ -3745,6 +4035,70 @@ Takes a part to stock or retires it.
 
 </details>
 
+### `octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-database.js`
+
+Database of the plugin: the "Database" settings tab (local SQLite or a shared
+MySQL/MariaDB), and the notice shown when the database is not usable. Built on
+Knockout passed in, so it also runs under Node for the tests; exported as
+`MaintenanceManagerProPlusDatabase` in the browser and as a CommonJS module.
+
+Author: Ajimaru
+License: AGPLv3
+
+<details>
+<summary>Members (12)</summary>
+
+**`errorText(error, t)`**
+
+A reason sent by the server in the viewer's language; unknown ones as they are.
+
+**`statusNotice(database, t)`**
+
+What to tell about the database state: {level, title, text}, or null when
+all is well. level is "error" or "warning".
+
+**`noticeKey(database)`**
+
+A key per notice, so the same notice pops up once per page.
+
+**`instanceRows(instances, t)`**
+
+The instances that use the shared database, for the table.
+
+**`localText(local, t)`**
+
+What the local file holds of this instance, for the copy offer.
+
+**`copyText(result, t)`**
+
+The outcome of the copy at the last start.
+
+**`testText(result, t)`**
+
+The outcome of a connection test.
+
+**`connectionBody(values)`**
+
+The connection settings in the dialog, for a test before saving.
+
+**`refresh()`**
+
+Loads the state of the database and the instances sharing it.
+
+**`test()`**
+
+Tries the connection settings in the dialog, saved or not.
+
+**`upgrade()`**
+
+Downloads a dump of the database first, then upgrades its scheme.
+
+**`dump()`**
+
+Downloads a dump of the plugin's tables in the external database.
+
+</details>
+
 ### `octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-format.js`
 
 Display formatting for MaintenanceManagerProPlus, shared by navbar, tab and popup.
@@ -5048,7 +5402,15 @@ The settings dialog: its panes bind settings.plugins.&lt;id&gt;.*, the MQTT tab 
 - `parameters` (Array): settingsViewModel.
 
 <details>
-<summary>Members (2)</summary>
+<summary>Members (4)</summary>
+
+**`request(jqXHR)`**
+
+A jQuery request as a promise; a failure carries the server's message.
+
+**`downloadDump()`**
+
+Saves the SQL dump of the external database as a file.
 
 **`onBeforeBinding()`**
 
@@ -5056,6 +5418,6 @@ Binds the plugin's settings once they are loaded.
 
 **`onSettingsShown()`**
 
-Refreshes the MQTT status line and the printer setup.
+Refreshes the MQTT status line, the printer setup and the database state.
 
 </details>
