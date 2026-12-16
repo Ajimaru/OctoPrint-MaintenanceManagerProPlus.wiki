@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`304cc1a`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/304cc1a568d971aa5a5a6b0808a2665e852f4697)
+> Generated from the Python docstrings and JSDoc comments at commit [`2036ad3`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/2036ad3a5f7444510a74f67422605cc1e7b20257)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.GuideModel`](#octoprint_maintenancemanagerproplusmodelsguidemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.InstanceModel`](#octoprint_maintenancemanagerproplusmodelsinstancemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PartModel`](#octoprint_maintenancemanagerproplusmodelspartmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.BuildPlateService`](#octoprint_maintenancemanagerproplusservicesbuildplateservice) · [`octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`](#octoprint_maintenancemanagerproplusserviceschamberheaterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.GuideService`](#octoprint_maintenancemanagerproplusservicesguideservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PartService`](#octoprint_maintenancemanagerproplusservicespartservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.buildplate`](#octoprint_maintenancemanagerproplusutilsbuildplate) · [`octoprint_MaintenanceManagerProPlus.utils.dbbackend`](#octoprint_maintenancemanagerproplusutilsdbbackend) · [`octoprint_MaintenanceManagerProPlus.utils.dbcopy`](#octoprint_maintenancemanagerproplusutilsdbcopy) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.guides`](#octoprint_maintenancemanagerproplusutilsguides) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.logexport`](#octoprint_maintenancemanagerproplusutilslogexport) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.parts`](#octoprint_maintenancemanagerproplusutilsparts) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.slicerplate`](#octoprint_maintenancemanagerproplusutilsslicerplate) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
@@ -383,9 +383,11 @@ _No docstring._
 
 Switches the maintenance mode, as asked via MQTT; False if it cannot be.
 
+Nobody can be asked here, so a loaded file that is not printing is unloaded.
+
 **`get_before_request_handlers(*args, **kwargs)`**
 
-Refuses print starts via the API with 409 while in maintenance mode.
+Refuses file loads and print starts via the API in maintenance mode.
 
 **`get_custom_events(*args, **kwargs)`**
 
@@ -504,7 +506,7 @@ _No docstring._
 Bases: `octoprint.plugin.BlueprintPlugin`
 
 <details>
-<summary>Methods (46)</summary>
+<summary>Methods (47)</summary>
 
 _staticmethod_ **`countersPayload(values)`**
 
@@ -535,6 +537,10 @@ _No docstring._
 _staticmethod_ **`maintenanceModePayload(state)`**
 
 The maintenance mode for the UI; since is the last switch, user who made it.
+
+_staticmethod_ **`jobPayload(error)`**
+
+The job that keeps the maintenance mode off (a JobLoaded).
 
 **`tasksPayload(states)`**
 
@@ -1299,7 +1305,13 @@ Follows the file to the printer's progress; runs on the timer.
 
 ### `octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`
 
-Maintenance mode: while it is on, OctoPrint starts no print on this printer.
+Maintenance mode: while it is on, OctoPrint loads no file and starts no print.
+
+#### class `JobLoaded`
+
+Bases: `Exception`
+
+The mode stays off: a print runs (printing) or a file is still loaded.
 
 #### class `MaintenanceModeService`
 
@@ -1318,9 +1330,12 @@ Read on every API request, so it takes no lock.
 
 active, since (the last switch) and user (who switched last).
 
-**`set(on, user=None, source=SOURCE_API)`**
+**`set(on, user=None, source=SOURCE_API, unload=False)`**
 
-Switches the mode; returns whether it changed. Raises if it cannot be stored.
+Switches the mode; returns whether it changed.
+
+unload takes a loaded file out first. Raises JobLoaded while a job is in the
+way, and if the state cannot be stored.
 
 </details>
 
@@ -3524,12 +3539,13 @@ is taken as not present (value "none" without a source).
 
 ### `octoprint_MaintenanceManagerProPlus.utils.printstart`
 
-Which requests to OctoPrint's API start a print, for the maintenance mode.
+Which requests to OctoPrint's API load a file or start a print, for the maintenance
+mode.
 
 #### Functions
 
 <details>
-<summary>Functions (2)</summary>
+<summary>Functions (3)</summary>
 
 **`isTrue(value)`**
 
@@ -3541,6 +3557,12 @@ True for a request that starts a print.
 
 data is the JSON body, values the form fields of an upload. Covers a job start
 or restart, select or slice with print, and an upload with print.
+
+**`loadsJob(endpoint, method, data, values=None)`**
+
+True for a request that loads a file for printing, with or without a start.
+
+Covers select, and slice or an upload with select or print.
 
 </details>
 
@@ -3826,13 +3848,14 @@ Switches an air filter run by hand; answers with every air filter.
 
 **Returns (Promise):** Request.
 
-**`setMaintenanceMode(on)`**
+**`setMaintenanceMode(on, unload)`**
 
 Switches the maintenance mode; answers with its new state.
 
 **Parameters**
 
-- `on` (boolean): Whether print starts are blocked.
+- `on` (boolean): Whether loading files and print starts are blocked.
+- `[unload]` (boolean): Take a loaded file out first.
 
 **Returns (Promise):** Request.
 
@@ -4352,7 +4375,7 @@ A metric value in the picked units: "12.4 h", "1.250 m", "3".
 
 The rows of the parts table: installed first, then stocked, then retired.
 live holds totals pushed since the parts were loaded, by part id; filter is
-"active" (installed and in stock), "retired" or "all". options holds labels,
+a status ("installed", "stock", "retired") or "all". options holds labels,
 locale, units, tools and dateText (Unix timestamp -&gt; text).
 
 **`purchaseText(part, options)`**
@@ -5110,7 +5133,7 @@ Navbar menu, Maintenance tab, dialogs, alerts and popup.
 - `parameters` (Array): settingsViewModel, loginStateViewModel, printerStateViewModel and filesViewModel.
 
 <details>
-<summary>Members (48)</summary>
+<summary>Members (50)</summary>
 
 **`resetTrip(column)`**
 
@@ -5128,19 +5151,24 @@ Switches an air filter run by hand (permission Manage maintenance).
 
 - `row` (Object): Counter row of the filter.
 
-**`setMaintenanceMode(on)`**
+**`setMaintenanceMode(on, unload)`**
 
 Switches the maintenance mode (permission Manage maintenance).
 
 **Parameters**
 
-- `on` (boolean): Block print starts.
+- `on` (boolean): Block loading files and print starts.
+- `[unload]` (boolean): Take a loaded file out first.
 
 **Returns (Promise):** Request, resolved once the new state is applied.
 
+**`_jobLoadedText(job)`**
+
+Why a job keeps the maintenance mode off; escaped.
+
 **`_guardPrintButtons(printerState, files)`**
 
-Greys out OctoPrint's print buttons while the maintenance mode is on.
+Greys out OctoPrint's load and print buttons while the maintenance mode is on.
 Wrapped before binding, so the buttons bind the wrappers; another plugin's
 onBeforePrintStart dialog could otherwise come first and hide ours.
 
@@ -5343,6 +5371,14 @@ due tasks ask first.
 - `callback` (function()): Starts the print.
 
 **Returns ((boolean|undefined)):** false while a dialog holds the start.
+
+**`onBeforeFileLoad()`**
+
+Called by OctoPrint before it loads a file from its UI, also to print it;
+false holds it. Turning the mode off does not go on loading, so the checks
+before a print start are not skipped.
+
+**Returns ((boolean|undefined)):** false while the maintenance mode is on.
 
 **`onBeforeBinding()`**
 
