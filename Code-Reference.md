@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`2036ad3`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/2036ad3a5f7444510a74f67422605cc1e7b20257)
+> Generated from the Python docstrings and JSDoc comments at commit [`5533098`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/5533098c54f824e8a7ea9ad5b28e7f160be44628)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.GuideModel`](#octoprint_maintenancemanagerproplusmodelsguidemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.InstanceModel`](#octoprint_maintenancemanagerproplusmodelsinstancemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PartModel`](#octoprint_maintenancemanagerproplusmodelspartmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.BuildPlateService`](#octoprint_maintenancemanagerproplusservicesbuildplateservice) · [`octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`](#octoprint_maintenancemanagerproplusserviceschamberheaterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.GuideService`](#octoprint_maintenancemanagerproplusservicesguideservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PartService`](#octoprint_maintenancemanagerproplusservicespartservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.buildplate`](#octoprint_maintenancemanagerproplusutilsbuildplate) · [`octoprint_MaintenanceManagerProPlus.utils.dbbackend`](#octoprint_maintenancemanagerproplusutilsdbbackend) · [`octoprint_MaintenanceManagerProPlus.utils.dbcopy`](#octoprint_maintenancemanagerproplusutilsdbcopy) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.guides`](#octoprint_maintenancemanagerproplusutilsguides) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.logexport`](#octoprint_maintenancemanagerproplusutilslogexport) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.parts`](#octoprint_maintenancemanagerproplusutilsparts) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.slicerplate`](#octoprint_maintenancemanagerproplusutilsslicerplate) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
@@ -1472,7 +1472,7 @@ Adds a part, in stock or installed at a place, maybe since a past date.
 
 **`update(partId, data)`**
 
-Changes a part's name, part number, notes and purchase data.
+Changes a part's name, part number, notes, quantity and purchase data.
 
 **`delete(partId)`**
 
@@ -1483,7 +1483,8 @@ Deletes a part; its number is never given again.
 Installs a stocked part (or moves an installed one) at a place.
 
 It may replace a part installed there, which goes to stock or is retired;
-moveTasks hands the tasks on that part's counters to this one.
+moveTasks hands the tasks on that part's counters to this one. From an entry
+with several pieces one is split off as a new part.
 
 **`remove(partId, data)`**
 
@@ -3160,6 +3161,9 @@ place counted meanwhile. A part's totals add up the periods, wherever they were,
 metric: print time, heater time, extrusion, travel, fan time and the change counts.
 Tasks count on them as "part:&lt;id&gt;:&lt;metric&gt;".
 
+Unused parts of one kind can be one entry with a quantity; installing from it splits one
+piece off as a part of its own.
+
 #### class `PartValidationError`
 
 Bases: `ValueError`
@@ -3169,7 +3173,7 @@ The submitted part or action is not valid; messages lists every problem.
 #### Functions
 
 <details>
-<summary>Functions (33)</summary>
+<summary>Functions (37)</summary>
 
 **`partKey(partId, metric)`**
 
@@ -3274,6 +3278,20 @@ What a print added to every part installed at its end, by place metric.
 
 The summed cost of the parts of a job report, None when none has a cost.
 
+**`partQuantity(part)`**
+
+The pieces of a part entry, at least one.
+
+**`quantityErrors(part)`**
+
+Why a part (as it would be stored) cannot have its quantity; empty if it can.
+
+Only unused parts are alike; a build plate is found by its number.
+
+**`splitPart(part)`**
+
+One piece of a stock entry as a new part, without where it goes.
+
 **`hasCost(part)`**
 
 Whether a part has a price and an expected life to spread it over.
@@ -3298,12 +3316,16 @@ How far a part is used up: {share 0..1, value left}, None without costs.
 
 **`validatePart(data, places=None, now=None, isNew=False, guides=None)`**
 
-Checks a submitted part; returns name, ref, the note fields, bedTypes, guides
-and the purchase fields (validatePurchase).
+Checks a submitted part; returns name, ref, the note fields, bedTypes, guides,
+quantity and the purchase fields (validatePurchase).
 
 A new part also takes where it goes: place (None keeps it in stock) and
 installedAt, the Unix time it was installed (defaults to now, never later).
 guides is the set of existing guide ids, None skips that check.
+
+**`validateQuantity(value, errors)`**
+
+The pieces of a part entry: a whole number, 1 when missing.
 
 **`validatePurchase(data, isNew, now, errors)`**
 
@@ -4132,7 +4154,7 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (76)</summary>
+<summary>Members (81)</summary>
 
 **`fixedUnit(measure, units)`**
 
@@ -4358,6 +4380,18 @@ The part number or link that goes with a part name, the latest one first.
 
 "#3 Nozzle 0.4".
 
+**`partQuantity(part)`**
+
+The pieces of a part entry, at least one.
+
+**`isUnusedPart(part)`**
+
+Never installed: such parts are alike and can share an entry.
+
+**`stockTitle(part, labels)`**
+
+"#3 Nozzle 0.4 (5 in stock)"; the pieces only when there are several.
+
 **`placeToolCount(places)`**
 
 How many tool heads the places hold.
@@ -4377,6 +4411,16 @@ The rows of the parts table: installed first, then stocked, then retired.
 live holds totals pushed since the parts were loaded, by part id; filter is
 a status ("installed", "stock", "retired") or "all". options holds labels,
 locale, units, tools and dateText (Unix timestamp -&gt; text).
+
+**`spareKey(row)`**
+
+What unused spares of one kind share, or null for a row that stands alone.
+
+**`groupPartRows(rows, open)`**
+
+partRows with several entries of one spare (same name and part number) under a
+group row {group: true, key, name, ref, quantityText, numbers, open, first};
+open says by key which groups show their entries.
 
 **`purchaseText(part, options)`**
 
@@ -4751,7 +4795,7 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (16)</summary>
+<summary>Members (18)</summary>
 
 **`escapeHtml(text)`**
 
@@ -4765,7 +4809,7 @@ The installed part a task counts on, or null: its counter is "part:&lt;id&gt;:�
 
 The installed parts a done task can swap, the one it counts on first.
 
-**`swapInOptions(parts, out, format, t)`**
+**`swapInOptions(parts, out, format, t, labels)`**
 
 What replaces it: a part in stock, or a new part named like the old one.
 
@@ -4803,6 +4847,10 @@ confirm({title, message, proceed, onproceed}),
 modal(name, "show"|"hide"), notes ({load(text, delta), read()} or null) and
 changed() (after every change, to reload the tasks).
 
+**`installFromGroup(row)`**
+
+Installs a piece of the oldest entry of a group.
+
 **`historyFor(row)`**
 
 The install history of a row's part, with the newest pushed totals.
@@ -4810,6 +4858,11 @@ The install history of a row's part, with the newest pushed totals.
 property **`names`**
 
 The parts as the format labels name them: {id, name}.
+
+**`showCopy(row)`**
+
+A new part that starts with the data of another one; what that one counted
+and when it was bought stay behind.
 
 **`suggestRef()`**
 
