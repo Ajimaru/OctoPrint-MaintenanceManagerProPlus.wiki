@@ -6,7 +6,7 @@ database settings apply after a restart of OctoPrint.
 
 ## Printer setup
 
-![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6f60af7cf446c435b8d87ed32191e9ab74518bb6/assets/img/settings-setup.png)
+![Printer setup tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/b6a3487dcf00d0ca7ad1dbf0ea13510adb89e984/assets/img/settings-setup.png)
 
 The tab shows the parts of the printer and the counter each part feeds. The status line at
 the top names the connection, the printer model, the printer profile and when the printer
@@ -88,7 +88,8 @@ in each slicer.
 ### Parts and counters
 
 Every counter can be switched off here; the tab tells how many tasks use each counter.
-The whole printer has *Print time* and *Prints*, the number of prints started.
+The whole printer has *Print time*, *Power-on time* (how long it was connected) and
+*Prints*, the number of prints started.
 
 - Part cooling and hotend fans are counted from the start; every other fan (chamber,
   exhaust, mainboard, …) starts switched off.
@@ -112,7 +113,7 @@ The whole printer has *Print time* and *Prints*, the number of prints started.
 
 ### Air filters
 
-![Editor for a new air filter with a replacement task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6f60af7cf446c435b8d87ed32191e9ab74518bb6/assets/img/settings-air-filter.png)
+![Editor for a new air filter with a replacement task](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/b6a3487dcf00d0ca7ad1dbf0ea13510adb89e984/assets/img/settings-air-filter.png)
 
 The *Air filters* row lists every air filter with its counter switch and what it runs on.
 **Add air filter** opens the editor below the table; filters the printer reports appear as
@@ -143,7 +144,7 @@ says so.
 
 ## Display
 
-![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6f60af7cf446c435b8d87ed32191e9ab74518bb6/assets/img/settings-display.png)
+![Display tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/b6a3487dcf00d0ca7ad1dbf0ea13510adb89e984/assets/img/settings-display.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -162,7 +163,7 @@ Assistant can show another unit per entity.
 
 ## Alerts
 
-![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6f60af7cf446c435b8d87ed32191e9ab74518bb6/assets/img/settings-alerts.png)
+![Alerts tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/b6a3487dcf00d0ca7ad1dbf0ea13510adb89e984/assets/img/settings-alerts.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -174,7 +175,7 @@ A task with *Alerts* turned off in the task dialog raises neither. See
 
 ## MQTT
 
-![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6f60af7cf446c435b8d87ed32191e9ab74518bb6/assets/img/settings-mqtt.png)
+![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/b6a3487dcf00d0ca7ad1dbf0ea13510adb89e984/assets/img/settings-mqtt.png)
 
 Publishing needs the [OctoPrint-MQTT](https://plugins.octoprint.org/plugins/mqtt/) plugin,
 which holds the broker connection (host, login, TLS). Without it the settings are kept but
@@ -208,7 +209,7 @@ logged-in user sees the counters, the tasks and the parts.
 
 ## Database
 
-![Database tab of the plugin settings with an external MariaDB shared by three instances](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/6f60af7cf446c435b8d87ed32191e9ab74518bb6/assets/img/settings-database.png)
+![Database tab of the plugin settings with an external MariaDB shared by three instances](https://raw.githubusercontent.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/b6a3487dcf00d0ca7ad1dbf0ea13510adb89e984/assets/img/settings-database.png)
 
 Where the counters, tasks, parts, guides and history are kept. Every change on this tab
 applies after a restart of OctoPrint, since the plugin holds its data in memory while it
