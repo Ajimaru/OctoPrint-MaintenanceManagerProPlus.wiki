@@ -1,10 +1,10 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`348f36f`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/348f36f0feadc0abeaae017a14c731b138e7ef6a)
+> Generated from the Python docstrings and JSDoc comments at commit [`748d670`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/748d6704cd87a7645aad9e0256a4b8023d538aef)
 > on every wiki sync. Edit the source code, not this page.
 
-**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.GuideModel`](#octoprint_maintenancemanagerproplusmodelsguidemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.InstanceModel`](#octoprint_maintenancemanagerproplusmodelsinstancemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PartModel`](#octoprint_maintenancemanagerproplusmodelspartmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.BuildPlateService`](#octoprint_maintenancemanagerproplusservicesbuildplateservice) · [`octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`](#octoprint_maintenancemanagerproplusserviceschamberheaterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.GuideService`](#octoprint_maintenancemanagerproplusservicesguideservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PartService`](#octoprint_maintenancemanagerproplusservicespartservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.buildplate`](#octoprint_maintenancemanagerproplusutilsbuildplate) · [`octoprint_MaintenanceManagerProPlus.utils.dbbackend`](#octoprint_maintenancemanagerproplusutilsdbbackend) · [`octoprint_MaintenanceManagerProPlus.utils.dbcopy`](#octoprint_maintenancemanagerproplusutilsdbcopy) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.guides`](#octoprint_maintenancemanagerproplusutilsguides) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.logexport`](#octoprint_maintenancemanagerproplusutilslogexport) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.parts`](#octoprint_maintenancemanagerproplusutilsparts) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.slicerplate`](#octoprint_maintenancemanagerproplusutilsslicerplate) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
+**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.api`](#octoprint_maintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.GuideModel`](#octoprint_maintenancemanagerproplusmodelsguidemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.InstanceModel`](#octoprint_maintenancemanagerproplusmodelsinstancemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PartModel`](#octoprint_maintenancemanagerproplusmodelspartmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.models`](#octoprint_maintenancemanagerproplusmodels) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.BuildPlateService`](#octoprint_maintenancemanagerproplusservicesbuildplateservice) · [`octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`](#octoprint_maintenancemanagerproplusserviceschamberheaterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.GuideService`](#octoprint_maintenancemanagerproplusservicesguideservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PartService`](#octoprint_maintenancemanagerproplusservicespartservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.services`](#octoprint_maintenancemanagerproplusservices) · [`octoprint_MaintenanceManagerProPlus.utils`](#octoprint_maintenancemanagerproplusutils) · [`octoprint_MaintenanceManagerProPlus.utils.buildplate`](#octoprint_maintenancemanagerproplusutilsbuildplate) · [`octoprint_MaintenanceManagerProPlus.utils.dbbackend`](#octoprint_maintenancemanagerproplusutilsdbbackend) · [`octoprint_MaintenanceManagerProPlus.utils.dbcopy`](#octoprint_maintenancemanagerproplusutilsdbcopy) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.guides`](#octoprint_maintenancemanagerproplusutilsguides) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.logexport`](#octoprint_maintenancemanagerproplusutilslogexport) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.parts`](#octoprint_maintenancemanagerproplusutilsparts) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.slicerplate`](#octoprint_maintenancemanagerproplusutilsslicerplate) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
 
 **JavaScript:** [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-APIClient.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-apiclientjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-database.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-databasejs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-format.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-formatjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-guides.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-guidesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-mqtt.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-mqttjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-notes.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-notesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-parts.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-partsjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-setup.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-setupjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplusjs)
 
@@ -31,32 +31,37 @@ Another instance is creating or upgrading the shared scheme right now.
 
 #### class `DatabaseManager`
 
+Own the database connection (SQLite or external MySQL/MariaDB) and all queries.
+
+Rows of every model carry the instance name, so several OctoPrint instances can
+share one external database.
+
 <details>
 <summary>Methods (54)</summary>
 
 _property_ **`external()`**
 
-_No docstring._
+Whether an external database is configured instead of the local SQLite file.
 
 _property_ **`status()`**
 
-_No docstring._
+Current database status.
 
 _property_ **`readable()`**
 
-_No docstring._
+Whether the database can be read in the current status.
 
 _property_ **`writable()`**
 
-_No docstring._
+Whether the database can be written (status OK).
 
 _property_ **`lastError()`**
 
-_No docstring._
+The last database error, or None.
 
 _property_ **`schemeVersion()`**
 
-_No docstring._
+Schema version of the open database.
 
 **`initialize()`**
 
@@ -72,7 +77,7 @@ Tries an unusable external database again, else keeps the heartbeat.
 
 **`close()`**
 
-_No docstring._
+Stop the timer, free the instance name in a shared database and close it.
 
 **`loadCounters()`**
 
@@ -117,7 +122,7 @@ The facts last detected for this instance and when, or None.
 
 **`savePrinterSetup(facts, detectedAt)`**
 
-_No docstring._
+Store the detected printer setup of this instance.
 
 **`loadMaintenanceMode()`**
 
@@ -125,7 +130,7 @@ Whether this instance is in maintenance mode, since when and by whom.
 
 **`saveMaintenanceMode(active, since, user)`**
 
-_No docstring._
+Store the maintenance mode state of this instance.
 
 **`loadFilters()`**
 
@@ -273,7 +278,7 @@ SQL text of all the plugin's tables in the external database (MySQL only).
 
 **`copyCommitted(token)`**
 
-_No docstring._
+Return whether the database copy with this token was committed.
 
 **`copyFromLocal(sourceName=None, checkpoint=None)`**
 
@@ -296,20 +301,28 @@ SchemeLocked.
 
 ### `octoprint_MaintenanceManagerProPlus`
 
+OctoPrint-MaintenanceManagerProPlus: track printer wear and plan maintenance.
+
+Counts print time, travel, heater and fan time, filament and more, keeps
+maintenance tasks, parts, guides and a log in a database and reports via MQTT.
+
 #### class `MaintenanceManagerProPlusPlugin`
 
 Bases: `MaintenanceManagerProPlusAPI`, `octoprint.plugin.StartupPlugin`, `octoprint.plugin.ShutdownPlugin`, `octoprint.plugin.SettingsPlugin`, `octoprint.plugin.AssetPlugin`, `octoprint.plugin.TemplatePlugin`, `octoprint.plugin.EventHandlerPlugin`
+
+OctoPrint plugin that tracks printer usage and manages maintenance.
 
 <details>
 <summary>Methods (48)</summary>
 
 **`is_template_autoescaped()`**
 
-_No docstring._
+Enable autoescaping for the plugin's templates.
 
 **`initialize()`**
 
-_No docstring._
+Open the database and create the services once OctoPrint has injected
+everything.
 
 **`databaseRestartRequired()`**
 
@@ -321,7 +334,7 @@ The database in use and its state, for the banner and the settings.
 
 **`push_database_status()`**
 
-_No docstring._
+Send the database status to the browser clients, if there is one.
 
 **`activeCounters()`**
 
@@ -350,7 +363,8 @@ The totals of every tracked part by id, for the live push.
 
 **`partsLoaded()`**
 
-_No docstring._
+Return whether the tracked parts are loaded (True while there is no part
+service).
 
 **`push_parts()`**
 
@@ -388,7 +402,7 @@ The maintenance mode for the UI: active, since and user.
 
 **`maintenanceModeActive()`**
 
-_No docstring._
+Return whether the maintenance mode is on.
 
 **`set_maintenance_mode(on, user=None, source=SOURCE_MQTT)`**
 
@@ -402,7 +416,7 @@ Refuses file loads and print starts via the API in maintenance mode.
 
 **`get_custom_events(*args, **kwargs)`**
 
-_No docstring._
+Register the plugin's custom events (maintenance mode, job report).
 
 **`on_counters_changed(active)`**
 
@@ -414,15 +428,15 @@ The name of this OctoPrint instance, as kept in the database.
 
 **`on_after_startup()`**
 
-_No docstring._
+Register the temperature listener and start the services after startup.
 
 **`on_shutdown()`**
 
-_No docstring._
+Stop the listeners and services and save the counters before shutdown.
 
 **`get_sorting_key(context=None)`**
 
-_No docstring._
+Shut down before OctoPrint-MQTT, so the offline status still goes out.
 
 **`mqtt_tick()`**
 
@@ -462,7 +476,7 @@ from OctoPrint's UI has asked already (onBeforePrintStart).
 
 **`on_event(event, payload)`**
 
-_No docstring._
+Forward OctoPrint events to the services that track or react to them.
 
 **`filePreprocessorHook(path, file_object, *args, **kwargs)`**
 
@@ -470,51 +484,59 @@ Copies G-code uploads while the printer's storage cannot hand files back.
 
 **`capabilityReportHook(comm_instance, capabilities, *args, **kwargs)`**
 
-_No docstring._
+Firmware capability hook: pass the M115 capabilities to the printer setup.
 
 **`sentGCodeHook(comm_instance, phase, cmd, cmd_type, gcode, *args, **kwargs)`**
 
-_No docstring._
+G-code sent hook: count travel from the command and track fan commands.
 
 **`get_additional_permissions(*args, **kwargs)`**
 
-_No docstring._
+Register the plugin's manage permission.
 
 **`get_settings_defaults()`**
 
-_No docstring._
+Return the default plugin settings.
 
 **`get_settings_restricted_paths()`**
 
-_No docstring._
+Restrict the database password to admins.
 
 **`on_settings_save(data)`**
 
-_No docstring._
+Save the settings and apply them; database changes take effect after a
+restart.
 
 **`get_template_configs()`**
 
-_No docstring._
+Register the navbar, tab and settings templates.
 
 **`get_template_vars()`**
 
-_No docstring._
+Expose MQTT defaults and limits to the templates.
 
 **`get_assets()`**
 
-_No docstring._
+Return the plugin's JavaScript and CSS assets.
 
 **`get_update_information()`**
 
-_No docstring._
+Provide the softwareupdate check configuration for this plugin.
 
 </details>
 
 ### `octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`
 
+Blueprint API mixin: counters, tasks, schedule, log, parts, guides and settings.
+
+Each route returns JSON; changes require the plugin's manage permission, settings
+routes the settings or admin permission.
+
 #### class `MaintenanceManagerProPlusAPI`
 
 Bases: `octoprint.plugin.BlueprintPlugin`
+
+Blueprint routes of the plugin, mixed into the plugin class.
 
 <details>
 <summary>Methods (47)</summary>
@@ -544,7 +566,7 @@ A task that became due soon or due, for the browsers.
 
 _staticmethod_ **`logPayload(entry)`**
 
-_No docstring._
+Return a maintenance log entry as JSON-ready dict for the UI.
 
 _staticmethod_ **`maintenanceModePayload(state)`**
 
@@ -556,7 +578,7 @@ The job that keeps the maintenance mode off (a JobLoaded).
 
 **`tasksPayload(states)`**
 
-_No docstring._
+Return the given task states as JSON-ready list for the UI.
 
 _classmethod_ **`scheduleTaskPayload(task)`**
 
@@ -566,143 +588,146 @@ An open task with when it falls due and the average use of its counter.
 
 Route: `GET /mqtt/status`
 
-_No docstring._
+Return the MQTT connection status; requires the settings permission.
 
 **`getCounters()`**
 
 Route: `GET /counters`
 
-_No docstring._
+Return counters, trips, active counters, fans, filters and part metrics.
 
 **`handleDatabaseUnavailable(error)`**
 
-_No docstring._
+Answer 503 with the error and database status when the database is
+unavailable.
 
 **`getDatabase()`**
 
 Route: `GET /database`
 
-_No docstring._
+Return the database settings and status; requires the settings permission.
 
 **`testDatabase()`**
 
 Route: `POST /database/test`
 
-_No docstring._
+Test the given database connection settings; requires the settings
+permission.
 
 **`upgradeDatabase()`**
 
 Route: `POST /database/upgrade`
 
-_No docstring._
+Upgrade the shared external database schema; requires the admin permission.
 
 **`dumpDatabase()`**
 
 Route: `GET /database/dump`
 
-_No docstring._
+Download a dump of the shared database; requires the admin permission.
 
 **`getMaintenanceMode()`**
 
 Route: `GET /maintenancemode`
 
-_No docstring._
+Return the maintenance mode state and whether the user may change it.
 
 **`switchMaintenanceMode()`**
 
 Route: `POST /maintenancemode`
 
-_No docstring._
+Switch the maintenance mode on or off.
 
 **`getPrinterSetup()`**
 
 Route: `GET /printersetup`
 
-_No docstring._
+Return the stored printer setup; requires the settings permission.
 
 **`detectPrinterSetup()`**
 
 Route: `POST /printersetup/detect`
 
-_No docstring._
+Detect the printer setup from the connected printer; requires settings
+permission.
 
 **`createFilter()`**
 
 Route: `POST /filters`
 
-_No docstring._
+Create an air filter from the request body.
 
 **`updateFilter(filterId)`**
 
 Route: `PUT /filters/<int:filterId>`
 
-_No docstring._
+Update an air filter from the request body.
 
 **`deleteFilter(filterId)`**
 
 Route: `DELETE /filters/<int:filterId>`
 
-_No docstring._
+Delete an air filter.
 
 **`switchFilter(filterId)`**
 
 Route: `POST /filters/<int:filterId>/manual`
 
-_No docstring._
+Switch an air filter's fan on or off.
 
 **`resetTrip(key)`**
 
 Route: `POST /trips/<key>/reset`
 
-_No docstring._
+Reset a trip counter.
 
 **`getTasks()`**
 
 Route: `GET /tasks`
 
-_No docstring._
+Return all tasks with their state and the counters available for tasks.
 
 **`createTask()`**
 
 Route: `POST /tasks`
 
-_No docstring._
+Create a maintenance task from the request body.
 
 **`updateTask(taskId)`**
 
 Route: `PUT /tasks/<int:taskId>`
 
-_No docstring._
+Update a maintenance task from the request body.
 
 **`deleteTask(taskId)`**
 
 Route: `DELETE /tasks/<int:taskId>`
 
-_No docstring._
+Delete a maintenance task.
 
 **`markTaskDone(taskId)`**
 
 Route: `POST /tasks/<int:taskId>/done`
 
-_No docstring._
+Mark a task as done, optionally swapping a tracked part at the same time.
 
 **`repeatTask(taskId)`**
 
 Route: `POST /tasks/<int:taskId>/repeat`
 
-_No docstring._
+Bring a completed one-time task back; it counts from now.
 
 **`getSchedule()`**
 
 Route: `GET /schedule`
 
-_No docstring._
+Return the tasks falling due between the ``start`` and ``end`` timestamps.
 
 **`getLog()`**
 
 Route: `GET /log`
 
-_No docstring._
+Return a page of the maintenance log, filtered by the query parameters.
 
 **`exportLog()`**
 
@@ -714,73 +739,73 @@ The filtered history as a file; the browser names columns and counters.
 
 Route: `GET /buildplate`
 
-_No docstring._
+Return the build plate state, including a pending mismatch warning.
 
 **`dismissBuildPlate()`**
 
 Route: `POST /buildplate/dismiss`
 
-_No docstring._
+Dismiss the build plate mismatch warning.
 
 **`getGuides()`**
 
 Route: `GET /guides`
 
-_No docstring._
+Return all maintenance guides.
 
 **`createGuide()`**
 
 Route: `POST /guides`
 
-_No docstring._
+Create a maintenance guide from the request body.
 
 **`updateGuide(guideId)`**
 
 Route: `PUT /guides/<int:guideId>`
 
-_No docstring._
+Update a maintenance guide from the request body.
 
 **`deleteGuide(guideId)`**
 
 Route: `DELETE /guides/<int:guideId>`
 
-_No docstring._
+Delete a maintenance guide.
 
 **`getParts()`**
 
 Route: `GET /parts`
 
-_No docstring._
+Return all tracked parts.
 
 **`createPart()`**
 
 Route: `POST /parts`
 
-_No docstring._
+Create a tracked part from the request body.
 
 **`updatePart(partId)`**
 
 Route: `PUT /parts/<int:partId>`
 
-_No docstring._
+Update a tracked part from the request body.
 
 **`deletePart(partId)`**
 
 Route: `DELETE /parts/<int:partId>`
 
-_No docstring._
+Delete a tracked part.
 
 **`installPart(partId)`**
 
 Route: `POST /parts/<int:partId>/install`
 
-_No docstring._
+Install a tracked part in the printer.
 
 **`removePart(partId)`**
 
 Route: `POST /parts/<int:partId>/remove`
 
-_No docstring._
+Remove a tracked part from the printer.
 
 </details>
 
@@ -791,11 +816,17 @@ _No docstring._
 
 **`timestamp(value)`**
 
-_No docstring._
+Return a datetime as Unix timestamp, or None for no value.
 
 </details>
 
+### `octoprint_MaintenanceManagerProPlus.api`
+
+Blueprint API of the plugin.
+
 ### `octoprint_MaintenanceManagerProPlus.models.AirFilterModel`
+
+Database model of the air filters.
 
 #### class `AirFilterModel`
 
@@ -808,9 +839,14 @@ tasks left on its counter never move to another filter.
 
 ### `octoprint_MaintenanceManagerProPlus.models.BaseModel`
 
+Base class of the plugin's database models.
+
 #### class `BaseModel`
 
 Bases: `Model`
+
+Base model with an auto id and a creation time; table names get the ``mmpp_``
+prefix.
 
 #### Functions
 
@@ -819,11 +855,13 @@ Bases: `Model`
 
 **`make_table_name(model_class)`**
 
-_No docstring._
+Return the table name of a model: ``mmpp_`` plus the lower-case class name.
 
 </details>
 
 ### `octoprint_MaintenanceManagerProPlus.models.CountersModel`
+
+Database model of the counters of each instance.
 
 #### class `CountersModel`
 
@@ -833,6 +871,8 @@ One row per OctoPrint instance; a new counter is a new column (scheme upgrade).
 
 ### `octoprint_MaintenanceManagerProPlus.models.FanTimeModel`
 
+Database model of the fan run times.
+
 #### class `FanTimeModel`
 
 Bases: `BaseModel`
@@ -840,6 +880,8 @@ Bases: `BaseModel`
 Run time of one fan of one instance; a new fan is a new row, not a column.
 
 ### `octoprint_MaintenanceManagerProPlus.models.GuideModel`
+
+Database model of the maintenance guides.
 
 #### class `GuideModel`
 
@@ -849,6 +891,8 @@ A link to a maintenance or support document of one instance.
 
 ### `octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`
 
+Database model of the heater on-times.
+
 #### class `HeaterTimeModel`
 
 Bases: `BaseModel`
@@ -856,6 +900,8 @@ Bases: `BaseModel`
 On-time of one heater of one instance; a new heater is a new row, not a column.
 
 ### `octoprint_MaintenanceManagerProPlus.models.InstanceModel`
+
+Database model of the OctoPrint instances using the database.
 
 #### class `InstanceModel`
 
@@ -865,6 +911,8 @@ One row per OctoPrint instance using the database; tells a shared name apart.
 
 ### `octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`
 
+Database model of the maintenance log.
+
 #### class `MaintenanceLogModel`
 
 Bases: `BaseModel`
@@ -873,6 +921,8 @@ One done maintenance task; kept when the task is deleted.
 
 ### `octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`
 
+Database model of the maintenance mode state.
+
 #### class `MaintenanceModeModel`
 
 Bases: `BaseModel`
@@ -880,6 +930,8 @@ Bases: `BaseModel`
 Whether the printer of one instance is being serviced, since when and by whom.
 
 ### `octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`
+
+Database model of the maintenance tasks.
 
 #### class `MaintenanceTaskModel`
 
@@ -890,6 +942,8 @@ both.
 
 ### `octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`
 
+Database model of the travel of motors that drive several axes.
+
 #### class `MotorTravelModel`
 
 Bases: `BaseModel`
@@ -897,6 +951,8 @@ Bases: `BaseModel`
 Travel of one motor of one instance that drives several axes; a motor is a row.
 
 ### `octoprint_MaintenanceManagerProPlus.models.PartModel`
+
+Database model of the tracked parts.
 
 #### class `PartModel`
 
@@ -909,11 +965,17 @@ and tasks left on its counters never move to another part.
 
 ### `octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`
 
+Database model of the plugin's metadata, such as the schema version.
+
 #### class `PluginMetaDataModel`
 
 Bases: `BaseModel`
 
+A key/value pair of plugin metadata, such as the database schema version.
+
 ### `octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`
+
+Database model of the detected printer setup.
 
 #### class `PrinterSetupModel`
 
@@ -923,6 +985,8 @@ What the last connection told about the printer of one instance.
 
 ### `octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`
 
+Database model of the per tool head counters.
+
 #### class `ToolCountersModel`
 
 Bases: `BaseModel`
@@ -930,6 +994,8 @@ Bases: `BaseModel`
 Extrusion and tool changes of one tool head of one instance; a head is a row.
 
 ### `octoprint_MaintenanceManagerProPlus.models.TripModel`
+
+Database model of the job and trip counters.
 
 #### class `TripModel`
 
@@ -939,11 +1005,17 @@ The job and the trip counters of one instance: the counters they start from.
 
 ### `octoprint_MaintenanceManagerProPlus.models.UsageDayModel`
 
+Database model of the daily counter snapshots used by the schedule.
+
 #### class `UsageDayModel`
 
 Bases: `BaseModel`
 
 The trigger counters at the last save of a day; the schedule projects from them.
+
+### `octoprint_MaintenanceManagerProPlus.models`
+
+Peewee database models of the plugin, one table per model.
 
 ### `octoprint_MaintenanceManagerProPlus.services.AirFilterService`
 
@@ -969,12 +1041,14 @@ The stored counters could not be read, so no filter can be stored.
 
 #### class `AirFilterService`
 
+Track air filters: their run time from fan, temperature or Panda Breath inputs.
+
 <details>
 <summary>Methods (20)</summary>
 
 **`initialize()`**
 
-_No docstring._
+Load the stored air filters from the database.
 
 **`start()`**
 
@@ -982,7 +1056,7 @@ Listens to the Panda Breath plugin's status messages.
 
 **`shutdown()`**
 
-_No docstring._
+Unregister the Panda Breath message receiver and stop tracking.
 
 **`definitions()`**
 
@@ -990,7 +1064,7 @@ Every air filter, oldest first.
 
 **`get(filterId)`**
 
-_No docstring._
+Return a copy of an air filter, or None if it does not exist.
 
 **`info()`**
 
@@ -1007,7 +1081,7 @@ The Klipper objects the counted filters need, with their fields.
 
 **`noteFanSpeeds(speeds)`**
 
-_No docstring._
+Store the latest fan speeds with their time.
 
 **`noteTemperatures(data)`**
 
@@ -1027,7 +1101,7 @@ A new connection: what the printer reported before no longer counts.
 
 **`disconnected()`**
 
-_No docstring._
+The printer went away: forget what it reported, as on a new connection.
 
 **`setActive(active)`**
 
@@ -1070,16 +1144,18 @@ warning, or the plate is swapped for the print (setting buildPlateMode).
 
 #### class `BuildPlateService`
 
+Track the installed build plate and warn when a print expects another one.
+
 <details>
 <summary>Methods (10)</summary>
 
 **`initialize()`**
 
-_No docstring._
+Load the stored build plate state from its JSON file.
 
 **`mode()`**
 
-_No docstring._
+Return the configured build plate mode.
 
 **`usesSlicerType()`**
 
@@ -1126,6 +1202,8 @@ A chamber heater OctoPrint reports itself counts from its temperature updates.
 
 #### class `ChamberHeaterService`
 
+Track the chamber heater's run time from Klipper or Panda Breath inputs.
+
 <details>
 <summary>Methods (11)</summary>
 
@@ -1139,7 +1217,7 @@ Listens to the Panda Breath plugin's status messages.
 
 **`shutdown()`**
 
-_No docstring._
+Unregister the Panda Breath message receiver and stop tracking.
 
 **`klipperObjects()`**
 
@@ -1163,7 +1241,7 @@ A new connection: what the printer reported before no longer counts.
 
 **`disconnected()`**
 
-_No docstring._
+The printer went away: forget what it reported, as on a new connection.
 
 **`state()`**
 
@@ -1186,16 +1264,18 @@ the same query.
 
 #### class `FanService`
 
+Track fan run times from G-code, Klipper or the printer's reported fan speeds.
+
 <details>
 <summary>Methods (9)</summary>
 
 **`start()`**
 
-_No docstring._
+Start polling the fan speeds.
 
 **`shutdown()`**
 
-_No docstring._
+Stop polling and report all fans as stopped.
 
 **`connected()`**
 
@@ -1203,7 +1283,7 @@ A new connection: fans start stopped, Klipper names are read again.
 
 **`disconnected()`**
 
-_No docstring._
+The printer went away: all fans count as stopped, as on a new connection.
 
 **`noteGCode(line)`**
 
@@ -1241,12 +1321,14 @@ This instance has no guide with that id.
 
 #### class `GuideService`
 
+Keep the maintenance guides and their links to tasks and parts.
+
 <details>
 <summary>Methods (8)</summary>
 
 **`initialize()`**
 
-_No docstring._
+Load the stored guides from the database.
 
 **`records()`**
 
@@ -1254,11 +1336,11 @@ Every guide, oldest first.
 
 **`ids()`**
 
-_No docstring._
+Return the ids of all guides.
 
 **`get(guideId)`**
 
-_No docstring._
+Return a guide by id, or None if it does not exist.
 
 **`info()`**
 
@@ -1266,11 +1348,17 @@ Every guide for the UI and the API.
 
 **`create(data)`**
 
-_No docstring._
+Validate and store a new guide.
+
+**Returns:** The created guide.
 
 **`update(guideId, data)`**
 
-_No docstring._
+Validate and store changes to a guide.
+
+**Raises**
+
+- `GuideNotFound`: No guide has this id.
 
 **`delete(guideId)`**
 
@@ -1291,20 +1379,22 @@ Moves sent by hand (jog, terminal) are not counted on Bambu and Moonraker.
 
 #### class `JobTravelService`
 
+Count the travel of prints on Bambu and Moonraker printers from their files.
+
 <details>
 <summary>Methods (8)</summary>
 
 **`start()`**
 
-_No docstring._
+Clear the working folder and start polling the print progress.
 
 **`shutdown()`**
 
-_No docstring._
+Stop polling and book the travel the running print reached so far.
 
 **`connected()`**
 
-_No docstring._
+Note the time of a new printer connection.
 
 **`jobStarted()`**
 
@@ -1317,7 +1407,7 @@ Whether a print is followed, or its file still fetched for that.
 
 **`jobDone()`**
 
-_No docstring._
+A print finished; book its full travel.
 
 **`jobStopped()`**
 
@@ -1340,6 +1430,8 @@ Bases: `Exception`
 The mode stays off: a print runs (printing) or a file is still loaded.
 
 #### class `MaintenanceModeService`
+
+Switch the maintenance mode, store it and log every switch.
 
 <details>
 <summary>Methods (4)</summary>
@@ -1371,28 +1463,35 @@ MQTT for MaintenanceManagerProPlus: counters, task states, alerts, discovery.
 
 #### class `MqttService`
 
+Publish the plugin's counters and state via OctoPrint-MQTT.
+
 <details>
 <summary>Methods (9)</summary>
 
 **`identity()`**
 
-_No docstring._
+Return the MQTT identity (topics, instance name) built from the settings.
 
 **`start(pluginManager, legacyTopics=())`**
 
-_No docstring._
+Start publishing with the current settings.
+
+**Parameters**
+
+- `pluginManager`: OctoPrint's plugin manager, to find OctoPrint-MQTT.
+- `legacyTopics`: Topics of older versions to clear.
 
 **`reconfigure()`**
 
-_No docstring._
+Apply changed MQTT settings.
 
 **`statusInfo()`**
 
-_No docstring._
+Return the MQTT connection status for the settings dialog.
 
 **`shutdown()`**
 
-_No docstring._
+Stop publishing and send the offline status.
 
 **`publishCounters(values, trips=None)`**
 
@@ -1436,12 +1535,14 @@ The part cannot do that in its state; messages says why.
 
 #### class `PartService`
 
+Keep the tracked parts (nozzles, belts, plates, ...) and their usage.
+
 <details>
 <summary>Methods (22)</summary>
 
 **`initialize()`**
 
-_No docstring._
+Load the stored parts from the database.
 
 **`records()`**
 
@@ -1449,7 +1550,7 @@ Every part, oldest first.
 
 **`get(partId)`**
 
-_No docstring._
+Return a part by id, or None if it does not exist.
 
 **`counts(partId)`**
 
@@ -1465,11 +1566,12 @@ The totals of every part, by id (a string).
 
 **`taskKeys(counters=None)`**
 
-_No docstring._
+Return the part counters a task may use: those of stocked and installed
+parts.
 
 **`rateKeys()`**
 
-_No docstring._
+Map each installed part counter to the counter key of its place.
 
 **`places(counters=None)`**
 
@@ -1555,32 +1657,34 @@ Printer setup: detects the parts of the connected printer and which counters cou
 
 #### class `PrinterSetupService`
 
+Work out which counters apply to the printer from its profile and capabilities.
+
 <details>
 <summary>Methods (21)</summary>
 
 **`initialize()`**
 
-_No docstring._
+Load the stored printer setup from the database.
 
 **`profile()`**
 
-_No docstring._
+Return the current printer profile, or an empty dict if it cannot be read.
 
 **`disabled()`**
 
-_No docstring._
+Return the counters the user disabled.
 
 **`enabled()`**
 
-_No docstring._
+Return the counters the user enabled.
 
 **`overrides()`**
 
-_No docstring._
+Return the user's overrides of the detected setup.
 
 **`facts()`**
 
-_No docstring._
+Return a copy of the detected printer facts.
 
 **`activeCounters()`**
 
@@ -1616,7 +1720,7 @@ The fans whose run time is counted.
 
 **`airFilters()`**
 
-_No docstring._
+Return the configured air filters, or an empty list if they cannot be read.
 
 **`filterChoices()`**
 
@@ -1674,19 +1778,23 @@ stream was closed before.
 
 **`readable()`**
 
-_No docstring._
+Return True: the stream can be read.
 
 **`readinto(buffer)`**
 
-_No docstring._
+Read into ``buffer`` and write a copy of the data to the copy file.
+
+**Returns:** The number of bytes read; 0 at the end of the source.
 
 **`close()`**
 
-_No docstring._
+Close the source and end the copy as incomplete, if not ended yet.
 
 </details>
 
 #### class `SdUploadService`
+
+Analyse G-code files copied to the printer's SD card for travel counting.
 
 <details>
 <summary>Methods (7)</summary>
@@ -1709,7 +1817,7 @@ The file never got onto the card complete; its analysis is dropped.
 
 **`onFileRemoved(storage, path)`**
 
-_No docstring._
+Delete the stored analysis of a file removed from the printer.
 
 **`lookup(path)`**
 
@@ -1739,6 +1847,8 @@ The one-time task is already completed.
 
 #### class `TaskService`
 
+Keep the maintenance tasks, their due state and the maintenance log.
+
 <details>
 <summary>Methods (20)</summary>
 
@@ -1748,7 +1858,7 @@ Loads the tasks; on failure the list stays empty until loaded again.
 
 **`availableCounters(counters=None)`**
 
-_No docstring._
+Return the counters a task can use, including those of tracked parts.
 
 **`counterUsage()`**
 
@@ -1780,7 +1890,7 @@ with alerts off are stored as well, but not returned.
 
 **`log(limit=100)`**
 
-_No docstring._
+Return the latest maintenance log entries.
 
 **`history(limit=100, offset=0, start=None, end=None, query=None, task=None)`**
 
@@ -1805,7 +1915,7 @@ When each open task of states falls due, by task id.
 
 **`usageRates(counters, now)`**
 
-_No docstring._
+Return the average daily use of each counter over the rate window.
 
 **`create(data, used=0.0)`**
 
@@ -1821,7 +1931,11 @@ reference.
 
 **`delete(taskId)`**
 
-_No docstring._
+Delete a task.
+
+**Raises**
+
+- `TaskNotFound`: No task has this id.
 
 **`markDone(taskId, data, countersPayload, user=None)`**
 
@@ -1857,6 +1971,8 @@ Hands OctoPrint's temperature updates to the tracking service.
 
 Bases: `PrinterCallback`
 
+Printer callback that counts heater time and passes temperatures on.
+
 <details>
 <summary>Methods (2)</summary>
 
@@ -1867,11 +1983,13 @@ listeners get every update as reported (hotend fans, air filters).
 
 **`on_printer_add_temperature(data)`**
 
-_No docstring._
+Pass a temperature update to the listeners and count the heater time.
 
 </details>
 
 ### `octoprint_MaintenanceManagerProPlus.services.TrackingService`
+
+Track the printer's counters: print time, travel, heater, fan and filter time.
 
 #### class `CountersReadOnly`
 
@@ -1882,16 +2000,18 @@ start.
 
 #### class `TrackingService`
 
+Count printer usage and store the counters in the database.
+
 <details>
 <summary>Methods (38)</summary>
 
 **`initialize(database, logger=None)`**
 
-_No docstring._
+Load the counters from the database and start the storage timer.
 
 **`shutdown()`**
 
-_No docstring._
+Stop the storage timer and save the counters.
 
 **`reloadFromDatabase()`**
 
@@ -1921,11 +2041,11 @@ arrives before the printer turns idle.
 
 **`pauseTracking()`**
 
-_No docstring._
+Pause the print time tracking (print paused).
 
 **`resumeTracking()`**
 
-_No docstring._
+Resume the print time tracking after a pause.
 
 **`stopTracking()`**
 
@@ -1933,7 +2053,7 @@ Ends the print; returns the ended job, or None if it was already stopped.
 
 **`counts(key)`**
 
-_No docstring._
+Return whether the counter is active (all count while none are set).
 
 **`setActiveCounters(keys)`**
 
@@ -1960,7 +2080,7 @@ The motor model as set by setMotorModel().
 
 **`processGCodeLine(gcodeLine: str)`**
 
-_No docstring._
+Count the travel and extrusion of a G-code line sent to the printer.
 
 **`addTravel(x, y, z, extrusion=(), toolChanges=(), filamentChanges=0, motors=None)`**
 
@@ -2001,7 +2121,7 @@ Starts counting a new air filter from zero.
 
 **`removeFilter(filterId)`**
 
-_No docstring._
+Remove an air filter's counter.
 
 **`forgetFilterBase(filterId)`**
 
@@ -2013,15 +2133,15 @@ Sends the counters to the browsers with the next tick, changed or not.
 
 **`getTrackingSince()`**
 
-_No docstring._
+Return when the tracking started.
 
 **`getTotalDuration()`**
 
-_No docstring._
+Return the total print time of the closed segments.
 
 **`getCurrentTotalDuration()`**
 
-_No docstring._
+Return the total print time including the running segment.
 
 **`getCounters()`**
 
@@ -2048,11 +2168,11 @@ are unreadable, and whatever the database raises when the write fails.
 
 **`getAxisTraveling()`**
 
-_No docstring._
+Return the total axis travel.
 
 **`getExtrusionTraveling()`**
 
-_No docstring._
+Return the total extrusion length.
 
 _property_ **`readOnly()`**
 
@@ -2063,6 +2183,14 @@ True while the stored counters could not be read.
 Sends the counters again with the next publish, changed or not.
 
 </details>
+
+### `octoprint_MaintenanceManagerProPlus.services`
+
+Services that hold the plugin's state and logic, one per feature.
+
+### `octoprint_MaintenanceManagerProPlus.utils`
+
+Pure helpers of the plugin: parsing, validation, calculations and MQTT.
 
 ### `octoprint_MaintenanceManagerProPlus.utils.buildplate`
 
@@ -2081,11 +2209,11 @@ the slicer wrote none.
 
 **`cleanMode(value)`**
 
-_No docstring._
+Return the build plate mode if it is known, else the default mode.
 
 **`isPlate(part)`**
 
-_No docstring._
+Return whether a part is a build plate (it has bed types).
 
 **`installedPlates(parts)`**
 
@@ -2141,7 +2269,11 @@ What is missing for an external database; empty when complete.
 
 **`validateInstanceName(name)`**
 
-_No docstring._
+Check that an instance name fits the external database.
+
+**Raises**
+
+- `ValueError`: The name is longer than the column allows.
 
 **`mysqlConnectParams(settings)`**
 
@@ -2153,11 +2285,11 @@ A peewee database for the settings; pooled for the live one.
 
 **`isMySQL(database)`**
 
-_No docstring._
+Return whether the database is a MySQL/MariaDB database.
 
 **`errorCode(exception)`**
 
-_No docstring._
+Return the numeric database error code of an exception or its cause, or None.
 
 **`isConnectionError(exception)`**
 
@@ -2200,7 +2332,7 @@ The target already holds data of this instance.
 
 **`emptyMaps()`**
 
-_No docstring._
+Return empty old-to-new id maps for guides, filters, parts and tasks.
 
 **`remapKey(key, maps)`**
 
@@ -2232,7 +2364,7 @@ One row (field name -&gt; value) ready for the target; the id is left out.
 
 **`ownRows(model, database, instanceName)`**
 
-_No docstring._
+Return the rows of a model that belong to an instance, as dicts by id.
 
 **`existingUserTables(database, instanceName)`**
 
@@ -2296,11 +2428,11 @@ The number of tools the fans belong to.
 
 **`isFanList(value)`**
 
-_No docstring._
+Return whether the value is a list of fan dicts with string ids.
 
 **`isOn(speed)`**
 
-_No docstring._
+Return whether a fan speed is a finite number above zero.
 
 **`parseFanCommand(line)`**
 
@@ -2310,7 +2442,7 @@ M106 without S runs the fan at full speed; S is 0 to 255 as in Marlin.
 
 **`serialFanIndex(fanId)`**
 
-_No docstring._
+Return the fan index of a serial fan id, or None for other ids.
 
 **`serialFans(tools, seen=())`**
 
@@ -2394,7 +2526,7 @@ Starts counting a filter; one it knows keeps its time.
 
 **`remove(name)`**
 
-_No docstring._
+Forget the run time of a filter.
 
 **`forgetBase(name)`**
 
@@ -2402,11 +2534,11 @@ The next reading of this filter's printer counter starts again.
 
 **`totals()`**
 
-_No docstring._
+Return a copy of the run time totals by filter.
 
 **`bases()`**
 
-_No docstring._
+Return a copy of the stored base values by filter.
 
 </details>
 
@@ -2417,7 +2549,7 @@ _No docstring._
 
 **`isNumber(value)`**
 
-_No docstring._
+Return whether the value is a finite real number (booleans excluded).
 
 **`pandaFromKlipper(values)`**
 
@@ -2515,7 +2647,7 @@ The travel is handed out with take(): what was added since the last take.
 
 **`close()`**
 
-_No docstring._
+Close the G-code file.
 
 **`advanceTo(target)`**
 
@@ -2523,7 +2655,7 @@ Runs every whole line that ends at or before target.
 
 **`advanceToEnd()`**
 
-_No docstring._
+Follow the file up to its end.
 
 **`skipTo(target)`**
 
@@ -2616,11 +2748,11 @@ The retained topics besides the status topic; cleared when they move.
 
 **`tasksTopic(identity)`**
 
-_No docstring._
+Return the MQTT topic of the task states.
 
 **`alertTopic(identity)`**
 
-_No docstring._
+Return the MQTT topic of the due task alert.
 
 **`filterCommandTopic(identity, filterId)`**
 
@@ -2632,7 +2764,7 @@ Where Home Assistant switches the maintenance mode.
 
 **`filterCommandWildcard(identity)`**
 
-_No docstring._
+Return the MQTT pattern matching the command topics of all filters.
 
 **`filterCommandId(identity, topic)`**
 
@@ -2773,7 +2905,7 @@ detail is Klipper's own kinematics name; without it CoreXY is plain CoreXY.
 
 **`motorIds(model)`**
 
-_No docstring._
+Return the motor ids of a kinematics model.
 
 **`formula(coefficients)`**
 
@@ -2810,6 +2942,8 @@ units); this module only lays out the entries it is given.
 #### class `ExportValidationError`
 
 Bases: `ValueError`
+
+Invalid log export request; ``messages`` lists the problems.
 
 #### Functions
 
@@ -2886,7 +3020,9 @@ The names of all printer objects, or None.
 
 **`queryObjectsHttp(connection, objects, timeout=TIMEOUT, logger=None)`**
 
-_No docstring._
+Query Klipper objects over Moonraker's HTTP API.
+
+**Returns:** The status of the queried objects, or None on failure.
 
 **`downloadFile(connection, path, target, timeout=DOWNLOAD_TIMEOUT, logger=None)`**
 
@@ -2919,27 +3055,27 @@ The state topic; the other topics of the instance sit below it.
 
 _property_ **`statusTopic()`**
 
-_No docstring._
+Availability topic of this instance (``&lt;topic&gt;/status``).
 
 _property_ **`deviceId()`**
 
-_No docstring._
+Home Assistant device id built from node and slug.
 
 _property_ **`birthTopic()`**
 
-_No docstring._
+Home Assistant birth/status topic (``&lt;prefix&gt;/status``).
 
 _property_ **`configWildcard()`**
 
-_No docstring._
+Subscription pattern matching all discovery configs of this device.
 
 **`configTopic(component, objectId)`**
 
-_No docstring._
+Return the discovery config topic for a component and object id.
 
 **`isConfigTopic(topic)`**
 
-_No docstring._
+Return whether ``topic`` is a discovery config topic of this device.
 
 **`device(product, model, version)`**
 
@@ -2972,11 +3108,11 @@ The identity in use; a reconfigure takes effect with the next tick.
 
 _property_ **`enabled()`**
 
-_No docstring._
+Whether publishing is currently enabled.
 
 _property_ **`available()`**
 
-_No docstring._
+Whether the OctoPrint-MQTT publish helper is available.
 
 **`publish(topic, payload, retained=None)`**
 
@@ -3116,6 +3252,8 @@ Checks a note of a request; returns (text, delta as JSON text, sanitized HTML).
 
 ### `octoprint_MaintenanceManagerProPlus.utils.odometer`
 
+Count axis travel, extrusion, motor travel and tool changes from G-code.
+
 #### class `Vector3D`
 
 3D vector value
@@ -3153,11 +3291,13 @@ True
 
 _property_ **`length()`**
 
-_No docstring._
+Return the Euclidean length of the vector.
 
 </details>
 
 #### class `Odometer`
+
+Follow G-code lines and add up travel, extrusion and tool and filament changes.
 
 <details>
 <summary>Methods (12)</summary>
@@ -3179,39 +3319,40 @@ The selected head or slot is unknown again: the next T&lt;n&gt; only sets it.
 
 **`set_g90_extruder(flag=False)`**
 
-_No docstring._
+Set whether G90/G91 also switch the extruder between absolute and relative
+mode.
 
 **`reset()`**
 
-_No docstring._
+Reset position and extrusion state, as at the start of a print.
 
 **`reset_extruded_length()`**
 
-_No docstring._
+Keep the last extruded length for the UI; nothing is reset.
 
 **`processGCodeLine(line)`**
 
-_No docstring._
+Update position and counters from one G-code line.
 
 **`getTotalAxisTraveling()`**
 
-_No docstring._
+Return the total axis travel.
 
 **`getTotalExtrusionTraveling()`**
 
-_No docstring._
+Return the total extrusion length.
 
 **`getMotorTravel()`**
 
-_No docstring._
+Return the travel per motor.
 
 **`getToolChanges()`**
 
-_No docstring._
+Return the number of tool changes.
 
 **`getFilamentChanges()`**
 
-_No docstring._
+Return the number of filament changes.
 
 </details>
 
@@ -3250,7 +3391,7 @@ The task counter of one metric of a part.
 
 **`isPartKey(key)`**
 
-_No docstring._
+Return whether the key is a part counter key.
 
 **`retargetKey(key, outId, inId)`**
 
@@ -3258,7 +3399,7 @@ The counter key moved from part outId to part inId; other keys stay.
 
 **`toolPlaceIndex(place)`**
 
-_No docstring._
+Return the tool index of a tool place, or None for other places.
 
 **`placeMetrics(place)`**
 
@@ -3278,7 +3419,7 @@ Every place the counted keys (printer setup, or all counters) offer, in order.
 
 **`isPlace(place)`**
 
-_No docstring._
+Return whether the place has metrics, i.e. is a known place.
 
 **`periodMetrics(place, current, baseline)`**
 
@@ -3294,7 +3435,7 @@ as the counters saved for a past day; heads is the number of tool heads.
 
 **`addMetrics(total, more)`**
 
-_No docstring._
+Add the numeric metrics of ``more`` to ``total`` and return ``total``.
 
 **`openPeriod(part)`**
 
@@ -3323,7 +3464,7 @@ The metrics a part counted, at its place now or before, in display order.
 
 **`lastPlace(part)`**
 
-_No docstring._
+Return the place of a part's last period, or None.
 
 **`withPartMetrics(counters, parts)`**
 
@@ -3468,7 +3609,7 @@ changer, air filter, fans) and decides which counters it can feed at all.
 
 **`fact(value, source, detail=None)`**
 
-_No docstring._
+Return a detected fact with its value, source and optional detail.
 
 **`fromProfile(profile)`**
 
@@ -3531,7 +3672,7 @@ Whether value is a chamber heater choice of any printer (auto excluded).
 
 **`cleanDisabled(disabled)`**
 
-_No docstring._
+Return the disabled counters as set of strings; anything else counts as none.
 
 **`fanList(facts, profile=None)`**
 
@@ -3613,7 +3754,7 @@ A property's value: the user's choice, else as detected (see propertiesPayload).
 
 **`hasFilamentChanger(facts, overrides=None)`**
 
-_No docstring._
+Return whether the printer has a filament changer, overrides included.
 
 **`motorModel(facts, overrides=None)`**
 
@@ -3628,7 +3769,8 @@ CoreXY; it is used as long as the kinematics in use is the detected one.
 
 **`profileTools(profile)`**
 
-_No docstring._
+Return the number of tool heads of a printer profile; a shared nozzle counts as
+1.
 
 **`buildParts(profile, facts, disabled=(), taskUsage=None, enabled=(), overrides=None, filters=())`**
 
@@ -3671,7 +3813,7 @@ mode.
 
 **`isTrue(value)`**
 
-_No docstring._
+Return whether a request value means true (True, 1 or a true word).
 
 **`startsPrint(endpoint, method, data, values=None)`**
 
@@ -3711,15 +3853,15 @@ takeFans().
 
 **`close()`**
 
-_No docstring._
+Nothing to close.
 
 **`advanceTo(target)`**
 
-_No docstring._
+Move forward to ``target``, never back and never past the end.
 
 **`advanceToEnd()`**
 
-_No docstring._
+Move to the end.
 
 **`skipTo(target)`**
 
@@ -3835,7 +3977,7 @@ The head number of an extrusion counter, or None.
 
 **`toolChangesIndex(key)`**
 
-_No docstring._
+Return the tool index of a tool changes counter key, or None.
 
 **`counterValue(counters, key)`**
 
@@ -3853,7 +3995,7 @@ Every trigger counter with a value, by trigger key.
 
 **`isNumber(value)`**
 
-_No docstring._
+Return whether the value is a finite real number (booleans excluded).
 
 **`validateTask(data, available, now=None, current=None, guides=None)`**
 
@@ -3949,7 +4091,17 @@ Calls the plugin's blueprint routes; task methods return OctoPrint's promise.
 - `baseUrl` (string): OctoPrint's base URL.
 
 <details>
-<summary>Members (25)</summary>
+<summary>Members (26)</summary>
+
+**`url(path)`**
+
+Return the full URL of a plugin blueprint route.
+
+**Parameters**
+
+- `path` (string): Route path.
+
+**Returns (string):** URL.
 
 **`callCounters(responseHandler)`**
 
@@ -4201,7 +4353,38 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (12)</summary>
+<summary>Members (21)</summary>
+
+**`identity(text)`**
+
+Return the text unchanged; fallback when no translation function is given.
+
+**Parameters**
+
+- `text` (string): Text.
+
+**Returns (string):** The same text.
+
+**`unwrap(value)`**
+
+Return the value of an observable, or the value itself.
+
+**Parameters**
+
+- `value` (any): Observable or plain value.
+
+**Returns (any):** The value.
+
+**`fill(template, values)`**
+
+Fill `%(name)s` placeholders of a template with values.
+
+**Parameters**
+
+- `template` (string): Template text.
+- `values` (Object): Values by placeholder name.
+
+**Returns (string):** Filled text; unknown placeholders stay.
 
 **`errorText(error, t)`**
 
@@ -4216,9 +4399,30 @@ all is well. level is "error" or "warning".
 
 A key per notice, so the same notice pops up once per page.
 
+**`ageText(seconds, t)`**
+
+Return how long ago something happened, as short translated text.
+
+**Parameters**
+
+- `seconds` (?number): Age in seconds, or null if stopped.
+- `[t]` (Function): Translation function.
+
+**Returns (string):** Age text.
+
 **`instanceRows(instances, t)`**
 
 The instances that use the shared database, for the table.
+
+**`sumRows(rows)`**
+
+Add up row counts.
+
+**Parameters**
+
+- `rows` (Object): Row counts by table.
+
+**Returns (number):** Total.
 
 **`localText(local, t)`**
 
@@ -4235,6 +4439,45 @@ The outcome of a connection test.
 **`connectionBody(values)`**
 
 The connection settings in the dialog, for a test before saving.
+
+**`createSettings(ko, options)`**
+
+Create the view model of the database settings.
+
+**Parameters**
+
+- `ko` (Object): Knockout.
+- `options` (Object): Settings, API and translation options.
+
+**Returns (Object):** View model.
+
+**`setting(key)`**
+
+Return the observable of a database setting.
+
+**Parameters**
+
+- `key` (string): Logical setting key.
+
+**Returns (?Function):** The observable, or null.
+
+**`value(key)`**
+
+Return the value of a database setting.
+
+**Parameters**
+
+- `key` (string): Logical setting key.
+
+**Returns (any):** The value.
+
+**`applyStatus(database)`**
+
+Take a pushed database status.
+
+**Parameters**
+
+- `database` (Object): Database status.
 
 **`refresh()`**
 
@@ -4264,7 +4507,38 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (88)</summary>
+<summary>Members (126)</summary>
+
+**`numberFormat(locale, digits)`**
+
+Return a cached number format with a fixed number of decimals.
+
+**Parameters**
+
+- `[locale]` (string): Locale tag; underscores are allowed.
+- `digits` (number): Number of decimals.
+
+**Returns (Intl.NumberFormat):** The format.
+
+**`significantFormat(locale)`**
+
+Return a cached number format with at most two significant digits.
+
+**Parameters**
+
+- `[locale]` (string): Locale tag; underscores are allowed.
+
+**Returns (Intl.NumberFormat):** The format.
+
+**`isNumber(value)`**
+
+Check for a finite number.
+
+**Parameters**
+
+- `value` (any): Value to check.
+
+**Returns (boolean):** True for a finite number.
 
 **`fixedUnit(measure, units)`**
 
@@ -4274,6 +4548,16 @@ null where the unit is chosen automatically.
 **`formatFixed(value, unit, locale)`**
 
 A value in a picked unit: "1,234.5 h", "12.345 km".
+
+**`pad(value)`**
+
+Pad a number below ten with a leading zero.
+
+**Parameters**
+
+- `value` (number): Number to pad.
+
+**Returns (string):** Two-digit number.
 
 **`formatDistance(mm, locale)`**
 
@@ -4289,6 +4573,27 @@ The unit is picked on the rounded value, so 999.6 mm reads 1.000 m.
 
 The two leading units of formatPrintTime's "dhms": 12d 08h, 4h 05m, 5m 09s.
 
+**`toolIndex(name)`**
+
+Return the index of a `toolN` heater name.
+
+**Parameters**
+
+- `name` (string): Heater name.
+
+**Returns (?number):** Tool index, or null for other heaters.
+
+**`hasHeater(heaters, name)`**
+
+Check whether a heater name is in a heater map.
+
+**Parameters**
+
+- `heaters` (Object): Heaters by name.
+- `name` (string): Heater name.
+
+**Returns (boolean):** True if the heater exists.
+
 **`parsePartKey(key)`**
 
 Part id and metric of a part counter ("part:3:extrusion"), else null.
@@ -4301,9 +4606,75 @@ Part metrics are times (seconds), distances (millimetres) or counts.
 
 Which display unit setting a part metric follows: extrusion has its own.
 
+**`headIndex(key, prefix)`**
+
+Return the tool head index of a per-head counter key.
+
+**Parameters**
+
+- `key` (string): Counter key.
+- `prefix` (string): Prefix of the per-head counter.
+
+**Returns (?number):** Head index, or null if the key does not match.
+
 **`extrusionIndex(key)`**
 
 The tool head of an extrusion counter: "extrusion" is the first one.
+
+**`toolChangesIndex(key)`**
+
+Return the tool head index of a tool changes counter key.
+
+**Parameters**
+
+- `key` (string): Counter key.
+
+**Returns (?number):** Head index, or null.
+
+**`extrusionKey(index)`**
+
+Return the extrusion counter key of a tool head.
+
+**Parameters**
+
+- `index` (number): Head index.
+
+**Returns (string):** Counter key.
+
+**`toolChangesKey(index)`**
+
+Return the tool changes counter key of a tool head.
+
+**Parameters**
+
+- `index` (number): Head index.
+
+**Returns (string):** Counter key.
+
+**`numbered(label, index, count)`**
+
+Append a 1-based number to a label when there are several heads.
+
+**Parameters**
+
+- `label` (string): Base label.
+- `index` (number): Head index.
+- `count` (number): Number of heads.
+
+**Returns (string):** Label, numbered if needed.
+
+**`headIndices(values, active, indexOf, minimum)`**
+
+Return the head indices to show: the active ones, else those with values.
+
+**Parameters**
+
+- `values` (Array): Per-head values.
+- `active` (?Array&lt;string&gt;): Active counter keys, or null for all.
+- `indexOf` (Function): Maps a counter key to a head index or null.
+- `minimum` (number): Number of heads shown at least.
+
+**Returns (Array&lt;number&gt;):** Head indices.
 
 **`fanToolCount(fans)`**
 
@@ -4313,13 +4684,128 @@ The number of tools the fans belong to.
 
 Names a fan of the printer setup; tool fans are numbered when there are several.
 
+**`motorIds(counters, active)`**
+
+Return the motor ids to show: the active ones, else those with travel.
+
+**Parameters**
+
+- `counters` (Object): Counter values.
+- `active` (?Array&lt;string&gt;): Active counter keys, or null for all.
+
+**Returns (Array&lt;string&gt;):** Motor ids.
+
 **`motorLabel(id, labels)`**
 
 Names a motor that drives several axes: "Motor A".
 
+**`fanList(counters, labels)`**
+
+Return the labelled fans plus fans that only appear in the counters.
+
+**Parameters**
+
+- `counters` (Object): Counter values.
+- `labels` (Object): Labels with a `fans` list.
+
+**Returns (Array&lt;Object&gt;):** Fans with id and label.
+
+**`filterList(counters, labels)`**
+
+Return the labelled air filters plus filters that only appear in the counters.
+
+**Parameters**
+
+- `counters` (Object): Counter values.
+- `labels` (Object): Labels with a `filters` list.
+
+**Returns (Array&lt;Object&gt;):** Air filters.
+
 **`filterLabel(entry, labels)`**
 
 Names an air filter: its name and, if given, its place.
+
+**`counterSpecs(counters, labels, active, withFans)`**
+
+Build the specs of all counters to show: key, label, kind and value getter.
+
+**Parameters**
+
+- `counters` (Object): Counter values.
+- `labels` (Object): Translated labels.
+- `active` (?Array&lt;string&gt;): Active counter keys, or null for all.
+- `withFans` (boolean): Whether to include the fans.
+
+**Returns (Array&lt;Object&gt;):** Counter specs.
+
+**`counted()`**
+
+Count every counter while no active list is given.
+
+**Returns (boolean):** Always true.
+
+**`counted(key)`**
+
+Check whether a counter is in the active list.
+
+**Parameters**
+
+- `key` (string): Counter key.
+
+**Returns (boolean):** True if the counter is active.
+
+**`heater(name)`**
+
+Return a getter for the on-time of a heater.
+
+**Parameters**
+
+- `name` (string): Heater name.
+
+**Returns (Function):** Getter that takes the counter values.
+
+**`field(name)`**
+
+Return a getter for a counter field.
+
+**Parameters**
+
+- `name` (string): Field name.
+
+**Returns (Function):** Getter that takes the counter values.
+
+**`formatCount(value, locale)`**
+
+Format a count without decimals.
+
+**Parameters**
+
+- `value` (number): Count; rounded down.
+- `[locale]` (string): Locale tag.
+
+**Returns (string):** Formatted count.
+
+**`specText(spec, value, options)`**
+
+Format a counter value according to its spec kind (count, time, length, ...).
+
+**Parameters**
+
+- `spec` (Object): Counter spec.
+- `value` (number): Counter value.
+- `options` (Object): Formatting options such as `locale` and units.
+
+**Returns (string):** Formatted value.
+
+**`filterFields(spec)`**
+
+Return the air filter fields of a counter spec for the UI.
+
+**Parameters**
+
+- `spec` (Object): Counter spec.
+
+**Returns (Object):** `filterId`, `manual` and `running`.
 
 **`counterRows(counters, options)`**
 
@@ -4338,6 +4824,20 @@ title, since when (the date, the full time as tooltip) and whether it can be res
 Every column has every field, as the bindings read them all. options holds the
 texts, sprintf and the date formatters (Unix timestamp -&gt; text).
 
+**`column(key, title, text, timestamp, resettable)`**
+
+Build a column of the counter table header.
+
+**Parameters**
+
+- `key` (string): Counter key.
+- `title` (string): Column title.
+- `text` (string): Detail text; may contain a `%(date)s` placeholder.
+- `timestamp` (?number): Date shown in the detail, if any.
+- `resettable` (boolean): Whether the counter can be reset.
+
+**Returns (Object):** Column data.
+
 **`counterKind(key)`**
 
 Trigger counters are times (seconds), distances (millimetres) or counts.
@@ -4346,10 +4846,32 @@ Trigger counters are times (seconds), distances (millimetres) or counts.
 
 Which display unit setting a counter follows: extrusion has its own.
 
+**`measureUnit(measure, units)`**
+
+Return the display factor and unit of a measure.
+
+**Parameters**
+
+- `measure` (string): Measure such as time or length.
+- `units` (Object): Unit preferences.
+
+**Returns ({factor: number, unit: string):** } Factor and unit.
+
 **`defaultTaskCounter(available)`**
 
 The counter a new task starts with: the power-on time, which stands still while
 the printer is off. None when it is not counted.
+
+**`taskUnit(key, units)`**
+
+Return the display factor and unit of a counter used by a task.
+
+**Parameters**
+
+- `key` (string): Counter key.
+- `units` (Object): Unit preferences.
+
+**Returns ({factor: number, unit: string):** } Factor and unit.
 
 **`counterLabel(key, labels, tools)`**
 
@@ -4394,6 +4916,31 @@ Unit shown in the task dialog for a counter.
 
 **Returns (string):** The picked unit, else `h` for times, `m` for distances, `×` for counts.
 
+**`formatAmount(value, unit, locale, roundDown)`**
+
+Format an amount with a unit: one decimal below 10, else none.
+
+**Parameters**
+
+- `value` (number): Amount.
+- `unit` (string): Unit suffix.
+- `[locale]` (string): Locale tag.
+- `roundDown` (boolean): Round down instead of to the nearest value.
+
+**Returns (string):** Formatted amount, or "-" if it is not a number.
+
+**`formatInterval(value, unit, locale)`**
+
+Format an interval as entered: up to two decimals, trailing zeros dropped.
+
+**Parameters**
+
+- `value` (number): Interval.
+- `unit` (string): Unit suffix.
+- `[locale]` (string): Locale tag.
+
+**Returns (string):** Formatted interval, or "-" if it is not a number.
+
 **`partText(measure, part, locale, units)`**
 
 "312 h / 500 h", "2.5 d / 180 d"; an unknown counter reads "- / 500 h". measure
@@ -4429,6 +4976,37 @@ Counts the tasks with a given status.
 - `status` (string): `ok`, `soon` or `due`.
 
 **Returns (number):** Number of tasks.
+
+**`isCompleted(task)`**
+
+Check whether a task is completed.
+
+**Parameters**
+
+- `task` (Object): Task.
+
+**Returns (boolean):** True if completed.
+
+**`alertStatus(task)`**
+
+Return the alert status of a task.
+
+**Parameters**
+
+- `task` (Object): Task.
+
+**Returns (?string):** "soon" or "due", or null if the task does not alert.
+
+**`byName(a, b)`**
+
+Compare two items by name, for sorting.
+
+**Parameters**
+
+- `a` (Object): First item.
+- `b` (Object): Second item.
+
+**Returns (number):** Sort order.
 
 **`pendingAlerts(tasks, lastSeen)`**
 
@@ -4478,6 +5056,27 @@ The parts of a dialog as the server takes them. Rows without name and part
 number are left out, as are rows not ticked as used; a quantity that is no
 number is sent as typed, so the server reports it.
 
+**`partSuggestions(field, tasks, entries, tracked)`**
+
+Collect distinct values of a part field from tasks, log entries and parts.
+
+**Parameters**
+
+- `field` (string): Part field such as name or ref.
+- `tasks` (Array): Tasks.
+- `entries` (Array): Log entries.
+- `tracked` (Array): Tracked parts.
+
+**Returns (Array&lt;string&gt;):** Suggestions.
+
+**`add(value)`**
+
+Add a value once, ignoring case and blanks.
+
+**Parameters**
+
+- `value` (any): Value to add.
+
 **`partNames(tasks, entries, tracked)`**
 
 Every part name of the tasks, the history and the tracked parts, sorted, for
@@ -4490,6 +5089,14 @@ Every part number or link, likewise.
 **`refForName(name, tasks, entries, tracked)`**
 
 The part number or link that goes with a part name, the latest one first.
+
+**`look(part)`**
+
+Take the reference of the first part whose name matches.
+
+**Parameters**
+
+- `part` (Object): Part to check.
 
 **`partTitle(part)`**
 
@@ -4526,6 +5133,17 @@ The installed parts of a part's kind, itself included.
 **`stockTitle(part, labels)`**
 
 "#3 Nozzle 0.4 (5 in stock)"; the pieces only when there are several.
+
+**`metricLabel(metric, labels)`**
+
+Return the label of a part metric.
+
+**Parameters**
+
+- `metric` (string): Metric key.
+- `labels` (Object): Labels with a `metrics` map.
+
+**Returns (string):** Label, or the key if there is none.
 
 **`placeToolCount(places)`**
 
@@ -4641,6 +5259,28 @@ Unix timestamps from the first shown day to the end of the last one.
 Entries by day key: log entries on the day they were done, open tasks on the
 day they fall due; a due task stays on today. Most urgent first.
 
+**`add(key, entry)`**
+
+Add an entry to a day.
+
+**Parameters**
+
+- `key` (string): Day key.
+- `entry` (Object): Schedule entry.
+
+**`perDayAmount(key, value, locale, units)`**
+
+Format a counter's average use per day; short times in minutes.
+
+**Parameters**
+
+- `key` (string): Counter key.
+- `value` (number): Use per day.
+- `[locale]` (string): Locale tag.
+- `units` (Object): Unit preferences.
+
+**Returns (string):** Formatted amount.
+
 **`rateText(rate, key, options)`**
 
 "Ø 1.6 h per day, last 30 days"; options.labels has the two templates.
@@ -4656,6 +5296,17 @@ Calendar days from today to the local day of a Unix timestamp.
 **`dateOnlyFormat(format)`**
 
 The date part of a moment date and time format: "YYYY-MM-DD HH:mm" -&gt; "YYYY-MM-DD".
+
+**`reportPercent(progress, locale)`**
+
+Format a progress fraction as whole percent.
+
+**Parameters**
+
+- `progress` (number): Progress from 0 to 1.
+- `[locale]` (string): Locale tag.
+
+**Returns (string):** Formatted percent, or "-".
 
 **`jobReportText(report, options)`**
 
@@ -4708,11 +5359,32 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (10)</summary>
+<summary>Members (23)</summary>
+
+**`identity(text)`**
+
+Return the text unchanged; fallback when no translation function is given.
+
+**Parameters**
+
+- `text` (string): Text.
+
+**Returns (string):** The same text.
 
 **`escapeHtml(text)`**
 
 Text for HTML: OctoPrint's confirmation dialog takes its message as HTML.
+
+**`fill(template, values)`**
+
+Fill `%(name)s` placeholders of a template with values.
+
+**Parameters**
+
+- `template` (string): Template text.
+- `values` (Object): Values by placeholder name.
+
+**Returns (string):** Filled text; unknown placeholders stay.
 
 **`safeUrl(url)`**
 
@@ -4722,6 +5394,16 @@ The link if it is a web or mail address, else null.
 
 The name of a kind; written out so the strings are extracted.
 
+**`kindIcon(kind)`**
+
+Return the Font Awesome icon class of a guide kind.
+
+**Parameters**
+
+- `kind` (string): Guide kind such as maintenance.
+
+**Returns (string):** Icon class.
+
 **`guideLinks(guides, ids, t)`**
 
 The guides of ids that exist and have a safe link, in the order of ids.
@@ -4729,6 +5411,16 @@ The guides of ids that exist and have a safe link, in the order of ids.
 **`guideUsage(guideId, tasks, parts)`**
 
 The tasks and parts that link to a guide: {tasks: [name], parts: [name]}.
+
+**`uses(item)`**
+
+Check whether a task or part links the guide.
+
+**Parameters**
+
+- `item` (Object): Task or part.
+
+**Returns (boolean):** True if it links the guide.
 
 **`guideRows(guides, tasks, parts, kind, t)`**
 
@@ -4755,6 +5447,77 @@ notes ({load(text, delta), read()} or null) and changed() (after a change).
 
 The links of a task or part (its guide ids).
 
+**`find(id)`**
+
+Return a guide by id.
+
+**Parameters**
+
+- `id` (number|string): Guide id.
+
+**Returns (?Object):** The guide, or null.
+
+**`apply(data)`**
+
+Take the guides from a server response.
+
+**Parameters**
+
+- `data` (Object): Response with the guides.
+
+**`load()`**
+
+Load the guides from the server.
+
+**Returns (Promise):** Resolves once the guides are applied.
+
+**`clear()`**
+
+Forget the loaded guides.
+
+**`request(promise, state, modal)`**
+
+Run a guide request: show saving state, apply the result, close the dialog.
+
+On failure the errors go to the dialog state, else to a notification.
+
+**Parameters**
+
+- `promise` (Promise): The API request.
+- `state` (?Object): Dialog state with `saving` and `errors`.
+- `modal` (?string): Dialog to close on success.
+
+**Returns (Promise):** The request.
+
+**`showEditor(row)`**
+
+Open the guide editor for a guide, or for a new guide.
+
+**Parameters**
+
+- `row` (?Object): Guide row, or null for a new guide.
+
+**`editorRequest()`**
+
+Build the request body from the guide editor.
+
+**Returns (Object):** Guide fields.
+
+**`saveEditor()`**
+
+Create or update the guide from the editor.
+
+**Returns (Promise):** The request.
+
+**`deleteGuide(row)`**
+
+Ask for confirmation, naming the tasks and parts that use it, and delete a
+guide.
+
+**Parameters**
+
+- `row` (Object): Guide row.
+
 </details>
 
 ### `octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-mqtt.js`
@@ -4768,7 +5531,7 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (9)</summary>
+<summary>Members (11)</summary>
 
 **`slugify(value)`**
 
@@ -4868,9 +5631,23 @@ Knockout adapter the shared tab template binds to.
 
 **Returns (Object):** Computed fields and `refresh()` for the template.
 
+**`setting(key)`**
+
+Return the value of an MQTT setting by its logical key.
+
+**Parameters**
+
+- `key` (string): Logical key, mapped to a setting name by `options.keys`.
+
+**Returns (any):** The setting observable, or null if it is missing.
+
 **`refresh()`**
 
 Load the MQTT status and the instance-name placeholder from the plugin.
+
+**`done()`**
+
+Clear the refreshing flag once the status request has finished.
 
 </details>
 
@@ -4884,7 +5661,7 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (7)</summary>
+<summary>Members (9)</summary>
 
 **`normalizeLinkUrl(url)`**
 
@@ -4898,6 +5675,16 @@ The stored editor document, or null if there is none or it is not valid.
 **`repairDeltaLinks(delta)`**
 
 Link addresses of a stored document, normalized: loading it skips the editor's check.
+
+**`escapeHtml(text)`**
+
+Escape text for use in HTML.
+
+**Parameters**
+
+- `text` (string): Text.
+
+**Returns (string):** Escaped text.
 
 **`displayHtml(text, html)`**
 
@@ -4914,6 +5701,16 @@ the same global, so the link check is patched on this editor's own registry.
 - `Quill` (Function): The Quill constructor.
 - `element` (Element): Element to turn into the editor.
 - `[bounds]` (Element): Element the link popup stays within.
+
+**`link.sanitize(url)`**
+
+Normalize a link URL, then run the original sanitizer on it.
+
+**Parameters**
+
+- `url` (string): Entered URL.
+
+**Returns (string):** Sanitized URL.
 
 **`load(editor, text, delta)`**
 
@@ -4936,11 +5733,32 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (19)</summary>
+<summary>Members (55)</summary>
+
+**`identity(text)`**
+
+Return the text unchanged; fallback when no translation function is given.
+
+**Parameters**
+
+- `text` (string): Text.
+
+**Returns (string):** The same text.
 
 **`escapeHtml(text)`**
 
 Text for HTML: OctoPrint's confirmation dialog takes its message as HTML.
+
+**`fill(template, values)`**
+
+Fill `%(name)s` placeholders of a template with values.
+
+**Parameters**
+
+- `template` (string): Template text.
+- `values` (Object): Values by placeholder name.
+
+**Returns (string):** Filled text; unknown placeholders stay.
 
 **`taskPartId(task, format)`**
 
@@ -4962,6 +5780,16 @@ A spare named like the old part comes first, else a new part.
 
 The part a newly installed one most likely replaces: same name, else none.
 
+**`isPlate(part)`**
+
+Check whether a part is a build plate.
+
+**Parameters**
+
+- `part` (Object): Part.
+
+**Returns (boolean):** True if the part has bed types.
+
 **`defaultPlace(part, places)`**
 
 Where a part goes first: its last place; a build plate on the bed.
@@ -4970,6 +5798,16 @@ Where a part goes first: its last place; a build plate on the bed.
 
 Where the next piece of a part goes: pieces at a tool head take the following
 heads, around to the first, that have none yet; others go where the first is.
+
+**`isToolHead(place)`**
+
+Check whether a place is a tool head (`toolN`).
+
+**Parameters**
+
+- `place` (string): Place key.
+
+**Returns (boolean):** True for a tool head.
 
 **`splitBedTypes(bedTypes, known)`**
 
@@ -4993,9 +5831,57 @@ confirm({title, message, proceed, onproceed}),
 modal(name, "show"|"hide"), notes ({load(text, delta), read()} or null) and
 changed() (after every change, to reload the tasks).
 
+**`labels()`**
+
+Return the translated labels.
+
+**Returns (Object):** Labels.
+
+**`currency()`**
+
+Return the configured currency, or an empty string.
+
+**Returns (string):** Currency.
+
+**`placeText(place)`**
+
+Return the display label of a place.
+
+**Parameters**
+
+- `place` (string): Place key.
+
+**Returns (string):** Label.
+
+**`toggleGroup(row)`**
+
+Open or close a group of parts in the table.
+
+**Parameters**
+
+- `row` (Object): Group row.
+
 **`installFromGroup(row)`**
 
 Installs a piece of the oldest entry of a group.
+
+**`isExpanded(row)`**
+
+Check whether a part's history is shown.
+
+**Parameters**
+
+- `row` (Object): Part row.
+
+**Returns (boolean):** True if expanded.
+
+**`toggleHistory(row)`**
+
+Show or hide a part's history.
+
+**Parameters**
+
+- `row` (Object): Part row.
 
 **`historyFor(row)`**
 
@@ -5005,14 +5891,174 @@ property **`names`**
 
 The parts as the format labels name them: {id, name}.
 
+**`find(id)`**
+
+Return a part by id.
+
+**Parameters**
+
+- `id` (number|string): Part id.
+
+**Returns (?Object):** The part, or null.
+
+**`apply(data)`**
+
+Take parts, places and known bed types from a server response.
+
+**Parameters**
+
+- `data` (Object): Response with the parts.
+
+**`applyLive(metrics)`**
+
+Take the live metrics of the installed parts.
+
+**Parameters**
+
+- `metrics` (Object): Metrics by part.
+
+**`load()`**
+
+Load the parts from the server.
+
+**Returns (Promise):** Resolves once the parts are applied.
+
+**`clear()`**
+
+Forget the loaded parts and live metrics.
+
+**`request(promise, state, modal)`**
+
+Run a part request: show saving state, apply the result, close the dialog.
+
+On failure the errors go to the dialog state, else to a notification.
+
+**Parameters**
+
+- `promise` (Promise): The API request.
+- `state` (?Object): Dialog state with `saving` and `errors`.
+- `modal` (?string): Dialog to close on success.
+
+**Returns (Promise):** The request.
+
+**`piecesWanted()`**
+
+Return the number of pieces entered in the editor, if it is in range.
+
+**Returns (?number):** Pieces, or null if invalid.
+
+**`fillPlaces(restart)`**
+
+Offer one place for each further piece; picked ones stay unless `restart`.
+
+**Parameters**
+
+- `restart` (boolean): Start the list over.
+
+**`showSpares(part)`**
+
+Show the number of spares of a part's kind in the editor.
+
+The field is locked when the spares are spread over several entries.
+
+**Parameters**
+
+- `part` (Object): Part.
+
+**`showEditor(row)`**
+
+Open the part editor for a part, or for a new part.
+
+**Parameters**
+
+- `row` (?Object): Part row, or null for a new part.
+
 **`showCopy(row)`**
 
 A new part that starts with the data of another one; what that one counted
 and when it was bought stay behind.
 
+**`openEditor(part, copy)`**
+
+Fill the part editor and open it.
+
+**Parameters**
+
+- `part` (?Object): Part to edit or copy, or null for a new part.
+- `copy` (boolean): Create a copy instead of editing.
+
+**`showLife(part)`**
+
+Show a part's lifetime in the editor: its own, else the one of its task.
+
+**Parameters**
+
+- `part` (?Object): Part.
+
+**`lifeRequest()`**
+
+Return the lifetime fields to send; an unchanged value is sent as loaded.
+
+**Returns (Object):** `lifetime` and `lifetimeMetric`.
+
 **`suggestRef()`**
 
 Typing a known name fills in its part number, if none is given yet.
+
+**`editorRequest()`**
+
+Build the request body from the part editor.
+
+**Returns (Object):** Part fields.
+
+**`countRequest(text)`**
+
+Return a whole number as number, anything else as text for the server to
+reject.
+
+**Parameters**
+
+- `text` (string): Entered text.
+
+**Returns (number|string):** Value to send.
+
+**`moneyRequest(text)`**
+
+Return a parsed price, or the text if it cannot be parsed.
+
+**Parameters**
+
+- `text` (string): Entered text.
+
+**Returns (?number|string):** Value to send.
+
+**`hasBadDate(state, modal)`**
+
+Show a date error in the dialog, if there is one.
+
+**Parameters**
+
+- `state` (Object): Dialog state.
+- `modal` (string): Dialog id.
+
+**Returns (boolean):** True if a date is invalid.
+
+**`saveEditor()`**
+
+Save the part from the editor.
+
+**Returns (?Promise):** The request, or null if the input is invalid.
+
+**`openInstall(partId, place, replaces, pickPart)`**
+
+Fill the install dialog and open it.
+
+**Parameters**
+
+- `partId` (?number): Part to install.
+- `place` (string): Place to install it at.
+- `replaces` (?Object): Part it replaces, if any.
+- `pickPart` (boolean): Whether the user picks the part.
 
 **`showInstall(row)`**
 
@@ -5021,6 +6067,60 @@ Installs a stocked part, or moves an installed one.
 **`showReplace(row)`**
 
 Replaces an installed part with a spare from stock.
+
+**`installRequest()`**
+
+Build the request body from the install dialog.
+
+**Returns (Object):** Install fields.
+
+**`saveInstall()`**
+
+Install the part from the install dialog.
+
+**Returns (?Promise):** The request, or null if the input is invalid.
+
+**`showRemove(row)`**
+
+Open the remove dialog for a part.
+
+**Parameters**
+
+- `row` (Object): Part row.
+
+**`saveRemove()`**
+
+Remove the part as chosen in the remove dialog.
+
+**Returns (Promise):** The request.
+
+**`retire(row)`**
+
+Retire a part.
+
+**Parameters**
+
+- `row` (Object): Part row.
+
+**Returns (Promise):** The request.
+
+**`restock(row)`**
+
+Put a part back into stock.
+
+**Parameters**
+
+- `row` (Object): Part row.
+
+**Returns (Promise):** The request.
+
+**`deletePart(row)`**
+
+Ask for confirmation and delete a part.
+
+**Parameters**
+
+- `row` (Object): Part row.
 
 </details>
 
@@ -5034,7 +6134,17 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (28)</summary>
+<summary>Members (49)</summary>
+
+**`identity(text)`**
+
+Return the text unchanged; fallback when no translation function is given.
+
+**Parameters**
+
+- `text` (string): Text.
+
+**Returns (string):** The same text.
 
 **`fill(template, values)`**
 
@@ -5047,6 +6157,36 @@ Fills "%(name)s" and "%(name)d" placeholders.
 
 **Returns (string):** Filled text.
 
+**`unwrap(value)`**
+
+Return the value of an observable, or the value itself.
+
+**Parameters**
+
+- `value` (any): Observable or plain value.
+
+**Returns (any):** The value.
+
+**`valueLabels(t)`**
+
+Return the translated labels of the setup property values.
+
+**Parameters**
+
+- `t` (Function): Translation function.
+
+**Returns (Object):** Labels by property and value.
+
+**`propertyTitles(t)`**
+
+Return the translated titles of the setup properties.
+
+**Parameters**
+
+- `t` (Function): Translation function.
+
+**Returns (Object):** Titles by property.
+
 **`effectiveValue(detected, override)`**
 
 The value in use: the one set here, else the detected one (null if unknown).
@@ -5057,6 +6197,30 @@ The value in use: the one set here, else the detected one (null if unknown).
 - `override` (string): Setting, `auto` for the detected value.
 
 **Returns ({value: any, manual: boolean):** } Value in use and whether it was set here.
+
+**`sourceText(source, data, t)`**
+
+Return the display text of where a setup value came from.
+
+**Parameters**
+
+- `source` (string): Source such as profile, printer, plugin or manual.
+- `data` (Object): Setup data, for the connector name.
+- `t` (Function): Translation function.
+
+**Returns (string):** Source text.
+
+**`detectedText(name, detected, labels)`**
+
+Return the display text of a detected property value, with its detail.
+
+**Parameters**
+
+- `name` (string): Property name.
+- `detected` (?Object): Detected value and detail.
+- `labels` (Object): Value labels.
+
+**Returns (?string):** Text, or null if nothing was detected.
 
 **`chamberChoiceText(value, heaters, t)`**
 
@@ -5069,6 +6233,16 @@ The text of a chamber heater choice.
 - `t` (Function): gettext.
 
 **Returns (string):** Text.
+
+**`chamberPart(data)`**
+
+Return the chamber entry of the setup parts.
+
+**Parameters**
+
+- `data` (Object): Setup data.
+
+**Returns (?Object):** The chamber part, or null.
 
 **`chamberRow(data, t)`**
 
@@ -5121,6 +6295,28 @@ from the printer profile (one for a shared nozzle); Klipper and Bambu confirm it
 
 The rows the printer profile decides: tool heads and heated bed.
 
+**`isSwitchedOn(counter, disabled, enabled)`**
+
+Check whether a counter is on, given the user's switches and its default.
+
+**Parameters**
+
+- `counter` (Object): Counter.
+- `disabled` (Array&lt;string&gt;): Keys switched off.
+- `enabled` (Array&lt;string&gt;): Keys switched on.
+
+**Returns (boolean):** True if the counter counts.
+
+**`sourceLabels(t)`**
+
+Return the translated labels of the counter sources.
+
+**Parameters**
+
+- `t` (Function): Translation function.
+
+**Returns (Object):** Labels by source.
+
 **`filterSourceText(filter, t, counterLabel)`**
 
 What an air filter runs on, as told under its counter.
@@ -5132,6 +6328,18 @@ What an air filter runs on, as told under its counter.
 - `counterLabel` (function(string): string): Names a counter key.
 
 **Returns (string):** Text.
+
+**`counterRow(counter, state, options)`**
+
+Build the table row of a counter: state, notes and switch.
+
+**Parameters**
+
+- `counter` (Object): Counter.
+- `state` (Object): Disabled and enabled counter keys.
+- `options` (Object): Translation and label options.
+
+**Returns (Object):** Row.
 
 **`partRows(data, state, options)`**
 
@@ -5145,6 +6353,48 @@ parts the properties add.
 - `options` (Object): `t` (gettext) and `counterLabel`.
 
 **Returns (Object[]):** Rows.
+
+**`effective(name)`**
+
+Return the effective value of a property: the override, else the detected one.
+
+**Parameters**
+
+- `name` (string): Property name.
+
+**Returns (Object):** Effective value.
+
+**`sourceOf(name, value)`**
+
+Return the source text of a property's effective value.
+
+**Parameters**
+
+- `name` (string): Property name.
+- `value` (Object): Effective value.
+
+**Returns (string):** Source text.
+
+**`detailOf(name, value)`**
+
+Return the detail of a property's effective value, if it was detected.
+
+**Parameters**
+
+- `name` (string): Property name.
+- `value` (Object): Effective value.
+
+**Returns (string):** Detail.
+
+**`partRow(part)`**
+
+Build the table row of a setup part.
+
+**Parameters**
+
+- `part` (Object): Setup part.
+
+**Returns (Object):** Row.
 
 **`suggestionRows(data, options)`**
 
@@ -5265,6 +6515,25 @@ The knockout side of the tab.
 
 **Returns (Object):** Observables and actions bound by the settings tab.
 
+**`setting(name)`**
+
+Return a plugin setting observable.
+
+**Parameters**
+
+- `name` (string): Setting name.
+
+**Returns (?Function):** The observable, or null.
+
+**`writeOverride(name, value)`**
+
+Store a setup override in the settings.
+
+**Parameters**
+
+- `name` (string): Property name.
+- `value` (any): Override value.
+
 **`setCounter(key, on, defaultOn)`**
 
 A counter on by default is kept in disabledCounters while off, one off by
@@ -5275,6 +6544,14 @@ default in enabledCounters while on.
 - `key` (string): Counter key.
 - `on` (boolean): Switched on.
 - `defaultOn` (boolean): Whether the counter is on by default.
+
+**`openEditor(values)`**
+
+Fill the air filter editor and open it.
+
+**Parameters**
+
+- `values` (Object): Filter values; without id for a new filter.
 
 **`addFilter(row)`**
 
@@ -5292,6 +6569,21 @@ Opens the editor for a filter of the parts table.
 
 - `counter` (Object): Counter row with its filter.
 
+**`cancelFilter()`**
+
+Close the air filter editor without saving.
+
+**`requestFailed(jqXHR, fallback)`**
+
+Return the error messages of a failed request.
+
+**Parameters**
+
+- `jqXHR` (Object): Failed request.
+- `fallback` (string): Message used when the response has none.
+
+**Returns (Array&lt;string&gt;):** Error messages.
+
 **`saveFilter()`**
 
 Stores the filter of the editor; a new one also adds its replacement task.
@@ -5303,6 +6595,18 @@ Asks, then deletes a filter with its run time.
 **Parameters**
 
 - `counter` (Object): Counter row with its filter.
+
+**`proceed()`**
+
+Delete the filter after confirmation and apply the response.
+
+**`load(request)`**
+
+Run a setup request and show its result.
+
+**Parameters**
+
+- `request` (?Function): Function returning the request promise.
 
 **`refresh()`**
 
@@ -5332,7 +6636,36 @@ Navbar menu, Maintenance tab, dialogs, alerts and popup.
 - `parameters` (Array): settingsViewModel, loginStateViewModel, printerStateViewModel and filesViewModel.
 
 <details>
-<summary>Members (51)</summary>
+<summary>Members (113)</summary>
+
+**`_pluginSettings()`**
+
+Return this plugin's settings view model.
+
+**Returns (?Object):** Plugin settings, or null before they are loaded.
+
+**`_setting(name, fallback)`**
+
+Return a plugin setting value.
+
+**Parameters**
+
+- `name` (string): Setting name.
+- `fallback` (any): Value used when the setting is missing or empty.
+
+**Returns (any):** The value.
+
+**`_locale()`**
+
+Return OctoPrint's UI locale, if set.
+
+**Returns (string|undefined):** Locale tag.
+
+**`units()`**
+
+Return the unit preferences from the settings.
+
+**Returns (Object):** Units by measure.
 
 **`resetTrip(column)`**
 
@@ -5350,6 +6683,40 @@ Switches an air filter run by hand (permission Manage maintenance).
 
 - `row` (Object): Counter row of the filter.
 
+**`filterSwitchTitle(row)`**
+
+Return the tooltip of an air filter's switch.
+
+**Parameters**
+
+- `row` (Object): Counter row of the filter.
+
+**Returns (string):** Tooltip.
+
+**`_applyDatabase(database)`**
+
+Take the database status from a server response or push.
+
+**Parameters**
+
+- `[database]` (Object): Database status; ignored when undefined.
+
+**`_showCopyResult(result)`**
+
+Show the result of a database copy once per copy.
+
+**Parameters**
+
+- `result` (?Object): Copy result with its time.
+
+**`_applyMaintenanceMode(mode)`**
+
+Take a maintenance mode state from the server.
+
+**Parameters**
+
+- `mode` (?Object): Mode with \`active\`, since and user.
+
 **`setMaintenanceMode(on, unload)`**
 
 Switches the maintenance mode (permission Manage maintenance).
@@ -5365,6 +6732,19 @@ Switches the maintenance mode (permission Manage maintenance).
 
 Why a job keeps the maintenance mode off; escaped.
 
+**`_showJobLoadedDialog(job, unloadTried)`**
+
+Explain that the maintenance mode stays off while a job is loaded.
+
+**Parameters**
+
+- `job` (Object): The loaded job.
+- `unloadTried` (boolean): Whether unloading the job was already tried.
+
+**`toggleMaintenanceMode()`**
+
+Switch the maintenance mode on or off, if the user may manage it.
+
 **`_guardPrintButtons(printerState, files)`**
 
 Greys out OctoPrint's load and print buttons while the maintenance mode is on.
@@ -5376,6 +6756,30 @@ onBeforePrintStart dialog could otherwise come first and hide ours.
 - `printerState` (Object): OctoPrint's printerStateViewModel.
 - `files` (Object): OctoPrint's filesViewModel.
 
+**`_loadHistoryPageSize()`**
+
+Return the history page size stored in the browser, or the default.
+
+**Returns (number):** Page size.
+
+**`_storeHistoryPageSize(size)`**
+
+Store the history page size in the browser.
+
+**Parameters**
+
+- `size` (number): Page size.
+
+**`_refForName(name)`**
+
+Return the part reference last used for a part name.
+
+**Parameters**
+
+- `name` (string): Part name.
+
+**Returns (string):** Reference, or an empty string.
+
 **`formatSince(timestamp)`**
 
 Date and time of a Unix timestamp, `-` without one.
@@ -5385,6 +6789,14 @@ Date and time of a Unix timestamp, `-` without one.
 - `timestamp` (?number): Unix timestamp.
 
 **Returns (string):** Text.
+
+**`_applyTasks(data)`**
+
+Take tasks and available counters from a server response.
+
+**Parameters**
+
+- `data` (Object): Response with the tasks.
 
 **`loadTasks()`**
 
@@ -5401,6 +6813,17 @@ end day included; null where a date is missing.
 
 **Returns ({from: ?number, to: ?number):** } Span.
 
+**`day(text, next)`**
+
+Return local midnight of a date input value as Unix timestamp.
+
+**Parameters**
+
+- `text` (string): Date as YYYY-MM-DD.
+- `next` (boolean): Use the following day.
+
+**Returns (?number):** Timestamp, or null for no valid date.
+
 **`_historyFilter()`**
 
 The filter of the history as the server takes it.
@@ -5408,6 +6831,22 @@ The filter of the history as the server takes it.
 **`loadHistoryPage()`**
 
 Loads the history page at historyOffset with the current filter.
+
+**`_historyFilterChanged()`**
+
+Go back to the first history page and reload it.
+
+**`historyPrevious()`**
+
+Show the previous history page.
+
+**`historyNext()`**
+
+Show the next history page.
+
+**`resetHistoryFilter()`**
+
+Clear the history filter.
 
 **`_historyFilterText()`**
 
@@ -5421,6 +6860,16 @@ Downloads the filtered history (all pages) as a CSV, XLSX or PDF file.
 
 - `fileFormat` (string): "csv", "xlsx" or "pdf".
 
+**`_errorMessages(jqXHR)`**
+
+Return the error messages of a failed request.
+
+**Parameters**
+
+- `jqXHR` (Object): Failed request.
+
+**Returns (Array&lt;string&gt;):** Error messages.
+
 **`_dateError(dialog)`**
 
 Names the first shown date field of a dialog without a usable day, or "".
@@ -5428,6 +6877,16 @@ Names the first shown date field of a dialog without a usable day, or "".
 **`guideLinks(ids)`**
 
 The guide links of a task, a part or an alert entry's task.
+
+**`_guideLinksHtml(taskId)`**
+
+Return the HTML links to the guides of a task.
+
+**Parameters**
+
+- `taskId` (number): Task id.
+
+**Returns (string):** HTML.
 
 **`partRow(part)`**
 
@@ -5442,6 +6901,16 @@ One row of a part list; every row has every bound field.
 **`partValues(rows)`**
 
 The plain values of part rows, as format.cleanParts takes them.
+
+**`numberOrNull(value)`**
+
+Parse an entered number; a comma counts as decimal point.
+
+**Parameters**
+
+- `value` (any): Entered value.
+
+**Returns (?number|string):** Number, null if empty, else the text as typed.
 
 **`showTaskDialog(task)`**
 
@@ -5491,6 +6960,15 @@ Asks, then deletes a task; its history stays.
 
 - `row` (Object): Task row.
 
+**`_notifyError(jqXHR, title)`**
+
+Show a notification with the errors of a failed request.
+
+**Parameters**
+
+- `jqXHR` (Object): Failed request.
+- `[title]` (string): Notification title.
+
 **`showDoneDialog(row)`**
 
 Opens the done dialog with today's date.
@@ -5515,9 +6993,105 @@ Removes a part row the user added to the done dialog.
 
 Marks the task of the done dialog as done.
 
+**`_dateText(timestamp)`**
+
+Format a timestamp with the configured date format.
+
+**Parameters**
+
+- `timestamp` (?number): Unix timestamp.
+
+**Returns (string):** Date, or "-".
+
+**`_relativeDay(timestamp)`**
+
+Return a timestamp as today, tomorrow, yesterday or a date.
+
+**Parameters**
+
+- `timestamp` (number): Unix timestamp.
+
+**Returns (string):** Day text.
+
+**`_dueText(task)`**
+
+Return when a task falls due, as text.
+
+**Parameters**
+
+- `task` (Object): Task with its state and forecast.
+
+**Returns (string):** Due text.
+
+**`_scheduleChip(entry)`**
+
+Build a chip of the schedule calendar.
+
+**Parameters**
+
+- `entry` (Object): Schedule entry: a done log entry or an open task.
+
+**Returns (Object):** Chip data.
+
+**`_scheduleShown()`**
+
+Check whether the schedule tab is visible.
+
+**Returns (boolean):** True if shown.
+
 **`loadSchedule()`**
 
 Loads the done entries and open tasks of the shown month.
+
+**`self.schedule.move(months)`**
+
+Move the schedule by a number of months.
+
+**Parameters**
+
+- `months` (number): Months to move; negative goes back.
+
+**`self.schedule.previous()`**
+
+Show the previous month.
+
+**`self.schedule.next()`**
+
+Show the next month.
+
+**`self.schedule.goToday()`**
+
+Show the current month.
+
+**`_reloadScheduleIfShown()`**
+
+Reload the schedule if it is visible.
+
+**`_formatOptions()`**
+
+Return the options for formatting counter values.
+
+**Returns (Object):** Labels, locale and units.
+
+**`_taskDetail(task)`**
+
+Build the detail of an open task for the schedule dialog.
+
+**Parameters**
+
+- `task` (Object): Task.
+
+**Returns (Object):** Detail data.
+
+**`_doneDetail(entry)`**
+
+Build the detail of a done log entry for the schedule dialog.
+
+**Parameters**
+
+- `entry` (Object): Log entry.
+
+**Returns (Object):** Detail data.
 
 **`showScheduleDetail(chip)`**
 
@@ -5526,6 +7100,14 @@ Opens the details of a schedule entry.
 **Parameters**
 
 - `chip` (Object): Schedule entry as bound in the calendar.
+
+**`_afterScheduleDialog(action)`**
+
+Close the schedule dialog, then run an action.
+
+**Parameters**
+
+- `action` (Function): Runs once the dialog is hidden.
 
 **`scheduleDone()`**
 
@@ -5551,6 +7133,56 @@ Shows the task list of the Maintenance tab.
 
 Shows the parts of the Maintenance tab.
 
+**`loadBuildPlate()`**
+
+Load the build plate state from the server.
+
+**`_closePlateNotice()`**
+
+Close the build plate notification, if open.
+
+**`_plateTitle(plate)`**
+
+Return the display title of a build plate.
+
+**Parameters**
+
+- `plate` (?Object): Plate.
+
+**Returns (string):** Title.
+
+**`_plateMismatchHtml(mismatch)`**
+
+Return the HTML of a build plate mismatch warning.
+
+**Parameters**
+
+- `mismatch` (Object): What the print asks for.
+
+**Returns (string):** HTML.
+
+**`_applyBuildPlate(plate)`**
+
+Take the build plate state and show or close the mismatch warning.
+
+**Parameters**
+
+- `plate` (?Object): Build plate state.
+
+**`_showPlateSwap(swap)`**
+
+Show which build plates were swapped.
+
+**Parameters**
+
+- `swap` (Object): Plates taken out and put in.
+
+**`_historyShown()`**
+
+Check whether the history tab is visible.
+
+**Returns (boolean):** True if shown.
+
 **`showPopup()`**
 
 Shows the counter popup in the lower right corner.
@@ -5562,6 +7194,97 @@ Removes the counter popup.
 **`applyPopupSetting()`**
 
 Shows or hides the popup as the setting and the login say.
+
+**`_alertsOn()`**
+
+Check whether due task alerts are on for the logged-in user.
+
+**Returns (boolean):** True if alerts are shown.
+
+**`_loadAlertsSeen()`**
+
+Return the alerts already seen, as stored in the browser.
+
+**Returns (Object):** Seen alerts.
+
+**`_storeAlertsSeen(value)`**
+
+Store the alerts already seen in the browser.
+
+**Parameters**
+
+- `value` (Object): Seen alerts.
+
+**`_alertListHtml(summary)`**
+
+Return the HTML list of the alert entries.
+
+**Parameters**
+
+- `summary` (Object): Alert entries.
+
+**Returns (string):** HTML.
+
+**`item(entry, css, icon, text)`**
+
+Return one alert list item.
+
+**Parameters**
+
+- `entry` (Object): Alert entry.
+- `css` (string): CSS class.
+- `icon` (string): Icon class.
+- `text` (string): Item text.
+
+**Returns (string):** HTML.
+
+**`_noticeButtons()`**
+
+Return the buttons of the alert notification.
+
+**Returns (Object):** PNotify confirm options.
+
+**`_renderAlertNotice()`**
+
+Show, update or close the alert notification for the current entries.
+
+**`_alertNoticeClosed(markSeen)`**
+
+Clean up after the alert notification closed.
+
+**Parameters**
+
+- `markSeen` (boolean): Mark the shown alerts as seen.
+
+**`_closeAlertNotice(markSeen)`**
+
+Close the alert notification.
+
+**Parameters**
+
+- `markSeen` (boolean): Mark the shown alerts as seen.
+
+**`_showAlerts(entries)`**
+
+Add alert entries and show the notification, if alerts are on.
+
+**Parameters**
+
+- `entries` (Array&lt;Object&gt;): New alert entries.
+
+**`_catchUpAlerts()`**
+
+Show the alerts of due tasks not seen yet, if alerts are on.
+
+**`_dueListHtml(tasks)`**
+
+Return the HTML list of due tasks.
+
+**Parameters**
+
+- `tasks` (Array&lt;Object&gt;): Due tasks.
+
+**Returns (string):** HTML.
 
 **`onBeforePrintStart(callback)`**
 
@@ -5583,6 +7306,32 @@ before a print start are not skipped.
 
 **Returns ((boolean|undefined)):** false while the maintenance mode is on.
 
+**`_showMaintenanceStartDialog(callback)`**
+
+Ask before starting a print while the maintenance mode is on.
+
+**Parameters**
+
+- `callback` (Function): Starts the print when confirmed.
+
+**`_askAboutDueTasks(callback)`**
+
+Ask before starting a print while maintenance tasks are due.
+
+**Parameters**
+
+- `callback` (Function): Starts the print when confirmed.
+
+**Returns (boolean|undefined):** False to hold the print start, else undefined.
+
+**`_showPrintStartWarning(warning)`**
+
+Show the due tasks the server reported at a print start.
+
+**Parameters**
+
+- `warning` (Object): Warning data.
+
 **`onBeforeBinding()`**
 
 Follows the popup and week start settings once they are loaded.
@@ -5591,10 +7340,28 @@ property **`noteHtml`**
 
 HTML of a note for the history table.
 
+**`_createNoteEditors()`**
+
+Create the Quill note editors, if Quill is loaded.
+
+**`create(id)`**
+
+Create a note editor in an element.
+
+**Parameters**
+
+- `id` (string): Element id.
+
+**Returns (Object):** Editor.
+
 **`onAfterBinding()`**
 
 Bootstrap modals inside the tab pane would sit in its stacking context;
 moved nodes keep their bindings.
+
+**`_loadAll()`**
+
+Load counters, tasks and all other data from the server.
 
 **`onStartupComplete()`**
 
@@ -5641,7 +7408,17 @@ The settings dialog: its panes bind settings.plugins.&lt;id&gt;.*, the MQTT tab 
 - `parameters` (Array): settingsViewModel.
 
 <details>
-<summary>Members (4)</summary>
+<summary>Members (6)</summary>
+
+**`blueprint(path)`**
+
+Return the full URL of a plugin blueprint route.
+
+**Parameters**
+
+- `path` (string): Route path.
+
+**Returns (string):** URL.
 
 **`request(jqXHR)`**
 
@@ -5650,6 +7427,15 @@ A jQuery request as a promise; a failure carries the server's message.
 **`downloadDump()`**
 
 Saves the SQL dump of the external database as a file.
+
+**`onDataUpdaterPluginMessage(plugin, data)`**
+
+Handle a plugin message: apply pushed counters, tasks, status and alerts.
+
+**Parameters**
+
+- `plugin` (string): Plugin identifier.
+- `data` (Object): Message payload.
 
 **`onBeforeBinding()`**
 
