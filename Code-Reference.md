@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`baa537e`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/baa537e73a4906ebf49a2a1e9c87e22f6ed33339)
+> Generated from the Python docstrings and JSDoc comments at commit [`348f36f`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/348f36f0feadc0abeaae017a14c731b138e7ef6a)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.GuideModel`](#octoprint_maintenancemanagerproplusmodelsguidemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.InstanceModel`](#octoprint_maintenancemanagerproplusmodelsinstancemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PartModel`](#octoprint_maintenancemanagerproplusmodelspartmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.BuildPlateService`](#octoprint_maintenancemanagerproplusservicesbuildplateservice) · [`octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`](#octoprint_maintenancemanagerproplusserviceschamberheaterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.GuideService`](#octoprint_maintenancemanagerproplusservicesguideservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PartService`](#octoprint_maintenancemanagerproplusservicespartservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.utils.buildplate`](#octoprint_maintenancemanagerproplusutilsbuildplate) · [`octoprint_MaintenanceManagerProPlus.utils.dbbackend`](#octoprint_maintenancemanagerproplusutilsdbbackend) · [`octoprint_MaintenanceManagerProPlus.utils.dbcopy`](#octoprint_maintenancemanagerproplusutilsdbcopy) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.guides`](#octoprint_maintenancemanagerproplusutilsguides) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.logexport`](#octoprint_maintenancemanagerproplusutilslogexport) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.parts`](#octoprint_maintenancemanagerproplusutilsparts) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.slicerplate`](#octoprint_maintenancemanagerproplusutilsslicerplate) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
@@ -76,7 +76,8 @@ _No docstring._
 
 **`loadCounters()`**
 
-Returns the counters stored for this instance, or None if there are none yet.
+Returns the counters stored for this instance, or None if there are none
+yet.
 
 **`saveCounters(values)`**
 
@@ -132,7 +133,8 @@ The air filters of this instance, oldest first.
 
 **`createFilter(fields)`**
 
-Stores a new air filter; its run time starts at zero. Returns it with its id.
+Stores a new air filter; its run time starts at zero. Returns it with its
+id.
 
 **`updateFilter(filterId, fields, forgetBase=False)`**
 
@@ -275,7 +277,8 @@ _No docstring._
 
 **`copyFromLocal(sourceName=None, checkpoint=None)`**
 
-Copies this instance's rows from the local SQLite file into the external database.
+Copies this instance's rows from the local SQLite file into the external
+database.
 
 Runs at start, before anything is loaded. Returns (maps, counts), see
 utils/dbcopy.py; raises when there is nothing to copy or the target already
@@ -330,7 +333,8 @@ Every fan of the printer setup (id, role, tool, assumed), for the labels.
 
 **`filterInfo()`**
 
-Every air filter (id, name, place, source, ref, manual, running), for the UI.
+Every air filter (id, name, place, source, ref, manual, running), for the
+UI.
 
 **`partInfo(counters=None)`**
 
@@ -375,7 +379,8 @@ chamber heater read by the plugin itself on.
 
 **`set_filter_manual(filterId, on)`**
 
-Switches an air filter run by hand, as asked via MQTT; False if it cannot be.
+Switches an air filter run by hand, as asked via MQTT; False if it cannot
+be.
 
 **`maintenanceModeInfo()`**
 
@@ -530,7 +535,8 @@ The job (None before the first print) and the trips, by key.
 
 _staticmethod_ **`taskPayload(task)`**
 
-A task for the UI, with its due state when it has one; dates as Unix timestamps.
+A task for the UI, with its due state when it has one; dates as Unix
+timestamps.
 
 _staticmethod_ **`alertPayload(alert)`**
 
@@ -879,7 +885,8 @@ Whether the printer of one instance is being serviced, since when and by whom.
 
 Bases: `BaseModel`
 
-A maintenance task of one instance, due on a counter interval, a day interval or both.
+A maintenance task of one instance, due on a counter interval, a day interval or
+both.
 
 ### `octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`
 
@@ -987,7 +994,8 @@ _No docstring._
 
 **`info()`**
 
-The filters for the UI and MQTT: id, name, place, source, ref, manual, running.
+The filters for the UI and MQTT: id, name, place, source, ref, manual,
+running.
 
 **`sourceFanIds()`**
 
@@ -1159,7 +1167,8 @@ _No docstring._
 
 **`state()`**
 
-Whether the chamber heater read here is on; None when unknown or not read here.
+Whether the chamber heater read here is on; None when unknown or not read
+here.
 
 **`tick()`**
 
@@ -1198,11 +1207,13 @@ _No docstring._
 
 **`noteGCode(line)`**
 
-Takes a G-code line sent to a serial printer; M106/M107 change a fan at once.
+Takes a G-code line sent to a serial printer; M106/M107 change a fan at
+once.
 
 **`noteFans(speeds)`**
 
-Takes speeds of M106 fans by id, sent or read in the file the printer prints.
+Takes speeds of M106 fans by id, sent or read in the file the printer
+prints.
 
 **`noteTemperatures(data)`**
 
@@ -1805,7 +1816,8 @@ A part counter counts from the part's installation.
 
 **`update(taskId, data)`**
 
-Changes a task; a new counter starts counting from now, the rest keeps its reference.
+Changes a task; a new counter starts counting from now, the rest keeps its
+reference.
 
 **`delete(taskId)`**
 
@@ -1865,7 +1877,8 @@ _No docstring._
 
 Bases: `RuntimeError`
 
-The stored counters could not be read, so nothing is written until the next start.
+The stored counters could not be read, so nothing is written until the next
+start.
 
 #### class `TrackingService`
 
@@ -1968,7 +1981,8 @@ chamber out (see PrinterSetupService.countedHeaters).
 
 **`processFanSpeeds(speeds)`**
 
-Takes the speeds of the counted fans (id -&gt; 0..1); fans count printing or not.
+Takes the speeds of the counted fans (id -&gt; 0..1); fans count printing or
+not.
 
 **`processFilterStates(on, readings=None)`**
 
@@ -2252,7 +2266,8 @@ An update without fans, as sent when the printer is gone, closes all intervals.
 
 **`update(speeds, timestamp)`**
 
-Adds the time since the last update; timestamp must come from a monotonic clock.
+Adds the time since the last update; timestamp must come from a monotonic
+clock.
 
 speeds maps fan ids to their speed (0 to 1); a fan left out counts as stopped.
 
@@ -2361,11 +2376,13 @@ readings; base holds its last reading as (raw seconds, wall-clock time).
 
 **`update(on, timestamp)`**
 
-Adds the time since the last update; timestamp must come from a monotonic clock.
+Adds the time since the last update; timestamp must come from a monotonic
+clock.
 
 **`addReading(name, raw, wallTime)`**
 
-Adds what a printer counter counted since its last reading; returns what happened.
+Adds what a printer counter counted since its last reading; returns what
+happened.
 
 The first reading only sets the base. A counter that went back was reset on
 the printer, and one that ran ahead of the clock belongs elsewhere; both only
@@ -2481,7 +2498,8 @@ is due on its days.
 
 ### `octoprint_MaintenanceManagerProPlus.utils.gcodefile`
 
-Works out axis and extruder travel from a print file, for printers without G-code hooks.
+Works out axis and extruder travel from a print file, for printers without G-code
+hooks.
 
 The odometer follows the file up to the point the printer has reached, given as a
 byte offset (Klipper's file position) or as the start of a layer (Bambu).
@@ -2675,7 +2693,8 @@ closes all intervals of that source.
 
 **`update(data, timestamp, source=SOURCE_PRINTER)`**
 
-Adds the time since the last update; timestamp must come from a monotonic clock.
+Adds the time since the last update; timestamp must come from a monotonic
+clock.
 
 **`totals()`**
 
@@ -3086,7 +3105,8 @@ The link as a web or mail address, or None if it points anywhere else.
 
 **`sanitizeHtml(html)`**
 
-The note HTML with only the formatting the editor offers; scripts and handlers go.
+The note HTML with only the formatting the editor offers; scripts and handlers
+go.
 
 **`validateNote(data, textKey, deltaKey, htmlKey, label, errors)`**
 
@@ -3100,8 +3120,8 @@ Checks a note of a request; returns (text, delta as JSON text, sanitized HTML).
 
 3D vector value
 
-Supports addition, subtraction and multiplication with a scalar value (float, int) as well as calculating the
-length of the vector.
+Supports addition, subtraction and multiplication with a scalar value (float, int) as
+well as calculating the length of the vector.
 
 **Example**
 
@@ -3572,7 +3592,8 @@ external tells whether it is a Panda Breath or DragonBreath.
 
 **`chamberHeaterPayload(facts, overrides=None, profile=None)`**
 
-The chamber heater for the settings tab: choices, detected value and the one in use.
+The chamber heater for the settings tab: choices, detected value and the one in
+use.
 
 **`isGcodeCounter(key)`**
 
@@ -3884,7 +3905,8 @@ Job and trip counters: what the lifetime counters added since a print or a reset
 
 **`core(snapshot)`**
 
-The counters of a snapshot without its tracking start, as kept for a job or trip.
+The counters of a snapshot without its tracking start, as kept for a job or
+trip.
 
 **`difference(current, baseline)`**
 
