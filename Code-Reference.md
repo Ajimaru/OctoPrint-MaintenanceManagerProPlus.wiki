@@ -1,12 +1,12 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`748d670`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/748d6704cd87a7645aad9e0256a4b8023d538aef)
+> Generated from the Python docstrings and JSDoc comments at commit [`5329d18`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/5329d18530da4fac18827f63982a4f0de6fba386)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.api`](#octoprint_maintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.GuideModel`](#octoprint_maintenancemanagerproplusmodelsguidemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.InstanceModel`](#octoprint_maintenancemanagerproplusmodelsinstancemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PartModel`](#octoprint_maintenancemanagerproplusmodelspartmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.models`](#octoprint_maintenancemanagerproplusmodels) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.BuildPlateService`](#octoprint_maintenancemanagerproplusservicesbuildplateservice) · [`octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`](#octoprint_maintenancemanagerproplusserviceschamberheaterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.GuideService`](#octoprint_maintenancemanagerproplusservicesguideservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PartService`](#octoprint_maintenancemanagerproplusservicespartservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.services`](#octoprint_maintenancemanagerproplusservices) · [`octoprint_MaintenanceManagerProPlus.utils`](#octoprint_maintenancemanagerproplusutils) · [`octoprint_MaintenanceManagerProPlus.utils.buildplate`](#octoprint_maintenancemanagerproplusutilsbuildplate) · [`octoprint_MaintenanceManagerProPlus.utils.dbbackend`](#octoprint_maintenancemanagerproplusutilsdbbackend) · [`octoprint_MaintenanceManagerProPlus.utils.dbcopy`](#octoprint_maintenancemanagerproplusutilsdbcopy) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.guides`](#octoprint_maintenancemanagerproplusutilsguides) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.logexport`](#octoprint_maintenancemanagerproplusutilslogexport) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.parts`](#octoprint_maintenancemanagerproplusutilsparts) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.slicerplate`](#octoprint_maintenancemanagerproplusutilsslicerplate) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
 
-**JavaScript:** [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-APIClient.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-apiclientjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-database.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-databasejs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-format.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-formatjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-guides.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-guidesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-mqtt.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-mqttjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-notes.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-notesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-parts.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-partsjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-setup.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-setupjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplusjs)
+**JavaScript:** [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-APIClient.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-apiclientjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-database.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-databasejs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-format.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-formatjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-guides.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-guidesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-mqtt.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-mqttjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-notes.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-notesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-parts.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-partsjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-rows.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-rowsjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-setup.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-setupjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplusjs)
 
 ## Python
 
@@ -5438,10 +5438,11 @@ Links of a list for HTML outside Knockout (the alert notice); escape: text → H
 
 The guides sub-tab.
 
-options: gettext, api {list, create, update, remove} (promises), tasks() and
-parts() (for the usage column), errorMessages(error), notifyError(error),
-confirm({title, message, proceed, onproceed}), modal(name, "show"|"hide"),
-notes ({load(text, delta), read()} or null) and changed() (after a change).
+options: gettext, rows (the rows module), api {list, create, update, remove}
+(promises), tasks() and parts() (for the usage column), errorMessages(error),
+notifyError(error), confirm({title, message, proceed, onproceed}),
+modal(name, "show"|"hide"), notes ({load(text, delta), read()} or null) and
+changed() (after a change).
 
 **`linksFor(ids)`**
 
@@ -5824,7 +5825,8 @@ The body of a done request's part swap, null without one.
 **`createParts(ko, options)`**
 
 The Parts sub-tab. options: api (list, create, update, remove, install, take:
-each returns a thenable), format, gettext, labels() (format labels), units(),
+each returns a thenable), format, rows (the rows module), gettext,
+labels() (format labels), units(),
 locale(), dateText, dateInput (format.dateInputValue), dateToTimestamp,
 errorMessages(error), notifyError(error), refForName(name),
 confirm({title, message, proceed, onproceed}),
@@ -6121,6 +6123,97 @@ Ask for confirmation and delete a part.
 **Parameters**
 
 - `row` (Object): Part row.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-rows.js`
+
+Keeps the row objects of a table over its updates. Knockout's `foreach` builds a new
+table row for every new object, so rows rebuilt with each pushed counter would throw
+the whole table away every time. Built on Knockout passed in, so it also runs under
+Node for the tests; exported as `MaintenanceManagerProPlusRows` in the browser and
+as a CommonJS module.
+
+Author: Ajimaru
+License: AGPLv3
+
+<details>
+<summary>Members (9)</summary>
+
+**`sameValue(a, b)`**
+
+Compare two values as sent by the server: plain objects, arrays and primitives.
+
+**Parameters**
+
+- `a` (any): First value.
+- `b` (any): Second value.
+
+**Returns (boolean):** True if both hold the same.
+
+**`onlyChanges(observable)`**
+
+Let an observable or computed notify only when its value really changed.
+
+By default Knockout takes every object as changed, also an equal one.
+
+**Parameters**
+
+- `observable` (Function): Observable or computed.
+
+**Returns (Function):** The same observable.
+
+**`keepRows(ko, spec)`**
+
+Create a function that takes the newly built rows and returns the kept ones.
+
+A row is kept while its key and its fixed fields stay the same; its live fields
+become observables and are updated in place. A row with another fixed field is
+replaced. Without any added, removed, moved or replaced row the very same array
+is returned.
+
+**Parameters**
+
+- `ko` (Object): Knockout.
+- `spec` (Object): How to keep the rows.
+- `spec.key` (Function): Returns the key of a row.
+- `[spec.live]` (string[]): Fields that become observables.
+- `[spec.lists]` (Object): Fields with rows of their own, by name: their spec.
+- `[spec.quiet]` (string[]): Plain fields updated without a new row; the table must not show them.
+
+**Returns (Function):** Takes an array of rows and returns the kept rows.
+
+**`fixedFields(row)`**
+
+The fields that a kept row must have in common with the new one.
+
+**`wrap(row)`**
+
+Wraps a new row: a copy with observables for the live fields.
+
+**`write(observable, value)`**
+
+Writes only a changed value: Knockout takes every array as changed.
+
+**`update(entry, row)`**
+
+Takes the new values into a kept row.
+
+**`fits(entry, row)`**
+
+Whether a kept row can show the new one without being replaced.
+
+**`keptRows(ko, spec, read)`**
+
+Create a computed of kept rows, see keepRows.
+
+**Parameters**
+
+- `ko` (Object): Knockout.
+- `spec` (Object): How to keep the rows.
+- `read` (Function): Builds the rows.
+
+**Returns (Function):** Computed that notifies only when a row is added, removed, moved or replaced.
 
 </details>
 
