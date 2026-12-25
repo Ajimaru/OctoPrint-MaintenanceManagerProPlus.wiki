@@ -1,10 +1,10 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`e4e559e`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/e4e559ed340bff4188e4efd72582f322d7688647)
+> Generated from the Python docstrings and JSDoc comments at commit [`05019db`](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus/commit/05019dbb5d2cb90a17a31ddcbd7c0288fa82bfbc)
 > on every wiki sync. Edit the source code, not this page.
 
-**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.api`](#octoprint_maintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.GuideModel`](#octoprint_maintenancemanagerproplusmodelsguidemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.InstanceModel`](#octoprint_maintenancemanagerproplusmodelsinstancemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PartModel`](#octoprint_maintenancemanagerproplusmodelspartmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.models`](#octoprint_maintenancemanagerproplusmodels) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.BuildPlateService`](#octoprint_maintenancemanagerproplusservicesbuildplateservice) · [`octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`](#octoprint_maintenancemanagerproplusserviceschamberheaterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.GuideService`](#octoprint_maintenancemanagerproplusservicesguideservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PartService`](#octoprint_maintenancemanagerproplusservicespartservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.services`](#octoprint_maintenancemanagerproplusservices) · [`octoprint_MaintenanceManagerProPlus.utils`](#octoprint_maintenancemanagerproplusutils) · [`octoprint_MaintenanceManagerProPlus.utils.buildplate`](#octoprint_maintenancemanagerproplusutilsbuildplate) · [`octoprint_MaintenanceManagerProPlus.utils.dbbackend`](#octoprint_maintenancemanagerproplusutilsdbbackend) · [`octoprint_MaintenanceManagerProPlus.utils.dbcopy`](#octoprint_maintenancemanagerproplusutilsdbcopy) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.guides`](#octoprint_maintenancemanagerproplusutilsguides) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.logexport`](#octoprint_maintenancemanagerproplusutilslogexport) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.parts`](#octoprint_maintenancemanagerproplusutilsparts) · [`octoprint_MaintenanceManagerProPlus.utils.printerfiles`](#octoprint_maintenancemanagerproplusutilsprinterfiles) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.slicerplate`](#octoprint_maintenancemanagerproplusutilsslicerplate) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
+**Python:** [`octoprint_MaintenanceManagerProPlus.DatabaseManager`](#octoprint_maintenancemanagerproplusdatabasemanager) · [`octoprint_MaintenanceManagerProPlus`](#octoprint_maintenancemanagerproplus) · [`octoprint_MaintenanceManagerProPlus.api.MaintenanceManagerProPlusAPI`](#octoprint_maintenancemanagerproplusapimaintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.api`](#octoprint_maintenancemanagerproplusapi) · [`octoprint_MaintenanceManagerProPlus.models.AirFilterModel`](#octoprint_maintenancemanagerproplusmodelsairfiltermodel) · [`octoprint_MaintenanceManagerProPlus.models.BaseModel`](#octoprint_maintenancemanagerproplusmodelsbasemodel) · [`octoprint_MaintenanceManagerProPlus.models.CountersModel`](#octoprint_maintenancemanagerproplusmodelscountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.FanTimeModel`](#octoprint_maintenancemanagerproplusmodelsfantimemodel) · [`octoprint_MaintenanceManagerProPlus.models.GuideModel`](#octoprint_maintenancemanagerproplusmodelsguidemodel) · [`octoprint_MaintenanceManagerProPlus.models.HeaterTimeModel`](#octoprint_maintenancemanagerproplusmodelsheatertimemodel) · [`octoprint_MaintenanceManagerProPlus.models.InstanceModel`](#octoprint_maintenancemanagerproplusmodelsinstancemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceLogModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancelogmodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceModeModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancemodemodel) · [`octoprint_MaintenanceManagerProPlus.models.MaintenanceTaskModel`](#octoprint_maintenancemanagerproplusmodelsmaintenancetaskmodel) · [`octoprint_MaintenanceManagerProPlus.models.MotorTravelModel`](#octoprint_maintenancemanagerproplusmodelsmotortravelmodel) · [`octoprint_MaintenanceManagerProPlus.models.PartModel`](#octoprint_maintenancemanagerproplusmodelspartmodel) · [`octoprint_MaintenanceManagerProPlus.models.PluginMetaDataModel`](#octoprint_maintenancemanagerproplusmodelspluginmetadatamodel) · [`octoprint_MaintenanceManagerProPlus.models.PrinterSetupModel`](#octoprint_maintenancemanagerproplusmodelsprintersetupmodel) · [`octoprint_MaintenanceManagerProPlus.models.ToolCountersModel`](#octoprint_maintenancemanagerproplusmodelstoolcountersmodel) · [`octoprint_MaintenanceManagerProPlus.models.TripModel`](#octoprint_maintenancemanagerproplusmodelstripmodel) · [`octoprint_MaintenanceManagerProPlus.models.UsageDayModel`](#octoprint_maintenancemanagerproplusmodelsusagedaymodel) · [`octoprint_MaintenanceManagerProPlus.models`](#octoprint_maintenancemanagerproplusmodels) · [`octoprint_MaintenanceManagerProPlus.services.AirFilterService`](#octoprint_maintenancemanagerproplusservicesairfilterservice) · [`octoprint_MaintenanceManagerProPlus.services.BuildPlateService`](#octoprint_maintenancemanagerproplusservicesbuildplateservice) · [`octoprint_MaintenanceManagerProPlus.services.ChamberHeaterService`](#octoprint_maintenancemanagerproplusserviceschamberheaterservice) · [`octoprint_MaintenanceManagerProPlus.services.FanService`](#octoprint_maintenancemanagerproplusservicesfanservice) · [`octoprint_MaintenanceManagerProPlus.services.FilamentService`](#octoprint_maintenancemanagerproplusservicesfilamentservice) · [`octoprint_MaintenanceManagerProPlus.services.GuideService`](#octoprint_maintenancemanagerproplusservicesguideservice) · [`octoprint_MaintenanceManagerProPlus.services.JobTravelService`](#octoprint_maintenancemanagerproplusservicesjobtravelservice) · [`octoprint_MaintenanceManagerProPlus.services.MaintenanceModeService`](#octoprint_maintenancemanagerproplusservicesmaintenancemodeservice) · [`octoprint_MaintenanceManagerProPlus.services.MqttService`](#octoprint_maintenancemanagerproplusservicesmqttservice) · [`octoprint_MaintenanceManagerProPlus.services.PartService`](#octoprint_maintenancemanagerproplusservicespartservice) · [`octoprint_MaintenanceManagerProPlus.services.PrinterSetupService`](#octoprint_maintenancemanagerproplusservicesprintersetupservice) · [`octoprint_MaintenanceManagerProPlus.services.SdUploadService`](#octoprint_maintenancemanagerproplusservicessduploadservice) · [`octoprint_MaintenanceManagerProPlus.services.TaskService`](#octoprint_maintenancemanagerproplusservicestaskservice) · [`octoprint_MaintenanceManagerProPlus.services.TemperatureListener`](#octoprint_maintenancemanagerproplusservicestemperaturelistener) · [`octoprint_MaintenanceManagerProPlus.services.TrackingService`](#octoprint_maintenancemanagerproplusservicestrackingservice) · [`octoprint_MaintenanceManagerProPlus.services`](#octoprint_maintenancemanagerproplusservices) · [`octoprint_MaintenanceManagerProPlus.utils`](#octoprint_maintenancemanagerproplusutils) · [`octoprint_MaintenanceManagerProPlus.utils.buildplate`](#octoprint_maintenancemanagerproplusutilsbuildplate) · [`octoprint_MaintenanceManagerProPlus.utils.dbbackend`](#octoprint_maintenancemanagerproplusutilsdbbackend) · [`octoprint_MaintenanceManagerProPlus.utils.dbcopy`](#octoprint_maintenancemanagerproplusutilsdbcopy) · [`octoprint_MaintenanceManagerProPlus.utils.fantime`](#octoprint_maintenancemanagerproplusutilsfantime) · [`octoprint_MaintenanceManagerProPlus.utils.filtertime`](#octoprint_maintenancemanagerproplusutilsfiltertime) · [`octoprint_MaintenanceManagerProPlus.utils.forecast`](#octoprint_maintenancemanagerproplusutilsforecast) · [`octoprint_MaintenanceManagerProPlus.utils.gcodefile`](#octoprint_maintenancemanagerproplusutilsgcodefile) · [`octoprint_MaintenanceManagerProPlus.utils.guides`](#octoprint_maintenancemanagerproplusutilsguides) · [`octoprint_MaintenanceManagerProPlus.utils.hadiscovery`](#octoprint_maintenancemanagerproplusutilshadiscovery) · [`octoprint_MaintenanceManagerProPlus.utils.headusage`](#octoprint_maintenancemanagerproplusutilsheadusage) · [`octoprint_MaintenanceManagerProPlus.utils.heatertime`](#octoprint_maintenancemanagerproplusutilsheatertime) · [`octoprint_MaintenanceManagerProPlus.utils.jobreport`](#octoprint_maintenancemanagerproplusutilsjobreport) · [`octoprint_MaintenanceManagerProPlus.utils.kinematics`](#octoprint_maintenancemanagerproplusutilskinematics) · [`octoprint_MaintenanceManagerProPlus.utils.logexport`](#octoprint_maintenancemanagerproplusutilslogexport) · [`octoprint_MaintenanceManagerProPlus.utils.moonraker`](#octoprint_maintenancemanagerproplusutilsmoonraker) · [`octoprint_MaintenanceManagerProPlus.utils.mqttcore`](#octoprint_maintenancemanagerproplusutilsmqttcore) · [`octoprint_MaintenanceManagerProPlus.utils.mqttpayloads`](#octoprint_maintenancemanagerproplusutilsmqttpayloads) · [`octoprint_MaintenanceManagerProPlus.utils.notes`](#octoprint_maintenancemanagerproplusutilsnotes) · [`octoprint_MaintenanceManagerProPlus.utils.odometer`](#octoprint_maintenancemanagerproplusutilsodometer) · [`octoprint_MaintenanceManagerProPlus.utils.parts`](#octoprint_maintenancemanagerproplusutilsparts) · [`octoprint_MaintenanceManagerProPlus.utils.printerfiles`](#octoprint_maintenancemanagerproplusutilsprinterfiles) · [`octoprint_MaintenanceManagerProPlus.utils.printersetup`](#octoprint_maintenancemanagerproplusutilsprintersetup) · [`octoprint_MaintenanceManagerProPlus.utils.printstart`](#octoprint_maintenancemanagerproplusutilsprintstart) · [`octoprint_MaintenanceManagerProPlus.utils.sdprint`](#octoprint_maintenancemanagerproplusutilssdprint) · [`octoprint_MaintenanceManagerProPlus.utils.slicerplate`](#octoprint_maintenancemanagerproplusutilsslicerplate) · [`octoprint_MaintenanceManagerProPlus.utils.tasks`](#octoprint_maintenancemanagerproplusutilstasks) · [`octoprint_MaintenanceManagerProPlus.utils.trips`](#octoprint_maintenancemanagerproplusutilstrips)
 
 **JavaScript:** [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-APIClient.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-apiclientjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-database.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-databasejs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-format.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-formatjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-guides.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-guidesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-mqtt.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-mqttjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-notes.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-notesjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-parts.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-partsjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-rows.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-rowsjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus-setup.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplus-setupjs) · [`octoprint_MaintenanceManagerProPlus/static/js/MaintenanceManagerProPlus.js`](#octoprint_maintenancemanagerproplusstaticjsmaintenancemanagerproplusjs)
 
@@ -319,7 +319,7 @@ Bases: `MaintenanceManagerProPlusAPI`, `octoprint.plugin.StartupPlugin`, `octopr
 OctoPrint plugin that tracks printer usage and manages maintenance.
 
 <details>
-<summary>Methods (48)</summary>
+<summary>Methods (49)</summary>
 
 **`is_template_autoescaped()`**
 
@@ -345,6 +345,11 @@ Send the database status to the browser clients, if there is one.
 **`activeCounters()`**
 
 The counted keys of the printer setup; None counts and shows everything.
+
+**`hasFilamentChanger()`**
+
+Whether the printer has a filament changer; taken as yes before its setup is
+known.
 
 **`fanInfo()`**
 
@@ -394,8 +399,9 @@ Whether the printer is connected and answers; this is taken as switched on.
 
 **`filter_tick()`**
 
-Runs on the counter timer: works out which air filters run and hands steady
-temperatures and the chamber heater read by the plugin itself on.
+Runs on the counter timer: works out which air filters run, counts the filament
+changes the printer reports and hands steady temperatures and the chamber heater
+read by the plugin itself on.
 
 **`set_filter_manual(filterId, on)`**
 
@@ -997,7 +1003,7 @@ Database model of the per tool head counters.
 
 Bases: `BaseModel`
 
-Extrusion and tool changes of one tool head of one instance; a head is a row.
+The counters of one tool head of one instance; a head is a row.
 
 ### `octoprint_MaintenanceManagerProPlus.models.TripModel`
 
@@ -1312,6 +1318,26 @@ Reads every counted fan once; runs on the timer.
 **`readSpeeds()`**
 
 The speeds of the fans to read of a Bambu or Moonraker printer.
+
+</details>
+
+### `octoprint_MaintenanceManagerProPlus.services.FilamentService`
+
+Counts filament changes a Bambu printer without a filament changer reports.
+
+#### class `FilamentService`
+
+Counts every filament unloading as a filament change.
+
+Without a filament changer the print file names no slots, so the changes made on the
+printer are the only ones. With one the print file tells them.
+
+<details>
+<summary>Methods (1)</summary>
+
+**`tick()`**
+
+Counts an unloading once, when it starts; runs on the counter timer.
 
 </details>
 
@@ -1666,7 +1692,7 @@ Printer setup: detects the parts of the connected printer and which counters cou
 Work out which counters apply to the printer from its profile and capabilities.
 
 <details>
-<summary>Methods (21)</summary>
+<summary>Methods (24)</summary>
 
 **`initialize()`**
 
@@ -1699,6 +1725,18 @@ The counted keys in display order; None before the first apply.
 **`toolConfig()`**
 
 (tool heads, filament changer) as last applied; one head before that.
+
+**`countedHeads()`**
+
+How many tool heads count print time and prints apart, as last applied.
+
+**`hasFilamentChanger()`**
+
+Whether the printer has a filament changer, as detected or set by the user.
+
+**`countsUnloading()`**
+
+Whether a filament unloading the printer reports is a filament change.
 
 **`motorModel()`**
 
@@ -2016,7 +2054,7 @@ start.
 Count printer usage and store the counters in the database.
 
 <details>
-<summary>Methods (41)</summary>
+<summary>Methods (43)</summary>
 
 **`initialize(database, logger=None)`**
 
@@ -2087,6 +2125,11 @@ The printer's tool heads and whether its one nozzle has a filament changer.
 
 (tool heads, filament changer) as set by setTools().
 
+**`setCountedHeads(count)`**
+
+How many tool heads count print time and prints apart; 0 when the printer has
+one or does not tell which one prints.
+
 **`setMotorModel(model)`**
 
 The printer's motor model (utils/kinematics.py); None counts the axes only.
@@ -2113,6 +2156,10 @@ Count the travel and extrusion of a G-code line sent to the printer.
 Adds what was worked out elsewhere, such as from the print file: axis
 travel and extrusion per tool head (mm), tool changes per head, filament
 changes and travel per motor id (mm); switched off counters keep their value.
+
+**`addFilamentChange()`**
+
+Counts a filament change the printer reported itself.
 
 **`processTemperatures(data)`**
 
@@ -2837,6 +2884,63 @@ Config topic to JSON payload for every entity; empty while discovery is off.
 
 </details>
 
+### `octoprint_MaintenanceManagerProPlus.utils.headusage`
+
+Print time and prints of each tool head on a printer with several heads.
+
+#### class `HeadUsage`
+
+Shares the printer's print time out among its tool heads.
+
+The extrusion tells which head prints: the time up to it, with heating and picking up
+the head, goes to the head that extrudes next, the time after the last extrusion to
+the head that extruded last. A print counts for every head that extrudes in it.
+
+<details>
+<summary>Methods (8)</summary>
+
+**`__init__(printTime=None, prints=None)`**
+
+printTime (seconds) and prints are the stored lists by head; None while the
+heads are not counted apart.
+
+_property_ **`counting()`**
+
+Whether the heads are counted apart.
+
+**`setHeads(count, printTime, prints)`**
+
+Counts at least count heads apart.
+
+A new head goes on from the counters of the whole printer, which stood for every
+head until then (see utils/tasks.py HEAD_COUNTERS).
+
+**`start(printTime)`**
+
+A print starts at this print time of the printer.
+
+**`extruded(printTime, extrusion, countPrints=True)`**
+
+Shares out the time up to printTime by what each head extruded meanwhile (mm
+by head).
+
+**`finish(printTime)`**
+
+The print ended at this print time.
+
+Without an extrusion so far the time stays open until the next print starts, as
+the print file may still be on its way.
+
+**`printTimes()`**
+
+The print time by head in whole seconds.
+
+**`prints()`**
+
+The prints by head.
+
+</details>
+
 ### `octoprint_MaintenanceManagerProPlus.utils.heatertime`
 
 On-time of the heaters, added up from OctoPrint's temperature updates.
@@ -3329,7 +3433,7 @@ Return the Euclidean length of the vector.
 Follow G-code lines and add up travel, extrusion and tool and filament changes.
 
 <details>
-<summary>Methods (12)</summary>
+<summary>Methods (13)</summary>
 
 **`setTools(tools=1, filamentChanger=False)`**
 
@@ -3371,6 +3475,10 @@ Return the total axis travel.
 
 Return the total extrusion length.
 
+**`getLastExtrusion()`**
+
+(tool head, mm) the last line extruded or retracted.
+
 **`getMotorTravel()`**
 
 Return the travel per motor.
@@ -3408,7 +3516,7 @@ The submitted part or action is not valid; messages lists every problem.
 #### Functions
 
 <details>
-<summary>Functions (44)</summary>
+<summary>Functions (45)</summary>
 
 **`partKey(partId, metric)`**
 
@@ -3434,17 +3542,28 @@ Return the tool index of a tool place, or None for other places.
 
 (metric, counter key) pairs a place counts, in display order.
 
-**`placeKeys(place, keys=None)`**
+A tool head has pairs for one head and for several; see isHeadMetric.
 
-(metric, counter key) pairs of a place that keys holds; all without keys.
+**`isHeadMetric(place, metric, heads)`**
+
+Whether a place counts the metric on a printer with this many tool heads.
+
+Tool changes need several heads; filament changes belong to a head only if it is the
+only one.
+
+**`countedMetrics(place, keys=None)`**
+
+The metrics a place counts when only keys (printer setup) are counted; None counts
+everything.
 
 **`primaryMetric(place)`**
 
 The metric that sums a place up best: what wears a part there most.
 
-**`placesFrom(keys)`**
+**`placesFrom(keys, filamentChanger=True)`**
 
-Every place the counted keys (printer setup, or all counters) offer, in order.
+Every place the counted keys (printer setup, or all counters) offer, in order;
+filamentChanger tells whether the printer has one.
 
 **`isPlace(place)`**
 
@@ -3662,7 +3781,7 @@ changer, air filter, fans) and decides which counters it can feed at all.
 #### Functions
 
 <details>
-<summary>Functions (35)</summary>
+<summary>Functions (37)</summary>
 
 **`fact(value, source, detail=None)`**
 
@@ -3813,6 +3932,11 @@ A property's value: the user's choice, else as detected (see propertiesPayload).
 
 Return whether the printer has a filament changer, overrides included.
 
+**`countsUnloading(facts, overrides=None)`**
+
+Whether each filament unloading the printer reports is a filament change: on a
+Bambu printer known to have no filament changer, whose print files name no slots.
+
 **`motorModel(facts, overrides=None)`**
 
 The motor model for the odometer (utils/kinematics.py), None for axes only.
@@ -3823,6 +3947,13 @@ CoreXY; it is used as long as the kinematics in use is the detected one.
 **`toolConfig(profile, facts, overrides=None)`**
 
 (tool heads, filament changer) for the odometer, see Odometer.setTools().
+
+**`countedHeads(profile, facts)`**
+
+How many tool heads count print time and prints apart, 0 for none.
+
+Takes several heads and a connection that tells which one prints: a Bambu print file
+names filament slots only, never the nozzle.
 
 **`profileTools(profile)`**
 
@@ -4006,7 +4137,7 @@ The submitted task is not valid; messages lists every problem.
 #### Functions
 
 <details>
-<summary>Functions (16)</summary>
+<summary>Functions (20)</summary>
 
 **`extrusionKey(index)`**
 
@@ -4036,6 +4167,24 @@ The head number of an extrusion counter, or None.
 
 Return the tool index of a tool changes counter key, or None.
 
+**`headKey(counter, index)`**
+
+The counter of one tool head, see HEAD_COUNTERS.
+
+**`wholePrinterKey(key)`**
+
+The counter of the whole printer a tool head's one belongs to; other keys stay.
+
+**`flatValue(values, key)`**
+
+A value of a flat counter set (triggerValues), None if it is missing.
+
+A set without the counter of a tool head has the whole printer's for it.
+
+**`flatDifference(values, baseline)`**
+
+What every counter of a flat set counted since baseline; nothing below zero.
+
 **`counterValue(counters, key)`**
 
 The current value of a trigger counter, or None if the snapshot lacks it.
@@ -4048,7 +4197,8 @@ head counted so far.
 
 **`triggerValues(counters)`**
 
-Every trigger counter with a value, by trigger key.
+Every trigger counter with a value, by trigger key, and those of each tool head
+(HEAD_COUNTERS), which only the parts there count on.
 
 **`isNumber(value)`**
 
@@ -5791,7 +5941,7 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (56)</summary>
+<summary>Members (59)</summary>
 
 **`identity(text)`**
 
@@ -5833,6 +5983,17 @@ What replaces it: a part in stock, or a new part named like the old one.
 **`defaultSwapIn(parts, out)`**
 
 A spare named like the old part comes first, else a new part.
+
+**`metricsAt(places, key)`**
+
+The metrics a place counts, without a place those of every place.
+
+**Parameters**
+
+- `places` (Object[]): Places with their metrics, as sent by the server.
+- `key` (?string): Place key.
+
+**Returns (string[]):** Metrics.
 
 **`defaultReplaces(parts, place, name, ownId, plate)`**
 
@@ -6034,6 +6195,23 @@ The field is locked when the spares are spread over several entries.
 **Parameters**
 
 - `part` (Object): Part.
+
+**`countedMetrics()`**
+
+The counters the expected life can use: those of the part's place, in stock
+those of any place.
+
+**Returns (string[]):** Metrics; all of them while none is known.
+
+**`offeredMetric(metric)`**
+
+The counter if it is on offer, else the one to start with at the place.
+
+**Parameters**
+
+- `metric` (string): Metric.
+
+**Returns (string):** Metric.
 
 **`showEditor(row)`**
 
